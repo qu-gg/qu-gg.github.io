@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T12:01:17.741313Z",
+  "lastUpdated": "2026-12-01T00:04:00.243408Z",
   "profiles": {
     "bluesky:naldodrinan.bsky.social": {
       "handle": "naldodrinan.bsky.social",
@@ -52,6 +52,164 @@
   },
   "posts": [
     {
+      "uri": "at://did:plc:pfr3dma4zowxuyrrko3eqh7i/app.bsky.feed.post/3n3kp272obk2z",
+      "source": "bluesky",
+      "author": {
+        "handle": "sean.zimmerit.moe",
+        "displayName": "Sean | Zimmerit",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:pfr3dma4zowxuyrrko3eqh7i/bafkreietzlpp3zer4hh5fp26y2wjrilq6q3fzlzlnscwagwmsvnujzgbaq"
+      },
+      "record": {
+        "text": "Our series about the history of Dream Pod 9 continues with a look at the launch and ascent of Heavy Gear. Pound for pound one of the best Western implementations of Japanese-style mecha although very much of a different era.\n\nRead it here: www.zimmerit.moe/mecha-from-m...",
+        "createdAt": "2026-11-30T21:39:57.815Z"
+      },
+      "indexedAt": "2026-11-30T21:39:59.347Z",
+      "replyCount": 2,
+      "repostCount": 22,
+      "likeCount": 40,
+      "embed": {
+        "type": "external",
+        "uri": "https://www.zimmerit.moe/mecha-from-montreal-a-history-of-heavy-gear-ch-ii-gearing-up/",
+        "title": "Mecha from Montreal, A History of Heavy Gear Ch. II: Gearing Up",
+        "description": "The second part of our history of Dream Pod 9 continues with a look at the launch and rise of Heavy Gear.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:pfr3dma4zowxuyrrko3eqh7i/bafkreiaphqd67ghqqobeiovvqsd5w6r75humrw5ru5iwx4hrrgdhscpzmy"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo (Going to PAX U)",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:qeoty6zjf7prs56xxnkwyxax/app.bsky.feed.post/3n3kfjihqsk2b",
+      "source": "bluesky",
+      "author": {
+        "handle": "hairic.bsky.social",
+        "displayName": "Hairic Lilred",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qeoty6zjf7prs56xxnkwyxax/bafkreiah7royqafmsw3lncngj5fs6gxyysrbwmz3bwrqsfpi5jug25yfmy"
+      },
+      "record": {
+        "text": "Sghorbi Adventures, my RPG made for the Game-Like Jam inspired by Final Fantasy and Springblade, is out on my itch io!\n\n#gamedev #godot #indiegame #rpg",
+        "createdAt": "2026-11-30T18:49:33.517Z"
+      },
+      "indexedAt": "2026-11-30T18:49:41.948Z",
+      "replyCount": 1,
+      "repostCount": 15,
+      "likeCount": 33,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qeoty6zjf7prs56xxnkwyxax/bafkreiafqlgxv43rjywzovh7z6ybsqdgraylire6bcea7tjshy3azzdjqm",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qeoty6zjf7prs56xxnkwyxax/bafkreiafqlgxv43rjywzovh7z6ybsqdgraylire6bcea7tjshy3azzdjqm",
+            "alt": ""
+          },
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qeoty6zjf7prs56xxnkwyxax/bafkreicnewphjazhr7n6x6ciijuesoxxeipijtcleufmobyqlefxmg6ybq",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qeoty6zjf7prs56xxnkwyxax/bafkreicnewphjazhr7n6x6ciijuesoxxeipijtcleufmobyqlefxmg6ybq",
+            "alt": ""
+          },
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qeoty6zjf7prs56xxnkwyxax/bafkreiavm7lk7uyl6ztywnufh6jty2natkuz2kczg6vumgnjtb6b6dybga",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qeoty6zjf7prs56xxnkwyxax/bafkreiavm7lk7uyl6ztywnufh6jty2natkuz2kczg6vumgnjtb6b6dybga",
+            "alt": ""
+          }
+        ]
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo (Going to PAX U)",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:fs5h4aikxtuyuhok3hlw4pdh/app.bsky.feed.post/3n3jy6xem2c2a",
+      "source": "bluesky",
+      "author": {
+        "handle": "yochaigal.bsky.social",
+        "displayName": "Yochai Gal",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fs5h4aikxtuyuhok3hlw4pdh/bafkreigh43bws3kqzv6g26wt7f4sz3kdxbiqosj6oh3ujfsobenumxalqq"
+      },
+      "record": {
+        "text": "@directsun.bsky.social had @karlyanddd.bsky.social on his youtube channel to talk puzzle dungeons!\n\nyoutu.be/2BdrIyCCa5A?...",
+        "createdAt": "2026-11-30T14:51:01.461Z"
+      },
+      "indexedAt": "2026-11-30T14:51:02.653Z",
+      "replyCount": 0,
+      "repostCount": 4,
+      "likeCount": 10,
+      "embed": {
+        "type": "external",
+        "uri": "https://youtu.be/2BdrIyCCa5A?is=2DIuS8f-jUSSHf5t",
+        "title": "Eye Spy w/ guest Karly Andersen",
+        "description": "YouTube video by Direct Sun",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fs5h4aikxtuyuhok3hlw4pdh/bafkreianpyayjjhgybqha2ivp67k6tibjxlj7qv45av5yaobvhm7klopf4"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo (Going to PAX U)",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:eet3aptjrngr7dn3qsitafg7/app.bsky.feed.post/3n3jwr2zj522k",
+      "source": "bluesky",
+      "author": {
+        "handle": "izzydotpng.bsky.social",
+        "displayName": "Izzy.PNG | comms OPEN",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:eet3aptjrngr7dn3qsitafg7/bafkreigdrciwzvu54p5josxp56jftwjjf3qi4bbk67zpt7o742a2up5kei"
+      },
+      "record": {
+        "text": "Made a huge breakthrough on GUN COVEN's initiative system over the 4-day weekend. A little bit of rest makes the brain work so much better.\n\nFollow my itch page for updates \nizzydotpng.itch.io/gun-coven",
+        "createdAt": "2026-11-30T14:25:21.788Z"
+      },
+      "indexedAt": "2026-11-30T14:25:20.943Z",
+      "replyCount": 1,
+      "repostCount": 2,
+      "likeCount": 5,
+      "embed": {
+        "type": "external",
+        "uri": "https://izzydotpng.itch.io/gun-coven/community",
+        "title": "GUN COVEN community",
+        "description": "",
+        "thumb": null
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo (Going to PAX U)",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:ib7naxquxssnwmkbh7zvcauk/app.bsky.feed.post/3n3jvy2q45s2s",
+      "source": "bluesky",
+      "author": {
+        "handle": "cairnpress.ink",
+        "displayName": "warden",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ib7naxquxssnwmkbh7zvcauk/bafkreih7bke2lpqb6f6ehlckjmrcta4sta2yariry4sdjoxcbnnwlz5vvi"
+      },
+      "record": {
+        "text": "Coming this December from Cairn Press: A brand-new book by @zedecksiew.bsky.social! Inspired by Malaysian shadow puppetry and the Eastern zodiac, MACE OF THE MONKEY KING is a roleplaying game AND a pointcrawl adventure through a town laid waste by a divine comet.\n\nwww.kickstarter.com/projects/cai...",
+        "createdAt": "2026-11-30T14:11:22.619Z"
+      },
+      "indexedAt": "2026-11-30T14:11:24.644Z",
+      "replyCount": 0,
+      "repostCount": 38,
+      "likeCount": 74,
+      "embed": {
+        "type": "external",
+        "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king/",
+        "title": "Coming soon: Mace of the Monkey King",
+        "description": "A new tabletop roleplaying game & adventure from Zedeck Siew, inspired by Eastern zodiacs and shadow puppet theatre",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ib7naxquxssnwmkbh7zvcauk/bafkreicku7onticd5uzohb7nr7uunr2qkboenyhjr2tnvfychbzedri2p4"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo (Going to PAX U)",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
       "uri": "at://did:plc:nvyye2fqjrf2yebq7h7d2bpq/app.bsky.feed.post/3n3ieixdcl223",
       "source": "bluesky",
       "author": {
@@ -66,7 +224,7 @@
       "indexedAt": "2026-11-29T23:26:04.242Z",
       "replyCount": 0,
       "repostCount": 1,
-      "likeCount": 4,
+      "likeCount": 5,
       "embed": {
         "type": "images",
         "images": [
@@ -96,9 +254,9 @@
         "createdAt": "2026-11-29T21:01:02.274Z"
       },
       "indexedAt": "2026-11-29T21:01:06.845Z",
-      "replyCount": 2,
+      "replyCount": 3,
       "repostCount": 7,
-      "likeCount": 37,
+      "likeCount": 46,
       "embed": {
         "type": "images",
         "images": [
@@ -135,7 +293,7 @@
       "indexedAt": "2026-11-29T15:03:11.947Z",
       "replyCount": 2,
       "repostCount": 31,
-      "likeCount": 134,
+      "likeCount": 138,
       "embed": {
         "type": "external",
         "uri": "https://idbrl.itch.io/cairn-2e-players-guide-braille",
@@ -163,8 +321,8 @@
       },
       "indexedAt": "2026-11-29T09:05:28.145Z",
       "replyCount": 1,
-      "repostCount": 14,
-      "likeCount": 37,
+      "repostCount": 16,
+      "likeCount": 39,
       "embed": {
         "type": "external",
         "uri": "https://hodagrpg.itch.io/dragonlakes",
@@ -212,7 +370,7 @@
       "source": "bluesky",
       "author": {
         "handle": "mothmindpress.itch.io",
-        "displayName": "A.C. @ Mothmind Press \ud83d\udd1c Dragonmeet",
+        "displayName": "A.C. @ Mothmind Press",
         "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ujpcbfob4xu4yj5nvi4vbitp/bafkreib3zc4z7vmfk4pv3mlggscfh777kcxzldbztnu6odasclt7ht7l7m"
       },
       "record": {
@@ -222,7 +380,7 @@
       "indexedAt": "2026-11-28T20:02:41.144Z",
       "replyCount": 1,
       "repostCount": 2,
-      "likeCount": 13,
+      "likeCount": 14,
       "embed": {
         "type": "images",
         "images": [
@@ -254,7 +412,7 @@
       "indexedAt": "2026-11-28T18:02:58.950Z",
       "replyCount": 3,
       "repostCount": 5,
-      "likeCount": 7,
+      "likeCount": 8,
       "embed": {
         "type": "images",
         "images": [
@@ -402,7 +560,7 @@
       "indexedAt": "2026-11-27T17:46:42.942Z",
       "replyCount": 1,
       "repostCount": 12,
-      "likeCount": 31,
+      "likeCount": 32,
       "embed": {
         "type": "external",
         "uri": "https://betterlegends.com/illustrations",
@@ -431,7 +589,7 @@
       "indexedAt": "2026-11-27T16:04:10.543Z",
       "replyCount": 2,
       "repostCount": 11,
-      "likeCount": 48,
+      "likeCount": 49,
       "embed": {
         "type": "external",
         "uri": "https://necroticgnome.com/",
@@ -460,7 +618,7 @@
       "indexedAt": "2026-11-27T15:43:26.846Z",
       "replyCount": 2,
       "repostCount": 8,
-      "likeCount": 35,
+      "likeCount": 36,
       "embed": {
         "type": "images",
         "images": [
@@ -578,8 +736,8 @@
       },
       "indexedAt": "2026-11-25T13:43:09.543Z",
       "replyCount": 1,
-      "repostCount": 26,
-      "likeCount": 33,
+      "repostCount": 27,
+      "likeCount": 34,
       "embed": {
         "type": "external",
         "uri": "https://shop.binarystar.games/",
@@ -630,7 +788,7 @@
       "source": "bluesky",
       "author": {
         "handle": "jellymuppet.bsky.social",
-        "displayName": "The JellyMuppet is at Dragonmeet and PAXU",
+        "displayName": "The JellyMuppet is at PAXU",
         "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:slffl4kirme7tfmjbp4umlrv/bafkreihlt6tnohrc5zitoqum3nsjsgjdt54yboej35fupfjjzmnhs5wcki"
       },
       "record": {
@@ -814,104 +972,6 @@
             "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kyyjpphom6dym2w2fdm4genz/bafkreif7eh2purhw3l3hz6svqs56beqthvjr2rywlqx47jj2czaxny253q",
             "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:kyyjpphom6dym2w2fdm4genz/bafkreif7eh2purhw3l3hz6svqs56beqthvjr2rywlqx47jj2czaxny253q",
             "alt": "Reading Terminal Market."
-          }
-        ]
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo (Going to PAX U)",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:3qus263ho4avjghicsvtcsfz/app.bsky.feed.post/3n2yauhkka22k",
-      "source": "bluesky",
-      "author": {
-        "handle": "themerrymushmen.bsky.social",
-        "displayName": "The Merry Mushmen",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3qus263ho4avjghicsvtcsfz/bafkreicszzogdatniaezpjv5xlkrblik5irpptwc6qrateohqzskw4je7e"
-      },
-      "record": {
-        "text": "Soon!\nyoutu.be/aQi-GVYkBiw?...",
-        "createdAt": "2026-11-23T13:38:17.720Z"
-      },
-      "indexedAt": "2026-11-23T13:38:19.740Z",
-      "replyCount": 2,
-      "repostCount": 6,
-      "likeCount": 37,
-      "embed": {
-        "type": "external",
-        "uri": "https://youtu.be/aQi-GVYkBiw?si=2-4QQRanClYPR5Zm",
-        "title": "Knock! Issue #6",
-        "description": "YouTube video by The Merry Mushmen",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3qus263ho4avjghicsvtcsfz/bafkreiarltjgwq4pvp7xgvdhwer5qvf6dtg7ydcwr2b4vlc7tagoigcwvy"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo (Going to PAX U)",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:fp7z6py7lxiujwngnn7dmjpj/app.bsky.feed.post/3n2y6hjmazk2b",
-      "source": "bluesky",
-      "author": {
-        "handle": "stickyhunter.bsky.social",
-        "displayName": "Steph \"StickyHunter\" Farrow@Table J35 Dragonmeet",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fp7z6py7lxiujwngnn7dmjpj/bafkreichup3lq2y7dqgwpjltrnjccuyi47z3gy2zgwhqunz6pyj3gdrqtm"
-      },
-      "record": {
-        "text": "Come by and see myself and @fwalkerrpgdev.bsky.social at #Dragonmeet this upcoming weekend!\n\nWe have a mix of solo games, group games, and even a wargame! I also have a few lino prints on the table.\n\nMap by @jogbrogzin.bsky.social",
-        "createdAt": "2026-11-23T12:55:16.154Z"
-      },
-      "indexedAt": "2026-11-23T12:55:20.047Z",
-      "replyCount": 0,
-      "repostCount": 9,
-      "likeCount": 17,
-      "embed": {
-        "type": "images",
-        "images": [
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fp7z6py7lxiujwngnn7dmjpj/bafkreidho6nnym4wg3m52dvxtywx26wlozertslxkvg6jad77zdp5kfajq",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:fp7z6py7lxiujwngnn7dmjpj/bafkreidho6nnym4wg3m52dvxtywx26wlozertslxkvg6jad77zdp5kfajq",
-            "alt": "dragonmeet map drawn by Jog Brogzin, with arrows showing directions to J35 (the table for the Odyssey Collective)\n\ntext on the image reads: Odyssey Collective, Dragonmeet 2026. 28th November, ExCeL London. The unofficial map of Dragonmeet 2026 by Jog Brogzin and Blazing Scales"
-          }
-        ]
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo (Going to PAX U)",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:dfhn37hckm5e7ewcp5vrmscm/app.bsky.feed.post/3n2y2iibwfk2n",
-      "source": "bluesky",
-      "author": {
-        "handle": "losthavenart.bsky.social",
-        "displayName": "Lost Haven Studio",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dfhn37hckm5e7ewcp5vrmscm/bafkreid2uxuow26jqz6dhvfgmjijsvrepswfwv3titdkzpsdnjlxkywfxq"
-      },
-      "record": {
-        "text": "Okay bit the bullet and sorted shipping for a very small run of two of my TTRPGs, Skies Above and Wildspace to be shipped to @ipr.bsky.social so if you're in the US as either a individual buyer or FLGS and would like to pick up a copy or stock them keep your eyes peeled.",
-        "createdAt": "2026-11-23T11:44:13.377Z"
-      },
-      "indexedAt": "2026-11-23T11:44:15.643Z",
-      "replyCount": 0,
-      "repostCount": 10,
-      "likeCount": 16,
-      "embed": {
-        "type": "images",
-        "images": [
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:dfhn37hckm5e7ewcp5vrmscm/bafkreidkgbxuqz67bbc52amocff2cg4mot6g5kp4wqaravmlsu73sqi4mq",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dfhn37hckm5e7ewcp5vrmscm/bafkreidkgbxuqz67bbc52amocff2cg4mot6g5kp4wqaravmlsu73sqi4mq",
-            "alt": "Promo graphic for Skies Above detailing that it is a d8 based JRPG inspired game, that the job classes are at home within the genre, that it was a crafting system and that it is set in a colourful, post apocalyptic world adrift in the clouds."
-          },
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:dfhn37hckm5e7ewcp5vrmscm/bafkreidnl7olqux6xvivodw7stvthdm37zicaleztt6rowcfkzcrremo2u",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:dfhn37hckm5e7ewcp5vrmscm/bafkreidnl7olqux6xvivodw7stvthdm37zicaleztt6rowcfkzcrremo2u",
-            "alt": "Promo graphic for WildSpace detailing that it is a Furry and Starfighter TTRPG, it uses a d6 dice pool system, that each successful dice is its own action, and that it includes info on planets with story hooks to get the group adventuring!"
           }
         ]
       },
@@ -1967,7 +2027,7 @@
       },
       "indexedAt": "2026-05-12T07:36:22.665Z",
       "replyCount": 9,
-      "repostCount": 510,
+      "repostCount": 509,
       "likeCount": 2652,
       "embed": {
         "type": "images",
@@ -2203,7 +2263,7 @@
       },
       "indexedAt": "2026-03-19T14:50:39.553Z",
       "replyCount": 14,
-      "repostCount": 615,
+      "repostCount": 614,
       "likeCount": 2890,
       "embed": {
         "type": "images",
@@ -2261,7 +2321,7 @@
       "indexedAt": "2026-03-12T14:58:47.559Z",
       "replyCount": 19,
       "repostCount": 760,
-      "likeCount": 3877,
+      "likeCount": 3878,
       "embed": {
         "type": "images",
         "images": [
@@ -2777,7 +2837,7 @@
       "indexedAt": "2025-11-19T11:15:17.757Z",
       "replyCount": 7,
       "repostCount": 669,
-      "likeCount": 2953,
+      "likeCount": 2954,
       "embed": {
         "type": "images",
         "images": [
@@ -3038,7 +3098,7 @@
       "indexedAt": "2025-08-14T03:17:39.013Z",
       "replyCount": 54,
       "repostCount": 1942,
-      "likeCount": 8422,
+      "likeCount": 8423,
       "embed": {
         "type": "images",
         "images": [
@@ -3290,7 +3350,7 @@
       },
       "indexedAt": "2025-02-25T22:30:05.756Z",
       "replyCount": 64,
-      "repostCount": 2339,
+      "repostCount": 2338,
       "likeCount": 11800,
       "embed": {
         "type": "images",
