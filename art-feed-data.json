@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T12:01:37.140560Z",
+  "lastUpdated": "2026-12-02T00:02:41.402912Z",
   "profiles": {
     "bluesky:naldodrinan.bsky.social": {
       "handle": "naldodrinan.bsky.social",
@@ -52,6 +52,104 @@
   },
   "posts": [
     {
+      "uri": "at://did:plc:ifcuwsf64evnhiqu5ihy4djf/app.bsky.feed.post/3n3n33mv5fk2t",
+      "source": "bluesky",
+      "author": {
+        "handle": "nightjargames.bsky.social",
+        "displayName": "Galen Pejeau (The Road to PaxU)",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ifcuwsf64evnhiqu5ihy4djf/bafkreiavakwwcpb7mhecw2ztyhkihaoh2nplrklgulsnca6anl3vwncef4"
+      },
+      "record": {
+        "text": "BOUNDLESS SPACE: With the editing now done by @goblinmixtape.bsky.social, the time has come for me to put my illustrator's hat back on and rue all of the choices that writer me made last month. \n\nCan we make anRPG setting that is light and sleek, post-apocalyptic, but also a bit cozy? Good question.",
+        "createdAt": "2026-12-01T20:20:50.151Z"
+      },
+      "indexedAt": "2026-12-01T20:20:53.141Z",
+      "replyCount": 2,
+      "repostCount": 2,
+      "likeCount": 18,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ifcuwsf64evnhiqu5ihy4djf/bafkreicrxkey4j5m7ebgj6qjydx6nsd6mzqofogcfytckwqrpfymctpxmm",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ifcuwsf64evnhiqu5ihy4djf/bafkreicrxkey4j5m7ebgj6qjydx6nsd6mzqofogcfytckwqrpfymctpxmm",
+            "alt": "A5 intro spread. The text tells the backstory of the Eridani exocolony, the art is a line drawing of a light trader ship coming in to dock."
+          },
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ifcuwsf64evnhiqu5ihy4djf/bafkreigfu4qdl27ofo7upltyndy7pn3dua5znwlw5h3tydcr4fwbe4efum",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ifcuwsf64evnhiqu5ihy4djf/bafkreigfu4qdl27ofo7upltyndy7pn3dua5znwlw5h3tydcr4fwbe4efum",
+            "alt": "A5 intro spread. The text suggest modes of play. Above are two maps showing the expansion of the \"Human Spectrum\" into the stars, and a zoomed out picture of the Eridani system, with a tiny box showing the corner of the asteroid belt that the rest of the game is concerned with.\nIt's very rough draft."
+          }
+        ]
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo (Going to PAX U)",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:x4nyticnv2hnk3vq5z2qssra/app.bsky.feed.post/3n3mqznyehc2b",
+      "source": "bluesky",
+      "author": {
+        "handle": "zakbfree.bsky.social",
+        "displayName": "Zak Barouh | LEAF & LANCE",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:x4nyticnv2hnk3vq5z2qssra/bafkreiarqdabuy2cxgtdg4lkpayai3jxfb35neipmjq3yy3ck7xgbn36mm"
+      },
+      "record": {
+        "text": "We are fundraising for Jingle Jam this year!\n\nWednesday and Thursday evenings from 5pm GMT we will be entering WoW Forever on RPPVP servers and spreading the festive vibes to all we encounter.\n\nCome join us, donate, and get a mega games collection!\n\ntiltify.com/@zakbfree/ji...",
+        "createdAt": "2026-12-01T17:20:46.869Z"
+      },
+      "indexedAt": "2026-12-01T17:20:48.749Z",
+      "replyCount": 0,
+      "repostCount": 5,
+      "likeCount": 7,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:x4nyticnv2hnk3vq5z2qssra/bafkreicztjh3ynrefdvo6ynycc2ucfbmkeimaszilp4v7g2cdrk2oxz6k4",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:x4nyticnv2hnk3vq5z2qssra/bafkreicztjh3ynrefdvo6ynycc2ucfbmkeimaszilp4v7g2cdrk2oxz6k4",
+            "alt": "A poster linking twitch.tv/zakbfree and tiltify campaigns for the Leaf & Lance Jingle Jam fundraiser for the Trevor Project. Streams are on Wednesday 2nd and Thursday 3rd December at 5pm GMT."
+          }
+        ]
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo (Going to PAX U)",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:u7jpteac7yh3lmxozbejzl2f/app.bsky.feed.post/3n3m6eiuhak2l",
+      "source": "bluesky",
+      "author": {
+        "handle": "prosaiko.bsky.social",
+        "displayName": "Bruno Prosaiko",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:u7jpteac7yh3lmxozbejzl2f/bafkreihc4qmxbbmh4r2lchelsaujzthde7ehq3w6nvzdcfu63awc4gevlm"
+      },
+      "record": {
+        "text": "#rpgLATAMjam26 started today! I'm starting with an expansion for the RPG Night Watch, by Felipe Faria. For now only in Portuguese, but eventually I'll post an English version too if there's demand. ^^\n\nprosaiko.itch.io/novas-opes-p...",
+        "createdAt": "2026-12-01T11:46:49.506Z"
+      },
+      "indexedAt": "2026-12-01T11:44:15.340Z",
+      "replyCount": 1,
+      "repostCount": 6,
+      "likeCount": 20,
+      "embed": {
+        "type": "external",
+        "uri": "https://prosaiko.itch.io/novas-opes-para-a-patrulha-da-noite",
+        "title": "Expans\u00e3o para A Patrulha da Noite by Bruno Prosaiko",
+        "description": "Cria\u00e7\u00e3o de personagem expandida para A Patrulha da Noite",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:u7jpteac7yh3lmxozbejzl2f/bafkreigkawqngzycauf6ejvaz3tw62illgcjqwbrc2bpr6dlkngt6eewly"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo (Going to PAX U)",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
       "uri": "at://did:plc:pfr3dma4zowxuyrrko3eqh7i/app.bsky.feed.post/3n3kp272obk2z",
       "source": "bluesky",
       "author": {
@@ -65,8 +163,8 @@
       },
       "indexedAt": "2026-11-30T21:39:59.347Z",
       "replyCount": 2,
-      "repostCount": 22,
-      "likeCount": 47,
+      "repostCount": 27,
+      "likeCount": 53,
       "embed": {
         "type": "external",
         "uri": "https://www.zimmerit.moe/mecha-from-montreal-a-history-of-heavy-gear-ch-ii-gearing-up/",
@@ -123,8 +221,8 @@
       },
       "indexedAt": "2026-11-30T18:49:41.948Z",
       "replyCount": 1,
-      "repostCount": 19,
-      "likeCount": 46,
+      "repostCount": 25,
+      "likeCount": 59,
       "embed": {
         "type": "images",
         "images": [
@@ -165,8 +263,8 @@
       },
       "indexedAt": "2026-11-30T14:51:02.653Z",
       "replyCount": 0,
-      "repostCount": 5,
-      "likeCount": 14,
+      "repostCount": 6,
+      "likeCount": 15,
       "embed": {
         "type": "external",
         "uri": "https://youtu.be/2BdrIyCCa5A?is=2DIuS8f-jUSSHf5t",
@@ -223,8 +321,8 @@
       },
       "indexedAt": "2026-11-30T14:11:24.644Z",
       "replyCount": 0,
-      "repostCount": 42,
-      "likeCount": 83,
+      "repostCount": 43,
+      "likeCount": 86,
       "embed": {
         "type": "external",
         "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king/",
@@ -285,7 +383,7 @@
       "indexedAt": "2026-11-29T21:01:06.845Z",
       "replyCount": 3,
       "repostCount": 7,
-      "likeCount": 46,
+      "likeCount": 47,
       "embed": {
         "type": "images",
         "images": [
@@ -409,7 +507,7 @@
       "indexedAt": "2026-11-28T20:02:41.144Z",
       "replyCount": 1,
       "repostCount": 2,
-      "likeCount": 14,
+      "likeCount": 15,
       "embed": {
         "type": "images",
         "images": [
@@ -852,125 +950,6 @@
             "alt": ""
           }
         ]
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo (Going to PAX U)",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:ldp6q57emc5tsjgz6t6gd2ke/app.bsky.feed.post/3n33duof6qc2u",
-      "source": "bluesky",
-      "author": {
-        "handle": "amby.navy",
-        "displayName": "Amber, Caledonian Czarina",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ldp6q57emc5tsjgz6t6gd2ke/bafkreietyrgwkq3h2qcqnl3ua3hjxxerrxliljt74suk5h2uauz2xon5m4"
-      },
-      "record": {
-        "text": "@norgad.bsky.social TRAPPED ME I'M THE 23RD PERSON HE'S DONE THIS TO SEND HELP PLEASE\n\nor back here and be trapped too teeheehee dear god i'm lonely",
-        "createdAt": "2026-11-24T19:10:05.325Z"
-      },
-      "indexedAt": "2026-11-24T19:10:07.141Z",
-      "replyCount": 0,
-      "repostCount": 4,
-      "likeCount": 5,
-      "embed": {
-        "type": "external",
-        "uri": "https://www.backerkit.com/c/projects/norgad/heartless-eternal-a-20-page-dungeon-for-into-the-odd?ref=bk-social-pledge-button&utm_source=backerkit&utm_medium=social&utm_campaign=bk-social-pledge-button",
-        "title": "Heartless Eternal \u2014 A 20-page dungeon for Into the Odd",
-        "description": "Go ahead, step outside. You're already dead \u2014 your body just hasn't realized it yet.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ldp6q57emc5tsjgz6t6gd2ke/bafkreicx7clfspuidvlfl5fy3jcthngt4ids23omzt276yuronuznwxlfi"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo (Going to PAX U)",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:qtu5u37sum46z6z47m4kwmdg/app.bsky.feed.post/3n33az6hjhs22",
-      "source": "bluesky",
-      "author": {
-        "handle": "cozyrpgreviews.bsky.social",
-        "displayName": "Robin J | Cozy RPG Reviews",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qtu5u37sum46z6z47m4kwmdg/bafkreidotxzvrsio6z2blecacavg4uvurzvqo23p37a33mqvl2jf23gysi"
-      },
-      "record": {
-        "text": "New review day!\n\nThis time a journey through the paradoxially huge world of PICO, by @felixisaacs.bsky.social and @mythworks.bsky.social on quest to find the best of the worst jokes that PICO has to offer.\n\nVid: youtu.be/7CWa5YG9470",
-        "createdAt": "2026-11-24T18:18:55.170Z"
-      },
-      "indexedAt": "2026-11-24T18:18:59.244Z",
-      "replyCount": 1,
-      "repostCount": 19,
-      "likeCount": 38,
-      "embed": {
-        "type": "images",
-        "images": [
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qtu5u37sum46z6z47m4kwmdg/bafkreicjhbhcwnu5g5ipwqx72szeoswoxkwu5bmgzddofyrym6uadqzvwy",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qtu5u37sum46z6z47m4kwmdg/bafkreicjhbhcwnu5g5ipwqx72szeoswoxkwu5bmgzddofyrym6uadqzvwy",
-            "alt": "Youtube thumbnail showing the front cover of PICO - varied bugs running through the undergrowth with a comparatively large cat following. Text reads \"perfectly sensible\""
-          }
-        ]
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo (Going to PAX U)",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:lglyzxbrd5vgmuqg24jo2yi7/app.bsky.feed.post/3n2zs4ejjvk2t",
-      "source": "bluesky",
-      "author": {
-        "handle": "percypropa.bsky.social",
-        "displayName": "Kyle Tam is Climbing Mt Moriah",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:lglyzxbrd5vgmuqg24jo2yi7/bafkreihae7ew3pmb4lgxswmgv562xn7lgycaxn3c6jpbfsyh5qi6frfb2m"
-      },
-      "record": {
-        "text": "If you want a marketplace that asks permission, cares about you, and is genuinely trying to put TTRPG creatives first - please head over to RPGTrader! Make an account or buy a game or tell friends about games listed there! \n\nrpgtrader.com",
-        "createdAt": "2026-11-24T04:19:36.326Z"
-      },
-      "indexedAt": "2026-11-24T04:20:19.252Z",
-      "replyCount": 4,
-      "repostCount": 55,
-      "likeCount": 133,
-      "embed": {
-        "type": "external",
-        "uri": "https://rpgtrader.com/",
-        "title": "RPG Trader",
-        "description": "Find incredible games from independent creators, in digital or print. RPG Trader makes it simple to explore, purchase, and publish.",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:lglyzxbrd5vgmuqg24jo2yi7/bafkreieynfy2gwlkmw2cqdgqxzywiotrsnvz6r7diwydwwdkpbbv3ma3aq"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo (Going to PAX U)",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:nzab5tyc7k56rgsrfn2kplli/app.bsky.feed.post/3n2wojha56c2d",
-      "source": "bluesky",
-      "author": {
-        "handle": "raynegrimm.bsky.social",
-        "displayName": "Rayne Grimm Vulpes Zer-Duh",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:nzab5tyc7k56rgsrfn2kplli/bafkreidl63c37aadq3re36bbxd6ewjh7ftrn34od4wbg5s4pdgxtxslxra"
-      },
-      "record": {
-        "text": "If ya can share this and help support the fabulous folks at Prism who are doing some phenomenal work with the Queer/bipoc community and other in need groups\n\nI had the Immense pleasure to get to speak with some of their employees at #NewAnthrodam\n\nwww.prismalbany.org",
-        "createdAt": "2026-11-22T22:37:21.187Z"
-      },
-      "indexedAt": "2026-11-22T22:37:22.253Z",
-      "replyCount": 0,
-      "repostCount": 6,
-      "likeCount": 7,
-      "embed": {
-        "type": "external",
-        "uri": "https://youtu.be/KPAxSLtz9Qc",
-        "title": "New Anthrodam, Interview with Prism",
-        "description": "YouTube video by Fennec Fables",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nzab5tyc7k56rgsrfn2kplli/bafkreifeswk7u7mt3x65hpmbndhyfytjho5x2qszq3qnomblqbkeogp4ga"
       },
       "repostBy": {
         "handle": "naldodrinan.bsky.social",
@@ -3567,7 +3546,7 @@
       "indexedAt": "2024-12-18T23:56:48.150Z",
       "replyCount": 60,
       "repostCount": 1872,
-      "likeCount": 8927,
+      "likeCount": 8926,
       "embed": {
         "type": "images",
         "images": [
