@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T00:03:25.649243Z",
+  "lastUpdated": "2026-12-04T12:01:21.092130Z",
   "profiles": {
     "bluesky:naldodrinan.bsky.social": {
       "handle": "naldodrinan.bsky.social",
@@ -52,6 +52,43 @@
   },
   "posts": [
     {
+      "uri": "at://did:plc:vftbrivgllpxg3mel53oufjn/app.bsky.feed.post/3n3sqmtskuc22",
+      "source": "bluesky",
+      "author": {
+        "handle": "carlosmakesgames.bsky.social",
+        "displayName": "Carlos Salazar \u27a1\ufe0f Gen Con",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:vftbrivgllpxg3mel53oufjn/bafkreierzoqvlbpfpbugsis7pvddwna2qk77o4kdngtda5ffjmi2psv4mi"
+      },
+      "record": {
+        "text": "Hey #PAXU! Come get some self-adhesive googly eyes tomorrow, Friday, from 10-12 in the PTIGL when you demo PuppetRun the game of puppets, horror, and identity.",
+        "createdAt": "2026-12-04T02:29:35.187Z"
+      },
+      "indexedAt": "2026-12-04T02:29:38.946Z",
+      "replyCount": 1,
+      "repostCount": 2,
+      "likeCount": 12,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vftbrivgllpxg3mel53oufjn/bafkreihhyzkgmrhltvnobkq43tx7zaggcxvvif4bk3vkf54yw6xgditraa",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:vftbrivgllpxg3mel53oufjn/bafkreihhyzkgmrhltvnobkq43tx7zaggcxvvif4bk3vkf54yw6xgditraa",
+            "alt": "A pile of googly eyes on a desk"
+          },
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vftbrivgllpxg3mel53oufjn/bafkreihl55rdfc3k2vem7qddd44sgtnax6by6g7neye7h43oqabwpkp54i",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:vftbrivgllpxg3mel53oufjn/bafkreihl55rdfc3k2vem7qddd44sgtnax6by6g7neye7h43oqabwpkp54i",
+            "alt": "Promo image of puppet run with the logo and a person with a puppet with arms  coming out of their mouth. It says I Am Running the TTRPG of Puppets, horror and identity at PAXU. Come check it out Friday from 10am-12pm and Saturday 10am-12:30 pm in the PTIGL"
+          }
+        ]
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo (Going to PAX U)",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
       "uri": "at://did:plc:x4nyticnv2hnk3vq5z2qssra/app.bsky.feed.post/3n3rrdipe3s2m",
       "source": "bluesky",
       "author": {
@@ -95,7 +132,7 @@
       "indexedAt": "2026-12-03T15:35:39.044Z",
       "replyCount": 3,
       "repostCount": 1,
-      "likeCount": 44,
+      "likeCount": 50,
       "embed": {
         "type": "images",
         "images": [
@@ -184,7 +221,7 @@
       "indexedAt": "2026-12-02T15:50:42.449Z",
       "replyCount": 7,
       "repostCount": 19,
-      "likeCount": 92,
+      "likeCount": 99,
       "embed": {
         "type": "images",
         "images": [
@@ -250,7 +287,7 @@
       "indexedAt": "2026-12-02T04:47:36.745Z",
       "replyCount": 9,
       "repostCount": 17,
-      "likeCount": 39,
+      "likeCount": 40,
       "embed": {
         "type": "images",
         "images": [
@@ -380,7 +417,7 @@
       "indexedAt": "2026-11-30T21:39:59.347Z",
       "replyCount": 2,
       "repostCount": 27,
-      "likeCount": 54,
+      "likeCount": 55,
       "embed": {
         "type": "external",
         "uri": "https://www.zimmerit.moe/mecha-from-montreal-a-history-of-heavy-gear-ch-ii-gearing-up/",
@@ -910,35 +947,6 @@
         "title": "Better Legends",
         "description": "",
         "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jr5vn2zn5mkxcyym4xyh57p4/bafkreig35yisx2jigbnf4jdprqjdrwze2kssnznet5goc3kgyd74hf7jvq"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo (Going to PAX U)",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:7ganmttsjl2igu7qyhqas4mk/app.bsky.feed.post/3n3ckux6eh22j",
-      "source": "bluesky",
-      "author": {
-        "handle": "bradkerr.net",
-        "displayName": "Brad Kerr",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7ganmttsjl2igu7qyhqas4mk/bafkreifb7dsuyivvylwgyrem7h6q6ceb4vouy3umt6w3lwulktsghvpvii"
-      },
-      "record": {
-        "text": "Lots of new OSE and Dolmenwood stuff that I worked on is out today. Carcass Crawler 7, Wormskin 1, and the OSE Quick Start. All on sale today for some reason! necroticgnome.com",
-        "createdAt": "2026-11-27T16:04:08.898Z"
-      },
-      "indexedAt": "2026-11-27T16:04:10.543Z",
-      "replyCount": 2,
-      "repostCount": 11,
-      "likeCount": 49,
-      "embed": {
-        "type": "external",
-        "uri": "https://necroticgnome.com/",
-        "title": "Necrotic Gnome",
-        "description": "Necrotic Gnome",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7ganmttsjl2igu7qyhqas4mk/bafkreihboqopfwhbu4mnazwjen2q2zorpraksgo7v2abbsivgkd47rmpm4"
       },
       "repostBy": {
         "handle": "naldodrinan.bsky.social",
@@ -3623,7 +3631,7 @@
       "indexedAt": "2024-11-25T04:48:26.864Z",
       "replyCount": 87,
       "repostCount": 2633,
-      "likeCount": 15559,
+      "likeCount": 15558,
       "embed": {
         "type": "images",
         "images": [
