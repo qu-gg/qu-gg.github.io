@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T12:01:47.869516Z",
+  "lastUpdated": "2026-12-04T00:03:25.649243Z",
   "profiles": {
     "bluesky:naldodrinan.bsky.social": {
       "handle": "naldodrinan.bsky.social",
@@ -52,6 +52,63 @@
   },
   "posts": [
     {
+      "uri": "at://did:plc:x4nyticnv2hnk3vq5z2qssra/app.bsky.feed.post/3n3rrdipe3s2m",
+      "source": "bluesky",
+      "author": {
+        "handle": "zakbfree.bsky.social",
+        "displayName": "Zak Barouh | \ud83c\udf84JINGLE JAMMING\ud83c\udf84",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:x4nyticnv2hnk3vq5z2qssra/bafkreiarqdabuy2cxgtdg4lkpayai3jxfb35neipmjq3yy3ck7xgbn36mm"
+      },
+      "record": {
+        "text": "We are live again on Twitch - Nikolas Jollybeard and Jeremy Jinglejamble continue their festive quest in WoW Forever!\n\nCome on in, donate to charity, get an awesome games collection! Chat can become questgivers in this one!\n\nSupporting Jingle Jam and the Trevor Project \ud83d\udc9a\n\nwww.twitch.tv/zakbfree",
+        "createdAt": "2026-12-03T17:09:35.571Z"
+      },
+      "indexedAt": "2026-12-03T17:09:36.953Z",
+      "replyCount": 1,
+      "repostCount": 3,
+      "likeCount": 6,
+      "embed": {
+        "type": "external",
+        "uri": "https://www.twitch.tv/zakbfree",
+        "title": "ZakBFree - Live on Twitch",
+        "description": "Jingle Jam! Jollybeard spreads goodwill to all Azeroth in WoW Forever RPPVP! | Streaming world of warcraft.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:x4nyticnv2hnk3vq5z2qssra/bafkreic7eyvq46p3n2v7l4f6hdcnrpv5eyzzkl4upqba6tlvsn4nzudfi4"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo (Going to PAX U)",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:3nbrcmrud3qaxczckbswhrfc/app.bsky.feed.post/3n3rm3gwq5s2p",
+      "source": "bluesky",
+      "author": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo (Going to PAX U)",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      },
+      "record": {
+        "text": "I am getting ready for Pax U this weekend, and I think this will be the most branded I have ever been",
+        "createdAt": "2026-12-03T15:35:36.554Z"
+      },
+      "indexedAt": "2026-12-03T15:35:39.044Z",
+      "replyCount": 3,
+      "repostCount": 1,
+      "likeCount": 44,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreie2zssyxawq3kj2koxev4sw7lere6x546t5txc7yufus2dovrwlsa",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreie2zssyxawq3kj2koxev4sw7lere6x546t5txc7yufus2dovrwlsa",
+            "alt": "A BREAK!! book on top of a BREAK!! shirt with some little business card dealies on top of that, next to a backpack with a Mariah Doeheart keychain that a fan made "
+          }
+        ]
+      },
+      "repostBy": null
+    },
+    {
       "uri": "at://did:plc:x4nyticnv2hnk3vq5z2qssra/app.bsky.feed.post/3n3ps3psxns2d",
       "source": "bluesky",
       "author": {
@@ -97,8 +154,8 @@
       },
       "indexedAt": "2026-12-02T17:00:03.552Z",
       "replyCount": 0,
-      "repostCount": 12,
-      "likeCount": 10,
+      "repostCount": 13,
+      "likeCount": 11,
       "embed": {
         "type": "external",
         "uri": "https://itch.io/b/4013/ttrpg-everything-must-go",
@@ -125,9 +182,9 @@
         "createdAt": "2026-12-02T15:50:28.625Z"
       },
       "indexedAt": "2026-12-02T15:50:42.449Z",
-      "replyCount": 6,
-      "repostCount": 17,
-      "likeCount": 88,
+      "replyCount": 7,
+      "repostCount": 19,
+      "likeCount": 92,
       "embed": {
         "type": "images",
         "images": [
@@ -163,8 +220,8 @@
       },
       "indexedAt": "2026-12-02T13:11:44.743Z",
       "replyCount": 6,
-      "repostCount": 15,
-      "likeCount": 17,
+      "repostCount": 18,
+      "likeCount": 20,
       "embed": {
         "type": "external",
         "uri": "https://itch.io/s/227768/black-friday-2026",
@@ -183,7 +240,7 @@
       "source": "bluesky",
       "author": {
         "handle": "sandroad.moe",
-        "displayName": "Sandro AD \ud83d\udd1c PAX Unplugged",
+        "displayName": "Sandro AD @ PAX Unplugged",
         "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:jinn7h2sloy3d66denprqnln/bafkreihnbkpjoef6thzsumauoi3vfn7wix7x5cwabpvoct3t6b2vyckzzu"
       },
       "record": {
@@ -191,9 +248,9 @@
         "createdAt": "2026-12-02T04:46:54.853Z"
       },
       "indexedAt": "2026-12-02T04:47:36.745Z",
-      "replyCount": 8,
+      "replyCount": 9,
       "repostCount": 17,
-      "likeCount": 37,
+      "likeCount": 39,
       "embed": {
         "type": "images",
         "images": [
@@ -481,7 +538,7 @@
       "indexedAt": "2026-11-30T14:11:24.644Z",
       "replyCount": 0,
       "repostCount": 47,
-      "likeCount": 90,
+      "likeCount": 91,
       "embed": {
         "type": "external",
         "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king/",
@@ -903,8 +960,8 @@
       },
       "indexedAt": "2026-11-27T15:43:26.846Z",
       "replyCount": 2,
-      "repostCount": 8,
-      "likeCount": 36,
+      "repostCount": 11,
+      "likeCount": 41,
       "embed": {
         "type": "images",
         "images": [
@@ -914,64 +971,6 @@
             "alt": ""
           }
         ]
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo (Going to PAX U)",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:ib7naxquxssnwmkbh7zvcauk/app.bsky.feed.post/3n3cdaglpfk25",
-      "source": "bluesky",
-      "author": {
-        "handle": "cairnpress.ink",
-        "displayName": "warden",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ib7naxquxssnwmkbh7zvcauk/bafkreih7bke2lpqb6f6ehlckjmrcta4sta2yariry4sdjoxcbnnwlz5vvi"
-      },
-      "record": {
-        "text": "From Today until December 1st, use Lulu code CAIRN30 for 30% off all Cairn Press products. \nwww.lulu.com/spotlight/ca...",
-        "createdAt": "2026-11-27T13:47:24.230Z"
-      },
-      "indexedAt": "2026-11-27T13:47:25.650Z",
-      "replyCount": 1,
-      "repostCount": 17,
-      "likeCount": 31,
-      "embed": {
-        "type": "external",
-        "uri": "https://www.lulu.com/spotlight/cairnpress",
-        "title": "Cairn Press - Books and Publications Spotlight | Lulu",
-        "description": "Cairn Press is a small publishing imprint focused on creating high quality supplements for the Cairn adventure game. What began as a free, compact rul",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ib7naxquxssnwmkbh7zvcauk/bafkreic5gpvk6xd2wdonxbwjorjxap3k35k3jru34vyebimjjpsllvlg5i"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo (Going to PAX U)",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:w4uphegozmuvgh3h5i2nmaro/app.bsky.feed.post/3n3bt25vfvs2g",
-      "source": "bluesky",
-      "author": {
-        "handle": "ettin.itch.io",
-        "displayName": "Factory Pomo Baggins",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w4uphegozmuvgh3h5i2nmaro/bafkreif266cw74hkeomdkuizpyykhymbsug2oywnpijpbumyruakhizuxe"
-      },
-      "record": {
-        "text": "Oh hey how about that, a bunch of my games (and my light novel) are 50% off as part of itch's Black Friday sale:",
-        "createdAt": "2026-11-27T08:57:33.915Z"
-      },
-      "indexedAt": "2026-11-27T08:57:35.842Z",
-      "replyCount": 1,
-      "repostCount": 14,
-      "likeCount": 19,
-      "embed": {
-        "type": "external",
-        "uri": "https://itch.io/s/223524/creator-day-black-friday-2026",
-        "title": "Creator Day & Black Friday 2026 by Weird Age Games",
-        "description": "A bundle by Weird Age Games, $68.87 for 11 games",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:w4uphegozmuvgh3h5i2nmaro/bafkreiglbrteynmjrufo4f6z77ktb2c7bilae2pyh7bhgmocgp43x2arku"
       },
       "repostBy": {
         "handle": "naldodrinan.bsky.social",
@@ -3035,7 +3034,7 @@
       "indexedAt": "2025-08-14T03:17:39.013Z",
       "replyCount": 54,
       "repostCount": 1941,
-      "likeCount": 8423,
+      "likeCount": 8422,
       "embed": {
         "type": "images",
         "images": [
@@ -3288,7 +3287,7 @@
       "indexedAt": "2025-02-25T22:30:05.756Z",
       "replyCount": 64,
       "repostCount": 2338,
-      "likeCount": 11801,
+      "likeCount": 11800,
       "embed": {
         "type": "images",
         "images": [
@@ -3345,7 +3344,7 @@
       "indexedAt": "2025-02-13T22:10:43.449Z",
       "replyCount": 13,
       "repostCount": 720,
-      "likeCount": 3325,
+      "likeCount": 3324,
       "embed": {
         "type": "images",
         "images": [
@@ -3373,7 +3372,7 @@
       "indexedAt": "2025-02-06T23:53:28.858Z",
       "replyCount": 12,
       "repostCount": 538,
-      "likeCount": 3012,
+      "likeCount": 3011,
       "embed": {
         "type": "images",
         "images": [
@@ -3624,7 +3623,7 @@
       "indexedAt": "2024-11-25T04:48:26.864Z",
       "replyCount": 87,
       "repostCount": 2633,
-      "likeCount": 15560,
+      "likeCount": 15559,
       "embed": {
         "type": "images",
         "images": [
