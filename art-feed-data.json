@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T12:01:32.644287Z",
+  "lastUpdated": "2026-12-09T00:03:00.330273Z",
   "profiles": {
     "bluesky:naldodrinan.bsky.social": {
       "handle": "naldodrinan.bsky.social",
@@ -52,6 +52,96 @@
   },
   "posts": [
     {
+      "uri": "at://did:plc:6rvvqfuinw3oqza2okp3akxt/app.bsky.feed.post/3n46fvkuzvs2c",
+      "source": "bluesky",
+      "author": {
+        "handle": "outridercreative.bsky.social",
+        "displayName": "Ryan Lynch",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6rvvqfuinw3oqza2okp3akxt/bafkreihuco23wvsl275fvnoofa2sgnt724betl6mjhpgideipwwsjowlj4"
+      },
+      "record": {
+        "text": "The Perils & Princesses event at StartPlaying is underway! Got lots of games to get in on! Coupon code FAIRYTALE10 gets you 10 bucks off. startplaying.games/event/perils...",
+        "createdAt": "2026-12-08T17:49:33.531Z"
+      },
+      "indexedAt": "2026-12-08T17:49:35.144Z",
+      "replyCount": 0,
+      "repostCount": 11,
+      "likeCount": 18,
+      "embed": {
+        "type": "external",
+        "uri": "https://startplaying.games/event/perils-and-princesses-2026",
+        "title": "Perils & Princesses event | StartPlaying",
+        "description": "Perils & Princesses event. Sign up to run or play games now on StartPlaying.Games.",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6rvvqfuinw3oqza2okp3akxt/bafkreihkdaiibg57x7yvnxyxj27ctngcijujtyg3zgtv66zcba5y3fizuy"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:yzx2ijrfcv4k6udp7hfd5l52/app.bsky.feed.post/3n46elpt5mk24",
+      "source": "bluesky",
+      "author": {
+        "handle": "dngnclub.itch.io",
+        "displayName": "Jack Panic | DNGN CLUB",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:yzx2ijrfcv4k6udp7hfd5l52/bafkreicovdh5bt6mqptt4jmgfclouvd5sqxajdbujxdmoacv3bsvskc3ly"
+      },
+      "record": {
+        "text": "Well gang, I though I had all my ducks in a row until I woke up this morning to find a 48 hour shut off notice for my water services AND an unexpectedly HUGE bill.\n\nSo help me get this sorted and i'll give you all the PDFs I've ever made and all the PDFs i WILL ever make. \n\nPlease repost and share!",
+        "createdAt": "2026-12-08T17:26:09.423Z"
+      },
+      "indexedAt": "2026-12-08T17:26:12.141Z",
+      "replyCount": 3,
+      "repostCount": 109,
+      "likeCount": 95,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:yzx2ijrfcv4k6udp7hfd5l52/bafkreib3e366fbwfpdewfohql5xohvmnkcp7nn34suxed3u6mdzltbavwq",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:yzx2ijrfcv4k6udp7hfd5l52/bafkreib3e366fbwfpdewfohql5xohvmnkcp7nn34suxed3u6mdzltbavwq",
+            "alt": "LIMITED RUN - EMERGENCY FUNDS NEEDED\n\nget every self published pdf until the day i de for $100 "
+          }
+        ]
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:p6bhrb2rs6qdsobor73dcygg/app.bsky.feed.post/3n46c3lnfvc22",
+      "source": "bluesky",
+      "author": {
+        "handle": "jellyfishlines.itch.io",
+        "displayName": "\ud83e\udebcTTRPG Wes Anderson \ud83d\udd1c PaxU\ud83e\udebc",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:p6bhrb2rs6qdsobor73dcygg/bafkreicuu7gaprjp6u45os5uqdaegp7gprycilqucnpkhsf77k5dbo6qyq"
+      },
+      "record": {
+        "text": "In honor of Frank Miller, The City I Love will be 20% off for the next week.\nIf you also wanna support other queer creators, grab it from the Genderfreak Bundle: itch.io/b/4015/-gend...\njellyfishlines.itch.io/the-city-i-l...",
+        "createdAt": "2026-12-08T16:41:20.688Z"
+      },
+      "indexedAt": "2026-12-08T16:41:21.548Z",
+      "replyCount": 0,
+      "repostCount": 10,
+      "likeCount": 10,
+      "embed": {
+        "type": "external",
+        "uri": "https://jellyfishlines.itch.io/the-city-i-love-it-speaks-to-me",
+        "title": "The City I Love, it speaks to me by Jellyfishlines",
+        "description": "you can only hope it loves you in return",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:p6bhrb2rs6qdsobor73dcygg/bafkreibivouzoghuhtbg6gcaepn237l6p2wdbiowmpl67zsqslof4laadu"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
       "uri": "at://did:plc:fs5h4aikxtuyuhok3hlw4pdh/app.bsky.feed.post/3n43zjzq6sc2n",
       "source": "bluesky",
       "author": {
@@ -65,8 +155,8 @@
       },
       "indexedAt": "2026-12-07T19:03:03.846Z",
       "replyCount": 1,
-      "repostCount": 4,
-      "likeCount": 16,
+      "repostCount": 6,
+      "likeCount": 20,
       "embed": {
         "type": "external",
         "uri": "https://www.patreon.com/betweentwocairns/posts/bonus-episode-177550151?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link",
@@ -95,7 +185,7 @@
       "indexedAt": "2026-12-07T18:47:07.840Z",
       "replyCount": 2,
       "repostCount": 18,
-      "likeCount": 27,
+      "likeCount": 28,
       "embed": {
         "type": "external",
         "uri": "https://itch.io/jam/rpg-latam-jam-2026",
@@ -123,8 +213,8 @@
       },
       "indexedAt": "2026-12-07T16:23:35.343Z",
       "replyCount": 6,
-      "repostCount": 59,
-      "likeCount": 206,
+      "repostCount": 62,
+      "likeCount": 226,
       "embed": {
         "type": "images",
         "images": [
@@ -170,8 +260,8 @@
       },
       "indexedAt": "2026-12-07T15:37:34.444Z",
       "replyCount": 2,
-      "repostCount": 19,
-      "likeCount": 36,
+      "repostCount": 22,
+      "likeCount": 39,
       "embed": {
         "type": "images",
         "images": [
@@ -515,8 +605,8 @@
       },
       "indexedAt": "2026-12-02T13:11:44.743Z",
       "replyCount": 6,
-      "repostCount": 18,
-      "likeCount": 20,
+      "repostCount": 19,
+      "likeCount": 21,
       "embed": {
         "type": "external",
         "uri": "https://itch.io/s/227768/black-friday-2026",
@@ -751,186 +841,6 @@
             "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qeoty6zjf7prs56xxnkwyxax/bafkreiavm7lk7uyl6ztywnufh6jty2natkuz2kczg6vumgnjtb6b6dybga",
             "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qeoty6zjf7prs56xxnkwyxax/bafkreiavm7lk7uyl6ztywnufh6jty2natkuz2kczg6vumgnjtb6b6dybga",
             "alt": ""
-          }
-        ]
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:fs5h4aikxtuyuhok3hlw4pdh/app.bsky.feed.post/3n3jy6xem2c2a",
-      "source": "bluesky",
-      "author": {
-        "handle": "yochaigal.bsky.social",
-        "displayName": "Yochai Gal",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fs5h4aikxtuyuhok3hlw4pdh/bafkreigh43bws3kqzv6g26wt7f4sz3kdxbiqosj6oh3ujfsobenumxalqq"
-      },
-      "record": {
-        "text": "@directsun.bsky.social had @karlyanddd.bsky.social on his youtube channel to talk puzzle dungeons!\n\nyoutu.be/2BdrIyCCa5A?...",
-        "createdAt": "2026-11-30T14:51:01.461Z"
-      },
-      "indexedAt": "2026-11-30T14:51:02.653Z",
-      "replyCount": 0,
-      "repostCount": 6,
-      "likeCount": 16,
-      "embed": {
-        "type": "external",
-        "uri": "https://youtu.be/2BdrIyCCa5A?is=2DIuS8f-jUSSHf5t",
-        "title": "Eye Spy w/ guest Karly Andersen",
-        "description": "YouTube video by Direct Sun",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fs5h4aikxtuyuhok3hlw4pdh/bafkreianpyayjjhgybqha2ivp67k6tibjxlj7qv45av5yaobvhm7klopf4"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:eet3aptjrngr7dn3qsitafg7/app.bsky.feed.post/3n3jwr2zj522k",
-      "source": "bluesky",
-      "author": {
-        "handle": "izzydotpng.bsky.social",
-        "displayName": "Izzy.PNG | comms OPEN",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:eet3aptjrngr7dn3qsitafg7/bafkreigdrciwzvu54p5josxp56jftwjjf3qi4bbk67zpt7o742a2up5kei"
-      },
-      "record": {
-        "text": "Made a huge breakthrough on GUN COVEN's initiative system over the 4-day weekend. A little bit of rest makes the brain work so much better.\n\nFollow my itch page for updates \nizzydotpng.itch.io/gun-coven",
-        "createdAt": "2026-11-30T14:25:21.788Z"
-      },
-      "indexedAt": "2026-11-30T14:25:20.943Z",
-      "replyCount": 1,
-      "repostCount": 2,
-      "likeCount": 5,
-      "embed": {
-        "type": "external",
-        "uri": "https://izzydotpng.itch.io/gun-coven/community",
-        "title": "GUN COVEN community",
-        "description": "",
-        "thumb": null
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:ib7naxquxssnwmkbh7zvcauk/app.bsky.feed.post/3n3jvy2q45s2s",
-      "source": "bluesky",
-      "author": {
-        "handle": "cairnpress.ink",
-        "displayName": "warden",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ib7naxquxssnwmkbh7zvcauk/bafkreih7bke2lpqb6f6ehlckjmrcta4sta2yariry4sdjoxcbnnwlz5vvi"
-      },
-      "record": {
-        "text": "Coming this December from Cairn Press: A brand-new book by @zedecksiew.bsky.social! Inspired by Malaysian shadow puppetry and the Eastern zodiac, MACE OF THE MONKEY KING is a roleplaying game AND a pointcrawl adventure through a town laid waste by a divine comet.\n\nwww.kickstarter.com/projects/cai...",
-        "createdAt": "2026-11-30T14:11:22.619Z"
-      },
-      "indexedAt": "2026-11-30T14:11:24.644Z",
-      "replyCount": 1,
-      "repostCount": 45,
-      "likeCount": 92,
-      "embed": {
-        "type": "external",
-        "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king/",
-        "title": "Coming soon: Mace of the Monkey King",
-        "description": "A new tabletop roleplaying game & adventure from Zedeck Siew, inspired by Eastern zodiacs and shadow puppet theatre",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ib7naxquxssnwmkbh7zvcauk/bafkreicku7onticd5uzohb7nr7uunr2qkboenyhjr2tnvfychbzedri2p4"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:nvyye2fqjrf2yebq7h7d2bpq/app.bsky.feed.post/3n3ieixdcl223",
-      "source": "bluesky",
-      "author": {
-        "handle": "hime.vtubers.social",
-        "displayName": "Himeutsugi \u2766 \ud83e\udd9c\ud83e\uddee dice roller vtuber",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:nvyye2fqjrf2yebq7h7d2bpq/bafkreic3ps7kgyks6xo3vsde7mntfbs2ryevezcd26rqp6lvrx6vuubcge"
-      },
-      "record": {
-        "text": "This week's schedule! Lots of TTRPGs this week. I'll be at Grand Archive Dallas Ascent so I won't really be streaming this weekend too much... Wish me luck! I'm not at a high competitive level but I do want to play as much as I can and learn more! <3 #vtubers #vsky",
-        "createdAt": "2026-11-29T23:26:02.368Z"
-      },
-      "indexedAt": "2026-11-29T23:26:04.242Z",
-      "replyCount": 0,
-      "repostCount": 3,
-      "likeCount": 8,
-      "embed": {
-        "type": "images",
-        "images": [
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:nvyye2fqjrf2yebq7h7d2bpq/bafkreiahhbjr7kltz4ccpbmni4tyw5jbqo6po3lj475bxwo2xeqopgbh5q",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:nvyye2fqjrf2yebq7h7d2bpq/bafkreiahhbjr7kltz4ccpbmni4tyw5jbqo6po3lj475bxwo2xeqopgbh5q",
-            "alt": "Hime's stream schedule for the week of November 30 - December 6\n- Armatures mech TTRPG Monday, November 30, 2026 7:00 PM\n- (Harmacists YT) Passing the Torch Uma Musume TTRPG session Wednesday, December 2, 2026 6:30 PM\n- Twilight Sword fantasy/JRPG TTRPG Thursday, December 3, 2026 7:00 PM\n- (Kiera Alycyn's channels) Winter Wonderland charity concert Saturday, December 5, 2026 3:00 PM\n- Abyss Echo Sunday, December 6, 2026 7:00 PM"
-          }
-        ]
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:fs5h4aikxtuyuhok3hlw4pdh/app.bsky.feed.post/3n3hifrz4nc2t",
-      "source": "bluesky",
-      "author": {
-        "handle": "yochaigal.bsky.social",
-        "displayName": "Yochai Gal",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:fs5h4aikxtuyuhok3hlw4pdh/bafkreigh43bws3kqzv6g26wt7f4sz3kdxbiqosj6oh3ujfsobenumxalqq"
-      },
-      "record": {
-        "text": "Jennifer Chin (id brl) made a braile version of Cairn 2e.\n\nI think that's neat!\n\nidbrl.itch.io/cairn-2e-pla...",
-        "createdAt": "2026-11-29T15:03:11.377Z"
-      },
-      "indexedAt": "2026-11-29T15:03:11.947Z",
-      "replyCount": 2,
-      "repostCount": 31,
-      "likeCount": 138,
-      "embed": {
-        "type": "external",
-        "uri": "https://idbrl.itch.io/cairn-2e-players-guide-braille",
-        "title": "Cairn 2e Player's Guide (Braille) by i d brl",
-        "description": "Braille Ready Format (.brf) version",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:fs5h4aikxtuyuhok3hlw4pdh/bafkreiehtp4gr4scboe7n256u4h65taxyyeslbgtcu4cslrauvftlpwpum"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:ujpcbfob4xu4yj5nvi4vbitp/app.bsky.feed.post/3n3fiodi2ns2s",
-      "source": "bluesky",
-      "author": {
-        "handle": "mothmindpress.itch.io",
-        "displayName": "A.C. @ Mothmind Press",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ujpcbfob4xu4yj5nvi4vbitp/bafkreib3zc4z7vmfk4pv3mlggscfh777kcxzldbztnu6odasclt7ht7l7m"
-      },
-      "record": {
-        "text": "As per usual, great haul at Dragonmeet this year. (Cat not bought at Dragonmeet)",
-        "createdAt": "2026-11-28T20:02:38.634Z"
-      },
-      "indexedAt": "2026-11-28T20:02:41.144Z",
-      "replyCount": 1,
-      "repostCount": 2,
-      "likeCount": 16,
-      "embed": {
-        "type": "images",
-        "images": [
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ujpcbfob4xu4yj5nvi4vbitp/bafkreic3bxjcb4plvceo2m4mkr2vwdharxgngv4gehvyccyjungnweyczi",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ujpcbfob4xu4yj5nvi4vbitp/bafkreic3bxjcb4plvceo2m4mkr2vwdharxgngv4gehvyccyjungnweyczi",
-            "alt": "A picture of items bought at Dragonmeet, including the games Orbital Blues, Alien Rpg, Break!, Animon story, Choro Gaiden and the adventure Terminus. Also pictured are two bags of TTRPG themed tea and a tabby cat investigating."
           }
         ]
       },
