@@ -1415,7 +1415,7 @@ PROFILES: dict[str, dict] = {
         "abilities": [
             "Legendary Items [A]",          # PDF heading: "LEGENDARY GEAR"
             "Courageous Determination [A]",
-            "Favored By Fate [B]",          # not in skill lookup; kept as legacy seed
+            "Favored By Fate [B]",
         ],
         "gear": [],
         "notes": {
@@ -3242,7 +3242,6 @@ PROFILES: dict[str, dict] = {
                 "aura":     5,    # Secondary + Excitable (-1 Aura)
             },
             "allegiance":      {"dark": 1, "bright": 0},
-            "allegiance_area": "unaligned",   # blog: "Dark: 1 (No Allegiance)"
         },
         "abilities": [
             "Tiny Toadstool",
@@ -3401,7 +3400,6 @@ PROFILES: dict[str, dict] = {
                 "aura":    10,    # Primary
             },
             "allegiance":      {"dark": 1, "bright": 0},
-            "allegiance_area": "unaligned",   # blog: "Dark: 1 (No Allegiance)"
         },
         "abilities": [
             "Not so Tiny Toadstool",
@@ -3680,6 +3678,7 @@ PROFILES: dict[str, dict] = {
                     "- This Ability can melt even magical materials, "
                     "so it's considered very powerful."
                 ),
+                "effects": [],
             },
             {
                 "name": "Shared Sight",
