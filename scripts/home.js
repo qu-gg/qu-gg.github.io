@@ -91,19 +91,41 @@
   };
 
   const firstImage = (post) => {
-    const images = post.embed && post.embed.images;
-    return images && images.length ? images[0] : null;
+    const embed = post.embed;
+    if (!embed) return null;
+    if (embed.images && embed.images.length) return embed.images[0];
+    if (embed.media && embed.media.images && embed.media.images.length) return embed.media.images[0];
+    return null;
+  };
+
+  const externalEmbed = (post) => {
+    const embed = post.embed;
+    if (!embed) return null;
+    if (embed.type === "external") return embed;
+    if (embed.type === "recordWithMedia" && embed.media && embed.media.type === "external") return embed.media;
+    return null;
+  };
+
+  const domainFor = (value) => {
+    try {
+      return new URL(value).hostname.replace(/^www\./, "");
+    } catch {
+      return "";
+    }
   };
 
   const makeSocialPost = (post) => {
     const author = post.author;
     const display = author.displayName || author.handle;
     const image = firstImage(post);
-    const card = document.createElement("a");
+    const external = image ? null : externalEmbed(post);
+    const card = document.createElement(external ? "div" : "a");
     card.className = "fc-post" + (image ? "" : " is-text");
-    card.href = postUrl(post);
-    card.target = "_blank";
-    card.rel = "noopener";
+    if (!external) {
+      card.href = postUrl(post);
+      card.target = "_blank";
+      card.rel = "noopener";
+    }
 
     const header = document.createElement("header");
     header.className = "fc-who";
@@ -124,30 +146,59 @@
     header.append(identity);
 
     const text = post.record.text || "";
+    const copy = document.createElement("p");
+    copy.className = "fc-copy";
+    copy.textContent = text;
+    const meta = document.createElement("p");
+    meta.className = "fc-meta";
+    meta.textContent = `${post.replyCount || 0} replies · ${post.repostCount || 0} reposts · ${post.likeCount || 0} likes`;
+
     if (image) {
-      const copy = document.createElement("p");
-      copy.className = "fc-copy";
-      copy.textContent = text;
       const img = document.createElement("img");
       img.className = "fc-img";
       img.src = image.fullsize || image.thumb;
       img.alt = image.alt || `${display}'s post image`;
       img.loading = "lazy";
       img.referrerPolicy = "no-referrer";
-      const meta = document.createElement("p");
-      meta.className = "fc-meta";
-      meta.textContent = `${post.replyCount || 0} replies · ${post.repostCount || 0} reposts · ${post.likeCount || 0} likes`;
       card.append(header, copy, img, meta);
+    } else if (external) {
+      const postLink = document.createElement("a");
+      postLink.className = "fc-postlink";
+      postLink.href = postUrl(post);
+      postLink.target = "_blank";
+      postLink.rel = "noopener";
+      postLink.append(header, copy);
+
+      const note = document.createElement("div");
+      note.className = "fc-note has-embed";
+      const embedLink = document.createElement("a");
+      embedLink.className = "fc-embed" + (external.thumb ? "" : " no-thumb");
+      embedLink.href = external.uri || postUrl(post);
+      embedLink.target = "_blank";
+      embedLink.rel = "noopener";
+      if (external.thumb) {
+        const thumb = document.createElement("img");
+        thumb.src = external.thumb;
+        thumb.alt = "";
+        thumb.loading = "lazy";
+        thumb.referrerPolicy = "no-referrer";
+        embedLink.append(thumb);
+      }
+      const embedText = document.createElement("div");
+      embedText.className = "fc-embed-text";
+      const title = document.createElement("b");
+      title.textContent = external.title || external.uri || "External link";
+      const domain = document.createElement("span");
+      domain.textContent = domainFor(external.uri);
+      embedText.append(title, domain);
+      embedLink.append(embedText);
+
+      note.append(embedLink);
+      card.append(postLink, note, meta);
     } else {
       const note = document.createElement("div");
       note.className = "fc-note";
-      const copy = document.createElement("p");
-      copy.className = "fc-copy";
-      copy.textContent = text;
       note.append(copy);
-      const meta = document.createElement("p");
-      meta.className = "fc-meta";
-      meta.textContent = `${post.replyCount || 0} replies · ${post.repostCount || 0} reposts · ${post.likeCount || 0} likes`;
       card.append(header, note, meta);
     }
     return card;
@@ -267,7 +318,7 @@
     .then((data) => {
       const posts = data.posts || [];
       const social = posts
-        .filter((post) => post.source === "bluesky" && firstImage(post))
+        .filter((post) => post.source === "bluesky")
         .sort((a, b) => new Date(b.indexedAt || b.record.createdAt) - new Date(a.indexedAt || a.record.createdAt))
         .slice(0, 9);
       const art = posts
