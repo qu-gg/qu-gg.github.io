@@ -1,1372 +1,473 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BREAK!! Projects | Quagg's Blog-home</title>
-
-    <!-- Open Graph / Link Embed -->
-    <meta property="og:title" content="Studio Quagg's BREAK!! Homebrew">
-    <meta property="og:description" content="A collection of homebrew for the BREAK!! TTRPG system.">
-    <meta property="og:image" content="https://qu-gg.github.io/the-helical-expeditions/cover-page.png">
-    <meta property="og:url" content="https://qu-gg.github.io/break.html">
-    <meta property="og:type" content="website">
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Studio Quagg's BREAK!! Homebrew">
-    <meta name="twitter:description" content="A collection of homebrew for the BREAK!! TTRPG system.">
-    <meta name="twitter:image" content="https://qu-gg.github.io/the-helical-expeditions/cover-page.png">
-
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="break-style.css">
-    <script data-goatcounter="https://quagg.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-    <link rel="alternate" type="application/rss+xml" title="The Helical Expeditions RSS Feed" href="the-helical-expeditions/feed.xml">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BREAK!! Homebrew — Studio Quagg</title>
+  <meta name="description" content="BREAK!! homebrew: The Helical Expeditions, standalone adventures, rules, species, and tools for the Outer World.">
+  <link rel="icon" href="assets/direction-b/q-avatar.jpg">
+  <link rel="alternate" type="application/rss+xml" title="The Helical Expeditions" href="../../the-helical-expeditions/feed.xml">
+  <link rel="stylesheet" href="direction-b.css">
+  <link rel="stylesheet" href="direction-b-break.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="nav-logo">Studio Quagg</a>
-            <button class="nav-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="break.html" class="active">BREAK!! Homebrew</a></li>
-                <li><a href="imperium-shipyard.html">Imperium-Shipyard [MgT1E]</a></li>
-                <li><a href="bnb-loot-generator.html">B&B Loot Generator</a></li>
-            </ul>
+  <main class="site break-site">
+    <div class="d2 breakpage">
+      <header class="bp-masthead">
+        <p class="d2-mark"><a href="index.html" title="Studio Quagg home">Studio <span class="d2-q">Q</span>uagg</a></p>
+      </header>
+
+      <div class="bp-divider" aria-hidden="true"></div>
+
+      <section class="bp-intro" aria-labelledby="hero-title">
+        <div class="bp-introcopy">
+          <h1 class="bp-h1" id="hero-title">BREAK!! <span>Homebrew</span></h1>
+          <p class="bp-lede"><strong>BREAK!!</strong> is an anime and video game inspired TTRPG set in the Outer World - a post-apocalyptic realm of floating islands, derelict mega-structures, and diverse cultures.</p>
+          <p class="bp-byline">Made by Reynaldo Madriñan and Carlo Tartaglia.</p>
+          <p class="bp-hero-links"><a href="https://breakrpg.com/" target="_blank" rel="noopener">Official website ↗</a><a href="https://breakrpg.blogspot.com/" target="_blank" rel="noopener">Dev blog ↗</a></p>
         </div>
-    </nav>
+        <figure class="bp-map">
+          <a class="bp-map-band" href="assets/break/map.png" target="_blank" rel="noopener" aria-label="Open the full Outer World map">
+            <img src="assets/break/map-band.webp" alt="">
+          </a>
+        </figure>
+      </section>
 
-    <!-- Floating Table of Contents -->
-    <nav class="toc-nav visible">
-        <div class="toc-title">Contents</div>
-        <ul class="toc-list">
-            <li><a href="#about">About BREAK!!</a></li>
-            <li class="toc-group">Adventures</li>
-            <li><a href="#helical-expeditions">The Helical Expeditions</a></li>
-            <li><a href="#flight">FLIGHT!!</a></li>
-            <li><a href="#miggins">Mrs. Miggins' Pies</a></li>
-            <li class="toc-group"><a href="#homebrew-rules">Homebrew &amp; Rules</a></li>
-            <li><a href="#adversaries">Adversary Compendium</a></li>
-            <li><a href="#click-traps">CLICK! Traps</a></li>
-            <li><a href="#species">Homebrew Species</a></li>
-            <li><a href="#skyship">Skyship Racing</a></li>
-            <li class="toc-group"><a href="#tools">Tools</a></li>
-            <li><a href="#random-character">Character Generator</a></li>
-            <li><a href="#blog-index">BREAK!! Blog Index</a></li>
-            <li><a href="#converter">QuestlineVTT Converter</a></li>
-            <li><a href="#resources">Other Resources</a></li>
-        </ul>
-    </nav>
 
-    <!-- Main Content -->
-    <main class="main-content break-page">
-        
-        <!-- BREAK!! Info Section -->
-        <section id="about" class="break-intro">
-            <div class="break-info-card">
-                <div class="break-info-content">
-                    <h1><strong><em>BREAK!!</em></strong></h1>
-                    <p class="break-tagline">Made by Reynaldo Madriñan <br>and Carlo Tartaglia.</p>
-                    <p class="break-description">
-                        <strong><em>BREAK!!</em></strong> is an anime and video game inspired TTRPG set in the Outer World - a 
-                        post-apocalyptic realm of floating islands, derelict mega-structures, and diverse cultures.
-                    </p>
-                    <div class="break-links">
-                        <a href="https://breakrpg.com/" target="_blank" class="break-link">Official Website</a>
-                        <a href="https://breakrpg.blogspot.com/" target="_blank" class="break-link">Dev Blog</a>
-                    </div>
-                </div>
-                <div class="break-map-container">
-                    <img src="the-helical-expeditions/outer-world-map.png" alt="The Outer World Map" class="outer-world-map" onclick="openLightbox(this.src)">
-                    <span class="map-caption">The Outer World (click to enlarge)</span>
-                </div>
+      <section id="adventures" class="bp-top bp-top--first" aria-labelledby="adventures-title" data-bp-section>
+        <h2 class="bp-top-heading">
+          <button class="bp-top-head" type="button" id="adventures-title" aria-expanded="true" aria-controls="adventures-body">
+            <span class="bp-top-title">Adventures</span>
+            <span class="bp-top-chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></span>
+          </button>
+        </h2>
+        <div class="bp-top-body" id="adventures-body">
+          <div class="bp-top-inner">
+            <section id="helical" class="bp-subsection bp-subsection--first">
+              <h3 class="bp-subhead">The Helical Expeditions</h3>
+
+        <div class="bp-collection">
+          <div class="bp-prose">
+            <p><strong>The Helical Expeditions</strong> is a collection of 2-3 page adventure modules designed as one-shots for the <strong>BREAK!!</strong> RPG system. Adventures are set across the diverse regions of the Outer World, featuring complete character write-ups, location details, story outlines, and fleshed-out Adventure Sites.</p>
+            <p>These adventures are generally united by a loose framing device - the <em>Helical Archive</em>, a globe-spanning research organization that sends adventurers to investigate mysteries, protect endangered creatures, and explore forgotten ruins. Each module can be run standalone or woven into an ongoing campaign.</p>
+            <div class="bp-note"><p>Some included adventures draw story concept inspiration from the excellent <a href="https://1pagedungeons.itch.io/" target="_blank" rel="noopener">1pagedungeons</a>, <a href="https://moira-games.itch.io/" target="_blank" rel="noopener">Moira Games</a>, and <a href="https://rollandplaypress.com/products/one-shot-wonders" target="_blank" rel="noopener">One-Shot Wonders</a>.</p></div>
+            <p class="bp-disclaimer"><i>The Helical Expeditions is an independent product published under <strong>BREAK!!</strong> RPG's Non-Commercial License and is not affiliated with <strong>BREAK!!</strong>'s creators or publishers.</i></p>
+          </div>
+
+          <figure class="bp-cover">
+            <img src="assets/break/cover.webp" alt="The Helical Expeditions cover">
+            <div class="bp-cover-actions">
+              <a href="../../the-helical-expeditions/helical-expeditions-book.html" target="_blank" rel="noopener">HTML</a>
+              <a href="https://drive.proton.me/urls/1NBFXJ37YG#jJeDd7gF2pmG" target="_blank" rel="noopener">PDF</a>
             </div>
-        </section>
-
-        <!-- Helical Expeditions Introduction -->
-        <section id="helical-expeditions" class="helical-intro">
-            <div class="helical-header">
-                <div class="helical-title-block">
-                    <h2>The Helical Expeditions</h2>
-                    <p class="helical-subtitle">A Collection of One-Shot Adventures</p>
-                </div>
-            </div>
-            
-            <div class="helical-content-row">
-                <div class="helical-description">
-                    <p>
-                        <strong>The Helical Expeditions</strong> is a collection of 2-3 page adventure modules designed 
-                        as one-shots for the <strong><em>BREAK!!</em></strong> RPG system. Adventures are set across the diverse regions of 
-                        the Outer World, featuring complete character write-ups, location details, story outlines, and 
-                        fleshed-out Adventure Sites.
-                    </p>
-                    <p>
-                        These adventures are generally united by a loose framing device - <br>the <em>Helical Archive</em>, a globe-spanning 
-                        research organization that sends adventurers to investigate mysteries, protect endangered creatures, 
-                        and explore forgotten ruins. Each module can be run standalone or woven into an ongoing campaign.
-                    </p>
-                    <div class="inspiration-note">
-                        <p>
-                            Some included adventures draw story concept inspiration from the excellent <strong><a href="https://1pagedungeons.itch.io/" target="_blank" class="inspiration-link">1pagedungeons</a></strong>, <strong><a href="https://moira-games.itch.io/" target="_blank" class="inspiration-link">Moira Games</a></strong>, and <strong><a href="https://rollandplaypress.com/products/one-shot-wonders" target="_blank" class="inspiration-link">One-Shot Wonders</a></strong>.
-                        </p>
-                    </div>
-                    <p class="disclaimer">
-                        <em>The Helical Expeditions is an independent product published under <strong><em>BREAK!!</em></strong> RPG's Non-Commercial License and is not affiliated with <strong><em>BREAK!!</em></strong>'s creators or publishers.</em>
-                    </p>
-                </div>
-                <div class="helical-cover-embed">
-                    <img src="the-helical-expeditions/cover-page.png" alt="The Helical Expeditions" class="cover-image">
-                    <div class="cover-buttons">
-                        <a href="the-helical-expeditions/helical-expeditions-book.html" target="_blank" class="btn-compiler">HTML</a>
-                        <a href="https://drive.proton.me/urls/1NBFXJ37YG#jJeDd7gF2pmG" target="_blank" class="btn-compiler-pdf">PDF</a>
-                        <a href="the-helical-expeditions/feed.xml" target="_blank" class="btn-rss" title="RSS Feed">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
-                                <circle cx="6.18" cy="17.82" r="2.18"/>
-                                <path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9z"/>
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Adventure Blog Timeline -->
-            <div class="adventure-blog">
-                <h3 class="blog-section-title">Included Adventures</h3>
-
-            <!-- Adventure 20: A View Between Time -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">17</span>
-                    <span class="date-month">Feb</span>
-                    <span class="date-year">2026</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>◉ Investigation</span>
-                            <span>◆ Discovery</span>
-                            <span>◉ Observatory</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/20-a-view-between-time.html" target="_blank">A View Between Time</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Profaned Oculory • Eaten Isle • Wistful Dark
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image" style="overflow: hidden; border-radius: 8px;">
-                            <img src="the-helical-expeditions/20) A View Between Time/Pasted image 20260216021359.jpg" alt="A View Between Time" style="object-position: center 30%; width: 175%; margin-left: -47.5%; border-radius: 0;">
-                            <span class="art-source">Art Source: <a href="https://www.artstation.com/artwork/RYZoOO" target="_blank">Pavel Shipilin</a></span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                The Helical Archive's Head Field Researcher believes they've found a mythical Divine Ruler relic buried in the Eaten Isle - and needs the party's help to reach it.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/20-a-view-between-time.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/20) A View Between Time/A View Between Time - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 19: To Deal a Sigil -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">15</span>
-                    <span class="date-month">Feb</span>
-                    <span class="date-year">2026</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>○ Stealth</span>
-                            <span>◆ Acquisition</span>
-                            <span>◆ Dense Bazaar</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/19-to-deal-a-sigil.html" target="_blank">To Deal a Sigil</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Magia • Shard • Wistful Dark
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image" style="overflow: hidden; border-radius: 8px;">
-                            <img src="the-helical-expeditions/19) To Deal a Sigil/Pasted image 20260215021333.jpg" alt="To Deal a Sigil" style="object-position: center 20%;">
-                            <span class="art-source">Art Source: <a href="https://gumroad.com/janurschel" target="_blank">Jan Urschel</a></span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                The party need a Magia Sigil to get into Magia's innermost districts - and fast. The legal route is too slow and the expedited one too expensive, leaving one option: a shady deal in an overcrowded bazaar.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/19-to-deal-a-sigil.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/19) To Deal a Sigil/To Deal a Sigil - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 18: Cog's Finest Gadgeteer -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">12</span>
-                    <span class="date-month">Feb</span>
-                    <span class="date-year">2026</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>⚙ Mechanical</span>
-                            <span>✦ Rescue</span>
-                            <span>⚒ Gadgeteer Workshop</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/18-cogs-finest-gadgeteer.html" target="_blank">Cog's Finest Gadgeteer</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Cog • Stahlfeld • Twilight Meridian
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image" style="overflow: hidden; border-radius: 8px;">
-                            <img src="the-helical-expeditions/18) Cog's Finest Gadgeteer/Pasted image 20260212122300.jpg" alt="Cog's Finest Gadgeteer" style="object-position: center 20%; width: 195%; margin-left: -47.5%;">
-                            <span class="art-source">Art Source: <a href="https://characterdesignreferences.com/artist-of-the-week-14/ryo-yambe" target="_blank">Ryo Yambe</a></span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                The Helical Archive has been expecting time-sensitive orders from Cog's finest gadgeteer - but recent deliveries have arrived late and at noticeably worse quality. Concerned, they've dispatched the party to find out why.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/18-cogs-finest-gadgeteer.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/18) Cog's Finest Gadgeteer/Cog's Finest Gadgeteer - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 17: Mystery of Mrs Miggins' Pies -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">10</span>
-                    <span class="date-month">Feb</span>
-                    <span class="date-year">2026</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>◈ Mysterious</span>
-                            <span>◉ Investigation</span>
-                            <span>✧ Fey Forest</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/17-mystery-of-mrs-miggins-pies.html" target="_blank">Mystery of Mrs Miggins' Pies</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Roost • Murk • Wistful Dark
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/17) Mystery of Mrs Miggins' Pies/Pasted image 20250110140702.png" alt="Mystery of Mrs Miggins' Pies" style="object-position: center 40%;">
-                            <span class="art-source">Art Source: <a href="https://youtu.be/bw99J5G4rsI?t=245" target="_blank">Matt Forsyth</a></span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                Mrs Miggins' pie shop is the first place any self-respecting adventurer would head to on their way into the Murk. When Mundymutts ransack her shop and her secret spice mix is found missing, the party must follow the trail and uncover a rival baker's scheme before the Murk loses its pies for good.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/17-mystery-of-mrs-miggins-pies.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/17) Mystery of Mrs Miggins' Pies/Mystery of Mrs Miggins' Pies - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 16: A Grey Matter -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">08</span>
-                    <span class="date-month">Feb</span>
-                    <span class="date-year">2026</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>░ Drab</span>
-                            <span>◈ Puzzle</span>
-                            <span>✝ Bleak Crypt</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/16-a-grey-matter.html" target="_blank">A Grey Matter</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Prism Sage's Crypt • Night Haven • Twilight Meridian
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/16) A Grey Matter/Pasted image 20260207135223.png" alt="A Grey Matter" style="object-position: center 20%;">
-                            <span class="art-source">Art Source: <a href="https://characterdesignreferences.tumblr.com/post/177517348187/art-by-isaac-jadraque-julys-theme" target="_blank">Isaac Jadraque</a></span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                When a blanket of grey draining all color it touches begins leaking from an ancient Calian crypt, a nearby Night Haven village sends desperate cries for help to the party.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/16-a-grey-matter.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/16) A Grey Matter/A Grey Matter - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 15: They Dug Too Deep -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">30</span>
-                    <span class="date-month">Jan</span>
-                    <span class="date-year">2026</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>☠ Spooky</span>
-                            <span>◎ Investigation</span>
-                            <span>⛏ Haunted Mine</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/15-they-dug-too-deep.html" target="_blank">They Dug Too Deep</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Red Eye Chasm • Hollow Queen's Kingdom • Wistful Dark
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/15) They Dug Too Deep/Pasted image 20260129233126.png" alt="They Dug Too Deep" style="object-position: center bottom;">
-                            <span class="art-source">Art Source: margotxxrose</span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                Professor Galahad Gallant's expedition to unearth an ancient Calian temple has missed their scheduled check-in. Sent to investigate, the party ventures into the wicked Hollow Queen's Kingdom to find the missing crew - only to discover that something old and sinister lurks in the depths below.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/15-they-dug-too-deep.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/15) They Dug Too Deep/They Dug Too Deep - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 14: Nobility Beneath Waves -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">18</span>
-                    <span class="date-month">Jan</span>
-                    <span class="date-year">2026</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>⚠ Dangerous</span>
-                            <span>◆ Acquisition</span>
-                            <span>≈ Deep Sea</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/14-nobility-beneath-waves.html" target="_blank">Nobility Beneath Waves</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Batangis Reef • Galvanus Archipelago • Twilight Meridian
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/14) Nobility Beneath Waves/Pasted image 20260117005937.jpg" alt="Nobility Beneath Waves">
-                            <span class="art-source">Art Source: ???</span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                Citizens of an underwater city have begun abandoning their homes in a trance, drawn toward the otherworldly Batangis Reef. The party must investigate the ancient resting place of an alien creature - and the Asura exploiting its power.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/14-nobility-beneath-waves.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/14) Nobility Beneath Waves/Nobility Beneath Waves - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 13: The Emberclaw Brigade -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">11</span>
-                    <span class="date-month">Jan</span>
-                    <span class="date-year">2026</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>☆ Party</span>
-                            <span>✎ Planning</span>
-                            <span>♨ Tavern</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/13-emberclaw-brigade.html" target="_blank">The Emberclaw Brigade</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Glistening Coast • Taaga • Blazing Garden
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/13) The Emberclaw Brigade/Pasted image 20260110121026.jpg" alt="The Emberclaw Brigade">
-                            <span class="art-source">Art Source: べかさく</span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                When a literal boatload of fiery little salamanders haul an outrageously large fish into a beachside bar and demand a feast, the party must aid the weary bartender in preparing the grand meal - while defending the catch from sworn enemies.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/13-emberclaw-brigade.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/13) The Emberclaw Brigade/The Emberclaw Brigade - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 12: Horror in the Deynali -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">08</span>
-                    <span class="date-month">Jan</span>
-                    <span class="date-year">2026</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>🐟 Fishing Village</span>
-                            <span>⚔ Confrontation</span>
-                            <span>⛵ River Adventure</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/12-horror-in-the-deynali.html" target="_blank">Horror in the Deynali</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Tikuto • Sol Alliance • Blazing Garden
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/12) Horror in the Deynali/Pasted image 20260106101517.jpg" alt="Horror in the Deynali">
-                            <span class="art-source">Art Source: <a href="https://www.artstation.com/artwork/yDD1Qx" target="_blank">Maria Sadre</a></span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                Something wicked has taken root in the Deynali River. An undead horror prowls its depths, corrupting the waters and attacking all who venture near. With the village's boats destroyed and necessary medicinal herbs blocked off, the people of Tikuto need heroes willing to face the creature.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/12-horror-in-the-deynali.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/12) Horror in the Deynali/Horror in the Deynali - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 11: Pity at Portian Docks -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">05</span>
-                    <span class="date-month">Jan</span>
-                    <span class="date-year">2026</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>✿ Light-Hearted</span>
-                            <span>🛡 Defence</span>
-                            <span>⚓ Docks</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/11-pity-at-portian-docks.html" target="_blank">Pity at Portian Docks</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Portia • Galvanus Archipelago • Twilight Meridian
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/11) Pity at Portian Docks/Pasted image 20260104232228.jpg" alt="Pity at Portian Docks">
-                            <span class="art-source">Art Source: <a href="https://www.artstation.com/artwork/xDrQLE" target="_blank">Ru</a></span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                When a torrent of Star Plums smacks the party directly in the face, they are swiftly caught up in the latest mishaps of eternally unlucky sailor, Piti Ful. Poor Piti risks dismissal by an angry admiral with no sense of humor, unless the party can help her.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/11-pity-at-portian-docks.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/11) Pity at Portian Docks/Pity at Portian Docks - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 10: Crystal Clear -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">04</span>
-                    <span class="date-month">Jan</span>
-                    <span class="date-year">2026</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>◈ Mysterious</span>
-                            <span>⚐ Rescue</span>
-                            <span>✧ Crystal Fields</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/10-crystal-clear.html" target="_blank">Crystal Clear?</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            White Moth Opera House • Crystalia • Wistful Dark
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/10) Crystal Clear/Pasted image 20260104143447.jpg" alt="Crystal Clear">
-                            <span class="art-source">Art Source: <a href="https://www.behance.net/gallery/7913437/Ice-World" target="_blank">Andrey Egorov</a></span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                A Helical benefactor has vanished after sneaking off on an ill-advised expedition to tour Crystalia's White Moth Opera House. Contracted to track him down, the party arrives to discover ominous signs that this is no ordinary rescue.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/10-crystal-clear.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/10) Crystal Clear/Crystal Clear - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 9: Day of Rekindled Lights -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">03</span>
-                    <span class="date-month">Jan</span>
-                    <span class="date-year">2026</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>☽ Spooky</span>
-                            <span>◉ Investigation</span>
-                            <span>☠ Haunted Graveyard</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/7-day-of-rekindled-lights.html" target="_blank">Day of Rekindled Lights</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Grim Crossing • Shadowed Lands • Wistful Dark
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/7) Day of Rekindled Lights/Pasted image 20260103204904.png" alt="Day of Rekindled Lights">
-                            <span class="art-source">Art Source: <a href="https://ann_maulina.artstation.com/albums/817972" target="_blank">Ann Maulina</a></span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                On the night before a remembrance ceremony for the Knights of the Lantern, the party find that one fallen Knight is no longer resting in peace. They must work with a local priest to help the Knight's soul find rest before the ceremony, but not all is as holy as it seems for the clergy in town.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/7-day-of-rekindled-lights.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/7) Day of Rekindled Lights/Day of Rekindled Lights - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 8: Of Cats and a Rat -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">31</span>
-                    <span class="date-month">Dec</span>
-                    <span class="date-year">2025</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>◈ Shady</span>
-                            <span>↯ Escape</span>
-                            <span>≋ Sewers</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/9-of-cats-and-a-rat.html" target="_blank">Of Cats and a Rat</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Nyanko • Pride Coast • Blazing Garden
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/9) Of Cats and a Rat/Pasted image 20251231005310.png" alt="City of Nyanko">
-                            <span class="art-source">Art Source: Runescape</span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                The gig? Simple. Head to the Nyanko alleyways, hand off a token, and receive a bag of Puretech Salvage. Despite the simple task completed, things go south for the party when their rendezvous point with their contractor gets busted...while they're there! The party must escape through the city sewers and make it to a safehouse, unnoticed.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/9-of-cats-and-a-rat.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/9) Of Cats and a Rat/Of Cats and a Rat - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 7: Prickly's Prickly Situation -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">29</span>
-                    <span class="date-month">Dec</span>
-                    <span class="date-year">2025</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>⚔ Adventurous</span>
-                            <span>◈ Rescue</span>
-                            <span>◉ Amphitheatre</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/8-pricklys-situation.html" target="_blank">Prickly's Prickly Situation</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Cereus Plateau • Thunda Sands • Blazing Garden
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/8) Pricky's Rest & Recovery/Pasted image 20250217130406.png" alt="Prickly's R&R">
-                            <span class="art-source">Art Source: <a href="https://www.artstation.com/artwork/QXQnJL" target="_blank">Lei Chu</a></span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                When a beloved tavern owner's daughter goes missing, he entrusts the party with the ransom money that has been demanded by a group of hostage takers. The party should expect dangerous dealings in dangerous sands, because nothing in the Thunda Sands is ever simple as a fair trade.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/8-pricklys-situation.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/8) Pricky's Rest & Recovery/Prickly's Prickly Situation - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 6: Hold the Wall -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">27</span>
-                    <span class="date-month">Dec</span>
-                    <span class="date-year">2025</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>☠ Difficult</span>
-                            <span>🛡 Defense</span>
-                            <span>▦ Wall</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/6-hold-the-wall.html" target="_blank">Hold the Wall</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            The Red Wall • Aiden • Wistful Dark
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/6) Hold the Wall/Pasted image 20251227152619.jpg" alt="The Red Wall">
-                            <span class="art-source">Art Source: Full Metal Alchemist</span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                Aiden's Wall has stood for centuries against the Hollow Queen's hordes. When a routine inspection reveals its Spell Engines are failing, an emergency task force is gathered. The party must stand alongside The Red Blades against the "children" of the Queen while repairs are made.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/6-hold-the-wall.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/6) Hold the Wall/Hold the Wall - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 5: Sinking the Float Stone Mine -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">25</span>
-                    <span class="date-month">Dec</span>
-                    <span class="date-year">2025</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>☽ Spooky</span>
-                            <span>🛡 Defense</span>
-                            <span>⛰ Floating Islands</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/5-sinking-float-stone.html" target="_blank">Sinking the Float Stone Mine</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Go Isle's Float Stone Mine • Seven Holy Isles • Twilight Meridian
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image crop-edges">
-                            <img src="the-helical-expeditions/5) Sinking the Float Stone Mine/Pasted image 20251225183900.jpg" alt="Flying near Float Stone Isles">
-                            <span class="art-source">Art Source: <a href="https://www.beanleafpress.com/" target="_blank">Travis Hanson</a></span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                Two witnesses in a floating island mining malpractice whistleblowing scheme have been placed into the party's care. Their testimonies are damning. Can the party escort the whistleblowers to court before someone tries to silence them?
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/5-sinking-float-stone.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/5) Sinking the Float Stone Mine/Sinking the Float Stone Mine - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 4: Forced Landing -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">23</span>
-                    <span class="date-month">Dec</span>
-                    <span class="date-year">2025</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>☠ Dangerous</span>
-                            <span>⚔ Defense</span>
-                            <span>☀ Sand Dunes</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/4-forced-landing.html" target="_blank">Forced Landing!</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Death Valley • No-Folk Land • Blazing Garden
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/4) Forced Landing/Pasted image 20251223010943.jpg" alt="Desert Crash Site">
-                            <span class="art-source">Art Source: <a href="https://mattrhodes.artstation.com/projects/bqXvv?album_id=77988" target="_blank">Matt Rhodes</a></span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                The party find themselves on a flight over the inhospitable Death Valley of No-Folk Land on their way to a research contract up north. A comfortable ride turns turbulent when they crash in the desert.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/4-forced-landing.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/4) Forced Landing/Forced Landing! - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 3: Thunda Circuit -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">22</span>
-                    <span class="date-month">Dec</span>
-                    <span class="date-year">2025</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>✿ Light-Hearted</span>
-                            <span>⚑ Competition</span>
-                            <span>☀ Desert Raceway</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/3-thunda-circuit.html" target="_blank">Thunda Circuit</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Deadstone • Thunda Sands • Blazing Garden
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/3) Thunda Circuit/Pasted image 20251222001353.jpg" alt="Thunda Sands">
-                            <span class="art-source">Art Source: <a href="https://www.shed-works.co.uk/sable" target="_blank">Sable</a></span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                The party sign up as last-minute entrants in the legendary 'Thunda Circuit', and are given their pick of Skimmer Teams to join for the notoriously chaotic race. So, strap yourself in, try to stay inside the Skimmer, and prepare for a thrilling ride.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/3-thunda-circuit.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/3) Thunda Circuit/Thunda Circuit - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 2: Danger for a Rokko-Do -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">20</span>
-                    <span class="date-month">Dec</span>
-                    <span class="date-year">2025</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>◈ Journey</span>
-                            <span>◉ Defense</span>
-                            <span>❄ Snowy Tundra</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/2-danger-for-a-rokko-do.html" target="_blank">Danger for a Rokko-Do</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Winding Pass • Seven Holy Isles • Twilight Meridian
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/2) Danger for a Rokko-Do/Pasted image 20251219221737.jpg" alt="Frozen Tundra">
-                            <span class="art-source">Art Source: <a href="https://vk.com/@cglab-etienne-hebinger-pipeline" target="_blank">Etienne Hebinger</a></span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                Tumble Treks, a Helical conservationist, has tracked a pregnant Prism Rokko-Do to its nesting grounds - but so have poachers. The party must guide Tumble through arctic wilderness and guard the vulnerable mother until she recovers.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/2-danger-for-a-rokko-do.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/2) Danger for a Rokko-Do/Danger for a Rokko-Do - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <!-- Adventure 1: Deal with a Sea Witch -->
-            <article class="blog-post">
-                <div class="post-date">
-                    <span class="date-day">18</span>
-                    <span class="date-month">Dec</span>
-                    <span class="date-year">2025</span>
-                </div>
-                <div class="post-content">
-                    <div class="post-header">
-                        <div class="post-themes">
-                            <span>◈ Mysterious</span>
-                            <span>◉ Investigation</span>
-                            <span>≋ Water-Based</span>
-                        </div>
-                        <h3><a href="the-helical-expeditions/1-fishy-business.html" target="_blank">Deal with a Sea Witch</a></h3>
-                        <div class="post-location">
-                            <span class="location-icon">◆</span>
-                            Dia, Beneath the Waves • Sunken Isles • Twilight Meridian
-                        </div>
-                    </div>
-                    <div class="post-body">
-                        <div class="post-image">
-                            <img src="the-helical-expeditions/1) Fishy Business/Pasted image 20251216002628.png" alt="Flooded City">
-                            <span class="art-source">Art Source: Slawek Fedorczuk</span>
-                        </div>
-                        <div class="post-text">
-                            <p class="post-hook">
-                                Lunch at Patchwork's finest eatery takes a violent turn when the day's catch fights back. With panicked diners fleeing possessed seafood, someone needs to find who - or what - cursed the kitchen.
-                            </p>
-                            <div class="post-links">
-                                <a href="the-helical-expeditions/1-fishy-business.html" target="_blank" class="btn-html">View HTML</a>
-                                <a href="the-helical-expeditions/1) Fishy Business/Deal with a Sea Witch - BREAK!! Adventure.pdf" target="_blank" class="btn-pdf">Download PDF</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-            </div>
-        </section>
-
-        <!-- FLIGHT!! Heist of the Crimson Corsair Section -->
-        <section id="flight" class="helical-intro">
-            <div class="helical-header">
-                <div class="helical-title-block">
-                    <h2>FLIGHT!! Heist of the Crimson Corsair</h2>
-                    <p class="helical-subtitle">A Sky Pirate Heist Adventure</p>
-                </div>
-            </div>
-            
-            <div class="helical-content-row">
-                <div class="helical-description">
-                    <p>
-                        <strong>FLIGHT!! Heist of the Crimson Corsair</strong> is a full-length heist adventure adapted for 
-                        the <strong><em>BREAK!!</em></strong> RPG system. The party joins the Cloudstriders - an infamous band 
-                        of sky mercenaries riding bonded skyrays - to extract a mysterious person from one of the Duke of 
-                        Red Roses' airships. This person holds secrets to accessing the Hall of Truths, a legendary reliquary 
-                        beneath the Shining Sea.
-                    </p>
-                    <p>
-                        Starting <em>in media res</em> aboard the Nightjar, players explore the resort island of Oki Island, 
-                        gather intel at casinos and carnival games, and ultimately decide: will they complete the heist for 
-                        the Cloudstriders, or be tempted by the Duke's offer?
-                    </p>
-                    <div class="inspiration-note">
-                        <p>
-                            This adventure is a <strong><em>BREAK!!</em></strong> adaptation of the wonderful Eberron adventure 
-                            <strong>'Flight of the Magpies'</strong> by Marco Michelutto. Support the original module on 
-                            <a href="https://www.dmsguild.com/browse.php?author=Marco%20Michelutto" target="_blank" class="inspiration-link">DMs Guild</a>!
-                        </p>
-                    </div>
-                    <a href="flight-heist-of-crimson-corsair/FLIGHT_Heist_of_the_Crimson_Corsair.pdf" target="_blank" class="break-link" style="margin-top: 1rem; display: inline-block;">
-                        Download PDF →
-                    </a>
-                    <p class="disclaimer">
-                        <em>FLIGHT!! Heist of the Crimson Corsair is an independent product published under <strong><em>BREAK!!</em></strong> RPG's Non-Commercial License and is not affiliated with <strong><em>BREAK!!</em></strong>'s creators or publishers.</em>
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Mystery of Mrs. Miggins' Pies Section -->
-        <section id="miggins" class="helical-intro">
-            <div class="helical-header">
-                <div class="helical-title-block">
-                    <h2>Mystery of Mrs. Miggins' Pies</h2>
-                    <p class="helical-subtitle">An Introductory Investigation Adventure</p>
-                </div>
-            </div>
-            
-            <div class="helical-content-row">
-                <div class="helical-description">
-                    <p>
-                        <strong>Mystery of Mrs. Miggins' Pies</strong> is an introductory adventure designed for 2-4 Rank 2 
-                        Adventurers, perfect for new groups learning the <strong><em>BREAK!!</em></strong> system. When 
-                        Mundymutts ransack the legendary pie shop and steal Mrs. Miggins' secret spice mix, the party must 
-                        investigate the crime and uncover a jealous rival's plot.
-                    </p>
-                    <p>
-                        Set in the stilt-raised village of Roost on the edge of the Murk, this adventure introduces players 
-                        to core mechanics including Negotiation, Journey hazards, Exploration, and Combat while weaving a 
-                        lighthearted mystery with memorable NPCs like the tattoo-punk elf Mrs. Miggins and the dramatically 
-                        armored Symon "the Pieman."
-                    </p>
-                    <div class="inspiration-note">
-                        <p>
-                            This adventure is a <strong><em>BREAK!!</em></strong> adaptation of the wonderful adventure 
-                            <strong>'The Goblins and the Pie Shop'</strong> by guyeatsfood. Support the original 
-                            on <a href="https://burnafterrunningrpg.com/2018/01/08/the-goblins-and-the-pie-shop-a-1st-level-dd-adventure/" target="_blank" class="inspiration-link">here</a>!
-                        </p>
-                    </div>
-                    <a href="mystery-of-miggins-pies/The%20Mystery%20of%20Mrs.%20Miggins'%20Pies.pdf" target="_blank" class="break-link" style="margin-top: 1rem; display: inline-block;">
-                        Download PDF →
-                    </a>
-                    <p class="disclaimer">
-                        <em>Mystery of Mrs. Miggins' Pies is an independent product published under <strong><em>BREAK!!</em></strong> RPG's Non-Commercial License and is not affiliated with <strong><em>BREAK!!</em></strong>'s creators or publishers.</em>
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <div class="break-section-group break-section-group-homebrew" aria-labelledby="homebrew-rules-title">
-            <header id="homebrew-rules" class="break-group-heading">
-                <h2 id="homebrew-rules-title">Homebrew &amp; Rules</h2>
-                <span aria-hidden="true"></span>
-            </header>
-
-        <!-- Homebrew Adversary/Item Compendium Section -->
-        <section id="adversaries" class="helical-intro">
-            <div class="helical-header">
-                <div class="helical-title-block">
-                    <h2>Community Homebrew Compendium</h2>
-                    <p class="helical-subtitle">Community-Driven Adversaries & Items</p>
-                </div>
-            </div>
-            
-            <div class="adversary-section-vertical">
-                <p>
-                    A public compendium of <strong><em>BREAK!!</em></strong> homebrewed Adversaries and Items in a quick-to-digest 
-                    format. It's intentionally light on flavor/art/etc to make it as easy as possible to search up an 
-                    Adversary or Item on the fly and run with it.
-                </p>
-                <p>
-                    <strong>Want to contribute?</strong> The sheet includes a Google Form to submit your own homebrew 
-                    creations.
-                </p>
-                <div class="adversary-image-container">
-                    <img src="homebrew-adversary-sheet/homebrew-adversary-sheet.png" 
-                         alt="Homebrew Adversary Sheet Preview" 
-                         onclick="openLightbox(this.src)"
-                         style="cursor: pointer; max-width: 100%; border-radius: 8px; margin-top: 1.5rem; box-shadow: 0 4px 20px rgba(0,0,0,0.3);">
-                </div>
-                <a href="break-homebrew-adversary-compendium.html" class="break-link" style="margin-top: 1rem; display: inline-block;">
-                    Adversary Compendium →
-                </a>
-                <a href="break-homebrew-item-compendium.html" class="break-link" style="margin-top: 1rem; display: inline-block;">
-                    Item Compendium →
-                </a>
-                <a href="https://docs.google.com/spreadsheets/d/1v-w7FDshDTHNeUfQCivfJXWHy-yW8DsHS41cVS8Peq0/edit?usp=sharing" target="_blank" class="break-link" style="margin-top: 1rem; display: inline-block;">
-                    Original Google Sheet →
-                </a>
-            </div>
-        </section>
-
-        <!-- CLICK! Traps Section -->
-        <section id="click-traps" class="helical-intro">
-            <div class="helical-header">
-                <div class="helical-title-block">
-                    <h2>CLICK! Traps</h2>
-                    <p class="helical-subtitle">A Simple Trap System for BREAK!!</p>
-                </div>
-            </div>
-            
-            <div class="helical-content-row">
-                <div class="helical-cover-container">
-                    <img src="blog/images/CLICK!Traps.webp" 
-                         alt="CLICK! Traps Reference Table" 
-                         class="helical-cover"
-                         onclick="openLightbox(this.src)"
-                         style="cursor: pointer;">
-                </div>
-                <div class="helical-description">
-                    <p>
-                        With permission by <a href="https://linktr.ee/victorseventv" target="_blank">VictorSeven</a>, I am happy to present his <strong><em>BREAK!!</em></strong> adaptation of the <a href="https://www.reddit.com/r/dndnext/comments/c3pg08/dm_tip_simple_trap_system_building_on_the_click/" target="_blank"><strong>CLICK! Trap</strong></a> system in a consolidated format here! It was published on the official community Discord some time ago and I've been wanting a nice URL to send people to instead. I hope this finds some use in terrorizing your players!
-                    </p>
-                    <p>
-                        <strong>The mechanics are straightforward:</strong> when a player unknowingly triggers a Trap, you announce CLICK! and all players freeze. Go around the table, and see what their reaction is. Most reactions will fall into 3 categories: <strong>Prone</strong>, <strong>Jump</strong>, or <strong>Brace</strong>. Depending on what specific trap it is, the chosen reaction might incur an Edge or a Snag on the resulting Check to save. Failed Checks either directly apply the Failure Result or require a follow-up roll on the relevant Result Table.
-                    </p>
-                    <a href="blog/posts-html/2026-06-17-click-traps-for-break.html" class="break-link" style="margin-top: 1rem; display: inline-block;">
-                        Read the Full Post →
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Homebrew Species Section -->
-        <section id="species" class="helical-intro">
-            <div class="helical-header">
-                <div class="helical-title-block">
-                    <h2>Homebrew Species</h2>
-                    <p class="helical-subtitle">Custom Folk for the Outer World</p>
-                </div>
-            </div>
-            
-            <div class="species-section">
-                <p>
-                    Custom species created for <strong><em>BREAK!!</em></strong> campaigns. Each species page follows 
-                    the format found in the core rulebook with lore, outlook, and mechanical abilities.
-                </p>
-                
-                <div class="species-grid">
-                    <!-- Shimmershells -->
-                    <a href="break-homebrew-species/shimmershells.html" target="_blank" class="species-card">
-                        <div class="species-image-container">
-                            <img src="break-homebrew-species/shimmershells-1.png" alt="Shimmershells">
-                        </div>
-                        <div class="species-info">
-                            <h3>Shimmershells</h3>
-                            <p class="species-tagline">Crustacean Custodians of Balance</p>
-                            <p class="species-desc">
-                                Squat, iridescent crustaceans who walk on four legs and use the front 
-                                two as arms. When a colony of calm sea creatures grazed on magical fungi 
-                                after the Sundering, well, the results speak for themselves.
-                            </p>
-                            <span class="species-size">Small Species</span>
-                        </div>
-                    </a>
-                    
-                    <!-- Stiltkin -->
-                    <a href="break-homebrew-species/stiltkin.html" target="_blank" class="species-card">
-                        <div class="species-image-container">
-                            <img src="break-homebrew-species/stiltkin-1.png" alt="Stiltkin" style="transform: scale(1.6) translateX(15%) translateY(-15%);">
-                        </div>
-                        <div class="species-info">
-                            <h3>Stiltkin</h3>
-                            <p class="species-tagline">Contemplative Fishers of the Murk</p>
-                            <p class="species-desc">
-                                Towering avian folk with hollow bones and fine, hair-like feathers. These 
-                                reserved observers have always lived in the Murk, their patient philosophies 
-                                shaped by seasons of spear-fishing and basket-weaving.
-                            </p>
-                            <span class="species-size">Medium Species (Tall)</span>
-                        </div>
-                    </a>
-
-                    <!-- Pricklefolk -->
-                    <a href="break-homebrew-species/pricklefolk.html" target="_blank" class="species-card">
-                        <div class="species-image-container">
-                            <img src="break-homebrew-species/pricklefolk-1.png" alt="Pricklefolk" style="transform: scale(1.6) translateY(-15%);">
-                        </div>
-                        <div class="species-info">
-                            <h3>Pricklefolk</h3>
-                            <p class="species-tagline">Friendly Cacti of Thunda Sands</p>
-                            <p class="species-desc">
-                                Stubby, thorny folk who waddle through the desert with open arms and open 
-                                homes. Their rest-and-recoveries dot the Cereus Plateau, welcoming any 
-                                and all - even the Thunda Barbarians keep things civil here.
-                            </p>
-                            <span class="species-size">Small Species</span>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skyship Racing Ruleset Section -->
-        <section id="skyship" class="helical-intro">
-            <div class="helical-header">
-                <div class="helical-title-block">
-                    <h2>Skyship Racing Ruleset</h2>
-                    <p class="helical-subtitle">Quick Mechanics for Races & Escapes</p>
-                </div>
-            </div>
-            
-            <div class="helical-content-row">
-                <div class="helical-cover-container">
-                    <img src="skyship-ruleset/atomhawk-atomhawk-website-cristian-vasquez-watermarked.jpg" 
-                         alt="Skyship Racing Art" 
-                         class="helical-cover"
-                         onclick="openLightbox(this.src)"
-                         style="cursor: pointer;">
-                    <p class="art-source">Art: <a href="https://www.artstation.com/artwork/8wqAnq" target="_blank">Source</a> · <a href="https://www.artstation.com/aenigmatic_mind" target="_blank">Cristian Alberto Vasquez</a></p>
-                </div>
-                <div class="helical-description">
-                    <p>
-                        Quick mechanics for racing Skyships in either a 'deathrun'-style race or in a dangerous escape scene. 
-                        Designed to be light enough to pick up and run in a session while still allowing for the usual 
-                        <strong><em>BREAK!!</em></strong> shenanigans.
-                    </p>
-                    <a href="skyship-ruleset/A%20Simple%20Rulset%20for%20Skyship%20Racing-1.pdf" target="_blank" class="break-link" style="margin-top: 1rem; display: inline-block;">
-                        Download PDF →
-                    </a>
-                </div>
-            </div>
-        </section>
+          </figure>
         </div>
 
-        <div class="break-section-group break-section-group-tools" aria-labelledby="tools-title">
-            <header id="tools" class="break-group-heading">
-                <h2 id="tools-title">Tools</h2>
-                <span aria-hidden="true"></span>
-            </header>
+        <div class="bp-advsep"><span>Modules include</span></div>
+        <div class="bp-advshell" role="group" data-break-carousel aria-roledescription="carousel" aria-label="The Helical Expeditions adventures">
+          <button class="bp-advnav bp-advprev" type="button" aria-label="Previous adventure" aria-controls="helical-adventures">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg>
+          </button>
+          <ol class="bp-advviewport" id="helical-adventures" aria-label="The Helical Expeditions adventures">
+          <li class="bp-adv">
+            <div class="bp-date"><b>17</b><span>Feb 2026</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/20-a-view-between-time.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-20.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/20-a-view-between-time.html" target="_blank" rel="noopener">A View Between Time</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Profaned Oculory · Eaten Isle · Wistful Dark</span> · <span class="bp-themes">Investigation · Discovery · Observatory</span></p>
+              <p class="bp-hook">The Helical Archive's Head Field Researcher believes they've found a mythical Divine Ruler relic buried in the Eaten Isle - and needs the party's help to reach it.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/20-a-view-between-time.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/20) A View Between Time/A View Between Time - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Pavel Shipilin</span></p>
+            </div>
+          </li>
 
-        <!-- BREAK!! Random Character Generator Section -->
-        <section id="random-character" class="helical-intro">
-            <div class="helical-header">
-                <div class="helical-title-block">
-                    <h2>BREAK!! Random Character Generator</h2>
-                    <p class="helical-subtitle">Complete Adventurers at Any Rank</p>
-                </div>
+          <li class="bp-adv">
+            <div class="bp-date"><b>15</b><span>Feb 2026</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/19-to-deal-a-sigil.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-19.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/19-to-deal-a-sigil.html" target="_blank" rel="noopener">To Deal a Sigil</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Magia · Shard · Wistful Dark</span> · <span class="bp-themes">Stealth · Acquisition · Dense Bazaar</span></p>
+              <p class="bp-hook">The party need a Magia Sigil to get into Magia's innermost districts - and fast. The legal route is too slow and the expedited one too expensive, leaving one option: a shady deal in an overcrowded bazaar.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/19-to-deal-a-sigil.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/19) To Deal a Sigil/To Deal a Sigil - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Jan Urschel</span></p>
             </div>
+          </li>
 
-            <div class="helical-content-row">
-                <div class="helical-cover-container">
-                    <img src="break-random-character/BREAKRandomCharacter.webp"
-                         alt="BREAK!! Random Character Generator Preview"
-                         class="helical-cover"
-                         onclick="openLightbox(this.src)"
-                         style="cursor: pointer;">
-                </div>
-                <div class="helical-description">
-                    <p>
-                        A rules-following generator for rolling complete <strong><em>BREAK!!</em></strong> characters at any Rank.
-                        Includes official expanded blog Callings and Species (e.g., Hoppalongs), resolves abilities and character choices,
-                        and can automatically spend a Gear Budget while keeping purchases within Inventory limits.
-                    </p>
-                    <a href="break-random-character/index.html" class="break-link" style="margin-top: 1rem; display: inline-block;">
-                        Open Character Generator →
-                    </a>
-                </div>
+          <li class="bp-adv">
+            <div class="bp-date"><b>12</b><span>Feb 2026</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/18-cogs-finest-gadgeteer.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-18.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/18-cogs-finest-gadgeteer.html" target="_blank" rel="noopener">Cog's Finest Gadgeteer</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Cog · Stahlfeld · Twilight Meridian</span> · <span class="bp-themes">Mechanical · Rescue · Gadgeteer Workshop</span></p>
+              <p class="bp-hook">The Helical Archive has been expecting time-sensitive orders from Cog's finest gadgeteer - but recent deliveries have arrived late and at noticeably worse quality. Concerned, they've dispatched the party to find out why.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/18-cogs-finest-gadgeteer.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/18) Cog's Finest Gadgeteer/Cog's Finest Gadgeteer - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Ryo Yambe</span></p>
             </div>
-        </section>
+          </li>
 
-        <!-- BREAK!! Blog Index Section -->
-        <section id="blog-index" class="helical-intro">
-            <div class="helical-header">
-                <div class="helical-title-block">
-                    <h2>BREAK!! Blog Index</h2>
-                    <p class="helical-subtitle">Searchable Glossary of BREAK!!'s Blog</p>
-                </div>
+          <li class="bp-adv">
+            <div class="bp-date"><b>10</b><span>Feb 2026</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/17-mystery-of-mrs-miggins-pies.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-17.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/17-mystery-of-mrs-miggins-pies.html" target="_blank" rel="noopener">Mystery of Mrs. Miggins&#39; Pies</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Roost · Murk · Wistful Dark</span> · <span class="bp-themes">Mysterious · Investigation · Fey Forest</span></p>
+              <p class="bp-hook">Mrs Miggins' pie shop is the first place any self-respecting adventurer would head to on their way into the Murk. When Mundymutts ransack her shop and her secret spice mix is found missing, the party must follow the trail and uncover a rival baker's scheme before the Murk loses its pies for good.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/17-mystery-of-mrs-miggins-pies.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/17) Mystery of Mrs Miggins' Pies/Mystery of Mrs Miggins' Pies - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Matt Forsyth</span></p>
             </div>
-            
-            <div class="helical-content-row">
-                <div class="helical-cover-container">
-                    <img src="break-blog-index/BreakBlogIndex.webp" 
-                         alt="BREAK!! Blog Index Preview" 
-                         class="helical-cover"
-                         onclick="openLightbox(this.src)"
-                         style="cursor: pointer;">
-                </div>
-                <div class="helical-description">
-                    <p>
-                        A searchable index of the official <a href="https://breakrpg.com/blogs/news" target="_blank"><strong><em>BREAK!!</em></strong> blog</a>. 
-                        Contains a curated glossary of specific terms, e.g. species, callings, world lore, etc., with links to the original blog posts that mention them.
-                    </p>
-                    <a href="break-blog-index/glossary.html" class="break-link" style="margin-top: 1rem; display: inline-block;">
-                        Open Blog Index →
-                    </a>
-                </div>
-            </div>
-        </section>
+          </li>
 
-        <!-- Character Converter Section -->
-        <section id="converter" class="helical-intro">
-            <div class="helical-header">
-                <div class="helical-title-block">
-                    <h2>Break-Sheet x Questline VTT Converter</h2>
-                    <p class="helical-subtitle">Break-Sheet → Questline VTT</p>
-                </div>
+          <li class="bp-adv">
+            <div class="bp-date"><b>08</b><span>Feb 2026</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/16-a-grey-matter.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-16.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/16-a-grey-matter.html" target="_blank" rel="noopener">A Grey Matter</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Prism Sage's Crypt · Night Haven · Twilight Meridian</span> · <span class="bp-themes">Drab · Puzzle · Bleak Crypt</span></p>
+              <p class="bp-hook">When a blanket of grey draining all color it touches begins leaking from an ancient Calian crypt, a nearby Night Haven village sends desperate cries for help to the party.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/16-a-grey-matter.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/16) A Grey Matter/A Grey Matter - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Isaac Jadraque</span></p>
             </div>
-            
-            <div class="helical-content-row">
-                <div class="helical-cover-container">
-                    <img src="break-questline-convertor/break-questline-convertor.png" 
-                         alt="Character Converter Preview" 
-                         class="helical-cover"
-                         onclick="openLightbox(this.src)"
-                         style="cursor: pointer;">
-                </div>
-                <div class="helical-description">
-                    <p>
-                        A simple conversion tool for porting characters created in 
-                        <a href="https://nboughton.uk/apps/break-sheet/#/" target="_blank"><strong>Break-Sheet</strong></a> 
-                        to <a href="https://questlinevtt.com/home" target="_blank"><strong>Questline VTT</strong></a>. 
-                        Handles identity, abilities, inventory, weapons, and allegiances - just paste your JSON and convert!
-                    </p>
-                    <a href="break-questline-convertor/index.html" class="break-link" style="margin-top: 1rem; display: inline-block;">
-                        Open Converter →
-                    </a>
-                </div>
-            </div>
-        </section>
+          </li>
 
-        <!-- Other Resources -->
-        <section id="resources" class="resources-section">
-            <h2 class="blog-section-title">Other Resources</h2>
-            <div class="resources-grid">
-                <a href="https://github.com/qu-gg/break-dice-bot" target="_blank" class="resource-card">
-                    <h3>BREAK!! Dice Bot</h3>
-                    <p>Discord bot for checks and contests</p>
-                </a>
-                <a href="https://github.com/qu-gg/break-obsidian-templates" target="_blank" class="resource-card">
-                    <h3>Obsidian Templates</h3>
-                    <p>Note templates for campaign management</p>
-                </a>
-                <a href="the-helical-expeditions/break-adventure-template.html" target="_blank" class="resource-card">
-                    <h3>Adventure Template</h3>
-                    <p>HTML template for one-shot adventures</p>
-                </a>
+          <li class="bp-adv">
+            <div class="bp-date"><b>30</b><span>Jan 2026</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/15-they-dug-too-deep.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-15.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/15-they-dug-too-deep.html" target="_blank" rel="noopener">They Dug Too Deep</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Red Eye Chasm · Hollow Queen's Kingdom · Wistful Dark</span> · <span class="bp-themes">Spooky · Investigation · Haunted Mine</span></p>
+              <p class="bp-hook">Professor Galahad Gallant's expedition to unearth an ancient Calian temple has missed their scheduled check-in. Sent to investigate, the party ventures into the wicked Hollow Queen's Kingdom to find the missing crew - only to discover that something old and sinister lurks in the depths below.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/15-they-dug-too-deep.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/15) They Dug Too Deep/They Dug Too Deep - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: margotxxrose</span></p>
             </div>
-        </section>
+          </li>
+
+          <li class="bp-adv">
+            <div class="bp-date"><b>18</b><span>Jan 2026</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/14-nobility-beneath-waves.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-14.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/14-nobility-beneath-waves.html" target="_blank" rel="noopener">Nobility Beneath Waves</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Batangis Reef · Galvanus Archipelago · Twilight Meridian</span> · <span class="bp-themes">Dangerous · Acquisition · Deep Sea</span></p>
+              <p class="bp-hook">Citizens of an underwater city have begun abandoning their homes in a trance, drawn toward the otherworldly Batangis Reef. The party must investigate the ancient resting place of an alien creature - and the Asura exploiting its power.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/14-nobility-beneath-waves.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/14) Nobility Beneath Waves/Nobility Beneath Waves - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Unknown</span></p>
+            </div>
+          </li>
+
+          <li class="bp-adv is-active">
+            <div class="bp-date"><b>11</b><span>Jan 2026</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/13-emberclaw-brigade.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-13.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/13-emberclaw-brigade.html" target="_blank" rel="noopener">The Emberclaw Brigade</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Glistening Coast · Taaga · Blazing Garden</span> · <span class="bp-themes">Party · Planning · Tavern</span></p>
+              <p class="bp-hook">When a literal boatload of fiery little salamanders haul an outrageously large fish into a beachside bar and demand a feast, the party must aid the weary bartender in preparing the grand meal - while defending the catch from sworn enemies.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/13-emberclaw-brigade.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/13) The Emberclaw Brigade/The Emberclaw Brigade - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: べかさく</span></p>
+            </div>
+          </li>
+
+          <li class="bp-adv">
+            <div class="bp-date"><b>08</b><span>Jan 2026</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/12-horror-in-the-deynali.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-12.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/12-horror-in-the-deynali.html" target="_blank" rel="noopener">Horror in the Deynali</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Tikuto · Sol Alliance · Blazing Garden</span> · <span class="bp-themes">Fishing Village · Confrontation · River Adventure</span></p>
+              <p class="bp-hook">Something wicked has taken root in the Deynali River. An undead horror prowls its depths, corrupting the waters and attacking all who venture near. With the village's boats destroyed and necessary medicinal herbs blocked off, the people of Tikuto need heroes willing to face the creature.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/12-horror-in-the-deynali.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/12) Horror in the Deynali/Horror in the Deynali - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Maria Sadre</span></p>
+            </div>
+          </li>
+
+          <li class="bp-adv">
+            <div class="bp-date"><b>05</b><span>Jan 2026</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/11-pity-at-portian-docks.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-11.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/11-pity-at-portian-docks.html" target="_blank" rel="noopener">Pity at Portian Docks</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Portia · Galvanus Archipelago · Twilight Meridian</span> · <span class="bp-themes">Light-Hearted · Defence · Docks</span></p>
+              <p class="bp-hook">When a torrent of Star Plums smacks the party directly in the face, they are swiftly caught up in the latest mishaps of eternally unlucky sailor, Piti Ful. Poor Piti risks dismissal by an angry admiral with no sense of humor, unless the party can help her.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/11-pity-at-portian-docks.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/11) Pity at Portian Docks/Pity at Portian Docks - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Ru</span></p>
+            </div>
+          </li>
+
+          <li class="bp-adv">
+            <div class="bp-date"><b>04</b><span>Jan 2026</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/10-crystal-clear.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-10.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/10-crystal-clear.html" target="_blank" rel="noopener">Crystal Clear?</a></h3>
+              <p class="bp-meta"><span class="bp-loc">White Moth Opera House · Crystalia · Wistful Dark</span> · <span class="bp-themes">Mysterious · Rescue · Crystal Fields</span></p>
+              <p class="bp-hook">A Helical benefactor has vanished after sneaking off on an ill-advised expedition to tour Crystalia's White Moth Opera House. Contracted to track him down, the party arrives to discover ominous signs that this is no ordinary rescue.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/10-crystal-clear.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/10) Crystal Clear/Crystal Clear - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Andrey Egorov</span></p>
+            </div>
+          </li>
+
+          <li class="bp-adv">
+            <div class="bp-date"><b>03</b><span>Jan 2026</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/7-day-of-rekindled-lights.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-09.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/7-day-of-rekindled-lights.html" target="_blank" rel="noopener">Day of Rekindled Lights</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Grim Crossing · Shadowed Lands · Wistful Dark</span> · <span class="bp-themes">Spooky · Investigation · Haunted Graveyard</span></p>
+              <p class="bp-hook">On the night before a remembrance ceremony for the Knights of the Lantern, the party find that one fallen Knight is no longer resting in peace. They must work with a local priest to help the Knight's soul find rest before the ceremony, but not all is as holy as it seems for the clergy in town.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/7-day-of-rekindled-lights.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/7) Day of Rekindled Lights/Day of Rekindled Lights - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Ann Maulina</span></p>
+            </div>
+          </li>
+
+          <li class="bp-adv">
+            <div class="bp-date"><b>31</b><span>Dec 2025</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/9-of-cats-and-a-rat.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-08.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/9-of-cats-and-a-rat.html" target="_blank" rel="noopener">Of Cats and a Rat</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Nyanko · Pride Coast · Blazing Garden</span> · <span class="bp-themes">Shady · Escape · Sewers</span></p>
+              <p class="bp-hook">The gig? Simple. Head to the Nyanko alleyways, hand off a token, and receive a bag of Puretech Salvage. Despite the simple task completed, things go south for the party when their rendezvous point with their contractor gets busted...while they're there! The party must escape through the city sewers and make it to a safehouse, unnoticed.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/9-of-cats-and-a-rat.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/9) Of Cats and a Rat/Of Cats and a Rat - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Runescape</span></p>
+            </div>
+          </li>
+
+          <li class="bp-adv">
+            <div class="bp-date"><b>29</b><span>Dec 2025</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/8-pricklys-situation.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-07.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/8-pricklys-situation.html" target="_blank" rel="noopener">Prickly's Prickly Situation</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Cereus Plateau · Thunda Sands · Blazing Garden</span> · <span class="bp-themes">Adventurous · Rescue · Amphitheatre</span></p>
+              <p class="bp-hook">When a beloved tavern owner's daughter goes missing, he entrusts the party with the ransom money that has been demanded by a group of hostage takers. The party should expect dangerous dealings in dangerous sands, because nothing in the Thunda Sands is ever simple as a fair trade.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/8-pricklys-situation.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/8) Pricky's Rest &amp; Recovery/Prickly's Prickly Situation - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Lei Chu</span></p>
+            </div>
+          </li>
+
+          <li class="bp-adv">
+            <div class="bp-date"><b>27</b><span>Dec 2025</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/6-hold-the-wall.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-06.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/6-hold-the-wall.html" target="_blank" rel="noopener">Hold the Wall</a></h3>
+              <p class="bp-meta"><span class="bp-loc">The Red Wall · Aiden · Wistful Dark</span> · <span class="bp-themes">Difficult · Defense · Wall</span></p>
+              <p class="bp-hook">Aiden's Wall has stood for centuries against the Hollow Queen's hordes. When a routine inspection reveals its Spell Engines are failing, an emergency task force is gathered. The party must stand alongside The Red Blades against the "children" of the Queen while repairs are made.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/6-hold-the-wall.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/6) Hold the Wall/Hold the Wall - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Full Metal Alchemist</span></p>
+            </div>
+          </li>
+
+          <li class="bp-adv">
+            <div class="bp-date"><b>25</b><span>Dec 2025</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/5-sinking-float-stone.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-05.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/5-sinking-float-stone.html" target="_blank" rel="noopener">Sinking the Float Stone Mine</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Go Isle's Float Stone Mine · Seven Holy Isles · Twilight Meridian</span> · <span class="bp-themes">Spooky · Defense · Floating Islands</span></p>
+              <p class="bp-hook">Two witnesses in a floating island mining malpractice whistleblowing scheme have been placed into the party's care. Their testimonies are damning. Can the party escort the whistleblowers to court before someone tries to silence them?</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/5-sinking-float-stone.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/5) Sinking the Float Stone Mine/Sinking the Float Stone Mine - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Travis Hanson</span></p>
+            </div>
+          </li>
+
+          <li class="bp-adv">
+            <div class="bp-date"><b>23</b><span>Dec 2025</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/4-forced-landing.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-04.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/4-forced-landing.html" target="_blank" rel="noopener">Forced Landing!</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Death Valley · No-Folk Land · Blazing Garden</span> · <span class="bp-themes">Dangerous · Defense · Sand Dunes</span></p>
+              <p class="bp-hook">The party find themselves on a flight over the inhospitable Death Valley of No-Folk Land on their way to a research contract up north. A comfortable ride turns turbulent when they crash in the desert.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/4-forced-landing.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/4) Forced Landing/Forced Landing! - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Matt Rhodes</span></p>
+            </div>
+          </li>
+
+          <li class="bp-adv">
+            <div class="bp-date"><b>22</b><span>Dec 2025</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/3-thunda-circuit.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-03.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/3-thunda-circuit.html" target="_blank" rel="noopener">Thunda Circuit</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Deadstone · Thunda Sands · Blazing Garden</span> · <span class="bp-themes">Light-Hearted · Competition · Desert Raceway</span></p>
+              <p class="bp-hook">The party sign up as last-minute entrants in the legendary 'Thunda Circuit', and are given their pick of Skimmer Teams to join for the notoriously chaotic race. So, strap yourself in, try to stay inside the Skimmer, and prepare for a thrilling ride.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/3-thunda-circuit.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/3) Thunda Circuit/Thunda Circuit - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Sable</span></p>
+            </div>
+          </li>
+
+          <li class="bp-adv">
+            <div class="bp-date"><b>20</b><span>Dec 2025</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/2-danger-for-a-rokko-do.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-02.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/2-danger-for-a-rokko-do.html" target="_blank" rel="noopener">Danger for a Rokko-Do</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Winding Pass · Seven Holy Isles · Twilight Meridian</span> · <span class="bp-themes">Journey · Defense · Snowy Tundra</span></p>
+              <p class="bp-hook">Tumble Treks, a Helical conservationist, has tracked a pregnant Prism Rokko-Do to its nesting grounds - but so have poachers. The party must guide Tumble through arctic wilderness and guard the vulnerable mother until she recovers.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/2-danger-for-a-rokko-do.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/2) Danger for a Rokko-Do/Danger for a Rokko-Do - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Etienne Hebinger</span></p>
+            </div>
+          </li>
+
+          <li class="bp-adv">
+            <div class="bp-date"><b>18</b><span>Dec 2025</span></div>
+            <a class="bp-thumb" href="../../the-helical-expeditions/1-fishy-business.html" target="_blank" rel="noopener"><img src="assets/break/adv/adv-01.webp" alt="" loading="lazy"></a>
+            <div class="bp-advbody">
+              <h3><a href="../../the-helical-expeditions/1-fishy-business.html" target="_blank" rel="noopener">Deal with a Sea Witch</a></h3>
+              <p class="bp-meta"><span class="bp-loc">Dia, Beneath the Waves · Sunken Isles · Twilight Meridian</span> · <span class="bp-themes">Mysterious · Investigation · Water-Based</span></p>
+              <p class="bp-hook">Lunch at Patchwork's finest eatery takes a violent turn when the day's catch fights back. With panicked diners fleeing possessed seafood, someone needs to find who - or what - cursed the kitchen.</p>
+              <p class="bp-advlinks"><a href="../../the-helical-expeditions/1-fishy-business.html" target="_blank" rel="noopener">HTML</a><a href="../../the-helical-expeditions/1) Fishy Business/Deal with a Sea Witch - BREAK!! Adventure.pdf" target="_blank" rel="noopener">PDF</a><span class="bp-art">Art: Slawek Fedorczuk</span></p>
+            </div>
+          </li>
+          </ol>
+          <button class="bp-advnav bp-advnext" type="button" aria-label="Next adventure" aria-controls="helical-adventures">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
         </div>
-    </main>
+      </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <nav class="webring" aria-label="Webring">
-            <a href="https://rootr.ing/" class="webring-label">rootring</a>
-            <span class="webring-sep">·</span>
-            <a href="https://rootr.ing/prev?site=http://its.quagg.studio/">Prev</a>
-            <span class="webring-sep">·</span>
-            <a href="https://rootr.ing/random">Random</a>
-            <span class="webring-sep">·</span>
-            <a href="https://rootr.ing/directory">Directory</a>
-            <span class="webring-sep">·</span>
-            <a href="https://rootr.ing/next?site=http://its.quagg.studio/">Next</a>
+            <section id="flight" class="bp-subsection">
+              <h3 class="bp-subhead">FLIGHT!! Heist of the Crimson Corsair</h3>
+
+        <div class="bp-collection">
+          <div class="bp-prose">
+            <p><strong>FLIGHT!! Heist of the Crimson Corsair</strong> is a full-length heist adventure adapted for the <strong>BREAK!!</strong> RPG system. The party joins the Cloudstriders - an infamous band of sky mercenaries - to extract a mysterious person from one of the Duke of Red Roses' airships. This person holds secrets to accessing the Hall of Truths, a legendary reliquary beneath the Shining Sea.</p>
+            <p>Starting <em>in-media-res</em> aboard the Nightjar, players explore the resort island of Oki Island, gather intel at the various attractions, and ultimately decide: will they complete the heist for the Cloudstriders, or be tempted by the Duke's offer?</p>
+            <div class="bp-note"><p>This adventure is a <strong>BREAK!!</strong> adaptation of the wonderful Eberron adventure <strong>'Flight of the Magpies'</strong> by Marco Michelutto. Support the original module on <a href="https://www.dmsguild.com/browse.php?author=Marco%20Michelutto" target="_blank" rel="noopener">DMs Guild</a>!</p></div>
+            <p class="bp-disclaimer"><i>FLIGHT!! is an independent product published under <strong>BREAK!!</strong> RPG's Non-Commercial License and is not affiliated with <strong>BREAK!!</strong>'s creators or publishers.</i></p>
+          </div>
+
+          <figure class="bp-cover">
+            <img src="assets/break/flight-cover.webp" alt="Cover of FLIGHT!! Heist of the Crimson Corsair" loading="lazy">
+            <div class="bp-cover-actions">
+              <a href="../../flight-heist-of-crimson-corsair/FLIGHT_Heist_of_the_Crimson_Corsair.pdf" target="_blank" rel="noopener">PDF</a>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+
+          </div>
+        </div>
+      </section>
+
+      <section id="rules" class="bp-top" aria-labelledby="rules-title" data-bp-section>
+        <h2 class="bp-top-heading">
+          <button class="bp-top-head" type="button" id="rules-title" aria-expanded="true" aria-controls="rules-body">
+            <span class="bp-top-title">Homebrew &amp; Rules</span>
+            <span class="bp-top-chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></span>
+          </button>
+        </h2>
+        <div class="bp-top-body" id="rules-body">
+          <div class="bp-top-inner">
+        <article class="bp-rule-block bp-rule-block--first">
+          <h3 class="bp-rule-title">Community Homebrew Compendium</h3>
+          <div class="bp-prose">
+            <p>A public compendium of <strong>BREAK!!</strong> homebrewed Adversaries and Items in a quick-to-digest format. It's intentionally light on flavor/art/etc to make it as easy as possible to search up an Adversary or Item on the fly and run with it.</p>
+            <p><strong>Want to contribute?</strong> The sheet includes a Google Form to submit your own homebrew creations.</p>
+          </div>
+          <p class="bp-actions"><a href="../../break-homebrew-adversary-compendium.html" target="_blank" rel="noopener">Adversary Compendium ↗</a><a href="../../break-homebrew-item-compendium.html" target="_blank" rel="noopener">Item Compendium ↗</a></p>
+          <figure class="bp-sheet">
+            <a href="../../homebrew-adversary-sheet/homebrew-adversary-sheet.png" target="_blank" rel="noopener">
+              <img src="assets/break/compendium.webp" alt="Homebrew Adversary Compendium spreadsheet preview" loading="lazy">
+            </a>
+          </figure>
+        </article>
+
+        <article class="bp-rule-block">
+          <h3 class="bp-rule-title">CLICK! Traps</h3>
+          <div class="bp-rule-split">
+            <div>
+              <div class="bp-prose">
+                <p>With permission by <a href="https://linktr.ee/victorseventv" target="_blank" rel="noopener">VictorSeven</a>, I am happy to present his <strong>BREAK!!</strong> adaptation of the <a href="https://www.reddit.com/r/dndnext/comments/c3pg08/dm_tip_simple_trap_system_building_on_the_click/" target="_blank" rel="noopener">CLICK! Trap</a> system in a consolidated format here! It was published on the official community Discord some time ago and I've been wanting a nice URL to send people to instead. I hope this finds some use in terrorizing your players!</p>
+                <p><strong>The mechanics are straightforward:</strong> when a player unknowingly triggers a Trap, you announce CLICK! and all players freeze. Go around the table, and see what their reaction is. Most reactions will fall into 3 categories: <strong>Prone</strong>, <strong>Jump</strong>, or <strong>Brace</strong>. Depending on what specific trap it is, the chosen reaction might incur an Edge or a Snag on the resulting Check to save. Failed Checks either directly apply the Failure Result or require a follow-up roll on the relevant Result Table.</p>
+              </div>
+              <p class="bp-actions"><a href="../../blog/posts-html/2026-06-17-click-traps-for-break.html" target="_blank" rel="noopener">Read the full post ↗</a></p>
+            </div>
+            <figure class="bp-rulefigure">
+              <a href="../../blog/images/CLICK!Traps.webp" target="_blank" rel="noopener">
+                <img src="assets/break/click.webp" alt="Full CLICK! Traps reference sheet with player reactions, trap table, mitigation, and result tables" loading="lazy">
+              </a>
+            </figure>
+          </div>
+        </article>
+
+        <article class="bp-rule-block">
+          <h3 class="bp-rule-title">Homebrew Species</h3>
+          <div class="bp-prose">
+            <p>Custom species created for <strong>BREAK!!</strong> campaigns. Each species page follows the format found in the core rulebook with lore, outlook, and mechanical abilities.</p>
+          </div>
+          <div class="bp-species">
+            <a class="bp-spec" href="../../break-homebrew-species/shimmershells.html" target="_blank" rel="noopener">
+              <img src="assets/break/species/shimmershells.webp" alt="Shimmershells, a crustacean folk with sword and shield" loading="lazy">
+              <h4>Shimmershells</h4>
+              <p><em>Squat, iridescent balanced crustaceans</em></p>
+            </a>
+            <a class="bp-spec" href="../../break-homebrew-species/stiltkin.html" target="_blank" rel="noopener">
+              <img src="assets/break/species/stiltkin.webp" alt="Stiltkin fishers on a stilt-raised dock" loading="lazy">
+              <h4>Stiltkin</h4>
+              <p><em>Tall, reserved avian folk</em></p>
+            </a>
+            <a class="bp-spec" href="../../break-homebrew-species/pricklefolk.html" target="_blank" rel="noopener">
+              <img src="assets/break/species/pricklefolk.webp" alt="Pricklefolk village among giant cacti" loading="lazy">
+              <h4>Pricklefolk</h4>
+              <p><em>Stubby, thorny, friendly cacti folk</em></p>
+            </a>
+          </div>
+        </article>
+
+        <article class="bp-rule-block">
+          <h3 class="bp-rule-title">Skyship Racing Ruleset</h3>
+          <div class="bp-rule-split">
+            <div>
+              <div class="bp-prose">
+                <p>Quick mechanics for racing Skyships in either a 'deathrun'-style race or in a dangerous escape scene. Designed to be light enough to pick up and run in a session while still allowing for the usual <strong>BREAK!!</strong> shenanigans.</p>
+              </div>
+              <p class="bp-actions"><a href="../../skyship-ruleset/A%20Simple%20Rulset%20for%20Skyship%20Racing-1.pdf" target="_blank" rel="noopener">Download PDF ↗</a></p>
+            </div>
+            <figure class="bp-rulefigure">
+              <img src="assets/break/skyship.webp" alt="A skyship over a bright sky" loading="lazy">
+              <figcaption>Art: <a href="https://www.artstation.com/aenigmatic_mind" target="_blank" rel="noopener">Cristian Alberto Vasquez</a> · <a href="https://www.artstation.com/artwork/8wqAnq" target="_blank" rel="noopener">source</a></figcaption>
+            </figure>
+          </div>
+        </article>
+
+          </div>
+        </div>
+      </section>
+
+      <section id="tools" class="bp-top" aria-labelledby="tools-title" data-bp-section>
+        <h2 class="bp-top-heading">
+          <button class="bp-top-head" type="button" id="tools-title" aria-expanded="true" aria-controls="tools-body">
+            <span class="bp-top-title">Tools</span>
+            <span class="bp-top-chev" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></span>
+          </button>
+        </h2>
+        <div class="bp-top-body" id="tools-body">
+          <div class="bp-top-inner">
+
+        <article class="bp-tool">
+          <h3 class="bp-tool-title"><a href="../../break-random-character/index.html" target="_blank" rel="noopener">BREAK!! Random Character Generator</a></h3>
+          <div class="bp-tool-split">
+            <div class="bp-toolbody">
+              <div class="bp-prose"><p>A rules-following generator for rolling complete <strong>BREAK!!</strong> characters at any Rank. Includes official expanded blog Callings and Species (e.g., Hoppalongs), resolves abilities and character choices, and can automatically spend a Gear Budget while keeping purchases within Inventory limits.</p></div>
+              <p class="bp-actions"><a href="../../break-random-character/index.html" target="_blank" rel="noopener">Open Character Generator ↗</a></p>
+            </div>
+            <figure class="bp-toolfigure"><img src="assets/break/tools/generator.webp" alt="Random Character Generator interface" loading="lazy"></figure>
+          </div>
+        </article>
+
+        <article class="bp-tool">
+          <h3 class="bp-tool-title"><a href="../../break-blog-index/glossary.html" target="_blank" rel="noopener">BREAK!! Blog Index</a></h3>
+          <div class="bp-tool-split">
+            <div class="bp-toolbody">
+              <div class="bp-prose"><p>A searchable index of the official <a href="https://breakrpg.com/blogs/news" target="_blank" rel="noopener">BREAK!! blog</a>. Contains a curated glossary of specific terms, e.g. species, callings, world lore, etc., with links to the original blog posts that mention them.</p></div>
+              <p class="bp-actions"><a href="../../break-blog-index/glossary.html" target="_blank" rel="noopener">Open Blog Index ↗</a></p>
+            </div>
+            <figure class="bp-toolfigure"><img src="assets/break/tools/blog-index.webp" alt="BREAK!! Blog Index interface" loading="lazy"></figure>
+          </div>
+        </article>
+
+        <article class="bp-tool bp-tool--wide">
+          <h3 class="bp-tool-title"><a href="https://github.com/qu-gg/break-dice-bot" target="_blank" rel="noopener">BREAK!! Dice Bot</a></h3>
+          <div class="bp-tool-split">
+            <div class="bp-toolbody">
+              <div class="bp-prose"><p>Discord bot for checks and contests</p></div>
+              <p class="bp-actions"><a href="https://github.com/qu-gg/break-dice-bot" target="_blank" rel="noopener">Open Dice Bot ↗</a></p>
+            </div>
+            <figure class="bp-toolfigure"><img src="assets/break/DICEBot.webp" alt="BREAK!! Dice Bot Discord output showing a generated player character" loading="lazy"></figure>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+      <footer class="bp-foot">
+        <nav class="bp-webring" aria-label="Webring">
+          <a class="bp-webring-label" href="https://rootr.ing/">rootring</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://rootr.ing/prev?site=http://its.quagg.studio/">Prev</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://rootr.ing/random">Random</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://rootr.ing/directory">Directory</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://rootr.ing/next?site=http://its.quagg.studio/">Next</a>
         </nav>
-        <p>© 2025 Studio Quagg · BREAK!! is © Reynaldo Madriñan & Grey Wizard</p>
-    </footer>
-
-    <!-- Lightbox Modal -->
-    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
-        <span class="lightbox-close">&times;</span>
-        <img id="lightbox-img" class="lightbox-content">
+        <p><span class="bp-copy-site">© 2025 Studio Quagg</span><span class="bp-copy-sep" aria-hidden="true"> · </span><span class="bp-copy-credit">BREAK!! is © Reynaldo Madriñan &amp; Grey Wizard</span></p>
+      </footer>
     </div>
-
-    <script>
-        function openLightbox(src) {
-            document.getElementById('lightbox').style.display = 'flex';
-            document.getElementById('lightbox-img').src = src;
-            document.body.style.overflow = 'hidden';
-        }
-        function closeLightbox() {
-            document.getElementById('lightbox').style.display = 'none';
-            document.body.style.overflow = 'auto';
-        }
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape') closeLightbox();
-        });
-        
-        // Track PDF downloads
-        document.addEventListener('DOMContentLoaded', function() {
-            // Track all PDF download links
-            document.querySelectorAll('a[href$=".pdf"]').forEach(function(link) {
-                link.addEventListener('click', function(e) {
-                    var pdfName = this.getAttribute('href').split('/').pop();
-                    if (window.goatcounter) {
-                        goatcounter.count({
-                            path: 'pdf-download/' + pdfName,
-                            title: 'PDF Download: ' + pdfName,
-                            event: true,
-                        });
-                    }
-                });
-            });
-        });
-        
-        // Mobile nav toggle
-        document.querySelector('.nav-toggle').addEventListener('click', function() {
-            this.classList.toggle('active');
-            document.querySelector('.nav-links').classList.toggle('active');
-        });
-
-        // Highlight the current project and its parent group in the floating contents.
-        const tocLinks = [...document.querySelectorAll('.toc-list a[href^="#"]')];
-        const trackedSections = tocLinks
-            .map(link => document.querySelector(link.getAttribute('href')))
-            .filter(Boolean);
-
-        function updateTocHighlight() {
-            const marker = window.scrollY + Math.min(window.innerHeight * 0.3, 240);
-            let currentSection = trackedSections[0];
-            trackedSections.forEach(section => {
-                const sectionTop = section.getBoundingClientRect().top + window.scrollY;
-                if (sectionTop <= marker) currentSection = section;
-            });
-            if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
-                currentSection = trackedSections[trackedSections.length - 1];
-            }
-
-            tocLinks.forEach(link => {
-                const active = link.getAttribute('href') === `#${currentSection?.id}`;
-                link.classList.toggle('toc-active', active);
-                if (active) link.setAttribute('aria-current', 'location');
-                else link.removeAttribute('aria-current');
-            });
-        }
-
-        let tocHighlightFrame;
-        function requestTocHighlight() {
-            cancelAnimationFrame(tocHighlightFrame);
-            tocHighlightFrame = requestAnimationFrame(updateTocHighlight);
-        }
-        window.addEventListener('scroll', requestTocHighlight, { passive: true });
-        window.addEventListener('resize', requestTocHighlight);
-        window.addEventListener('load', updateTocHighlight);
-        updateTocHighlight();
-    </script>
+  </main>
+  <script src="scripts/break-carousel.js"></script>
+  <script src="scripts/break-sections.js"></script>
 </body>
 </html>

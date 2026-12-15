@@ -1,390 +1,50 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Botanical Consortium (Adventure Site) - Studio Quagg</title>
-    <meta name="description" content="Here is my attempt/write-up for an Adventure Site I recently ran as part of my ongoing BREAK!! campaign. Given this is more a “throwaway” site of my campaign than a presentable module or anything, it...">
-    <meta property="og:title" content="The Botanical Consortium (Adventure Site)">
-    <meta property="og:description" content="Here is my attempt/write-up for an Adventure Site I recently ran as part of my ongoing BREAK!! campaign. Given this is more a “throwaway” site of my campaign than a presentable module or anything, it...">
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="https://its.quagg.studio/blog/posts-html/2026-04-23-the-botanical-consortium-adventure-site.html">
-    <meta property="og:site_name" content="Studio Quagg">
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="The Botanical Consortium (Adventure Site)">
-    <meta name="twitter:description" content="Here is my attempt/write-up for an Adventure Site I recently ran as part of my ongoing BREAK!! campaign. Given this is more a “throwaway” site of my campaign than a presentable module or anything, it...">
-    <link rel="stylesheet" href="../../style.css">
-    <link rel="alternate" type="application/rss+xml" title="Studio Quagg Blog Feed" href="../feed.xml">
-    <script data-goatcounter="https://quagg.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-    <style>
-        .blog-post-page {
-            max-width: var(--max-width);
-            margin: 0 auto;
-            padding: 2rem 1.5rem 3rem;
-        }
-
-        .back-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-            color: var(--accent);
-            text-decoration: none;
-            font-size: 0.9rem;
-            margin-bottom: 2rem;
-        }
-
-        .back-link:hover {
-            text-decoration: underline;
-        }
-
-        /* ── Post header ───────────────────────────────────── */
-        .post-header {
-            margin-bottom: 2.5rem;
-            padding-bottom: 1.5rem;
-            border-bottom: 1px solid var(--border);
-        }
-
-        .post-header h1 {
-            font-family: var(--font-display);
-            font-size: 2.2rem;
-            font-weight: 600;
-            color: var(--text-primary);
-            line-height: 1.25;
-            margin-bottom: 0.75rem;
-        }
-
-        .post-meta {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .post-date {
-            font-size: 0.88rem;
-            color: var(--text-secondary);
-        }
-
-        .post-tags {
-            display: flex;
-            gap: 0.4rem;
-            flex-wrap: wrap;
-        }
-
-        .blog-tag {
-            font-size: 0.7rem;
-            font-weight: 500;
-            padding: 0.15rem 0.5rem;
-            border-radius: 4px;
-            background: rgba(108, 92, 231, 0.1);
-            color: var(--accent);
-        }
-
-        /* ── Post body typography ──────────────────────────── */
-        .post-content {
-            font-size: 1rem;
-            line-height: 1.75;
-            color: var(--text-primary);
-        }
-
-        .post-content h2 {
-            font-family: var(--font-display);
-            font-size: 1.5rem;
-            margin: 2.5rem 0 1rem;
-            padding-bottom: 0.35rem;
-            border-bottom: 1px solid var(--border);
-        }
-
-        .post-content h3 {
-            font-family: var(--font-display);
-            font-size: 1.2rem;
-            margin: 2rem 0 0.75rem;
-        }
-
-        .post-content p {
-            margin-bottom: 1.25rem;
-        }
-
-        .post-content p + ul,
-        .post-content p + ol {
-            margin-top: -0.6rem;
-        }
-
-        .post-content a {
-            color: var(--accent);
-            text-decoration: underline;
-            text-underline-offset: 2px;
-        }
-
-        .post-content a:hover {
-            color: var(--accent-hover);
-        }
-
-        .post-content img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 8px;
-            margin: 1.5rem auto;
-            border: 1px solid var(--border);
-            display: block;
-        }
-
-        .post-content figure {
-            margin: 1.5rem auto;
-            text-align: center;
-        }
-
-        .post-content figure img {
-            margin-bottom: 0.5rem;
-        }
-
-        .post-content figcaption {
-            font-style: italic;
-            color: var(--text-secondary);
-            font-size: 0.9em;
-        }
-
-        .post-content .image-row {
-            display: flex;
-            justify-content: center;
-            align-items: flex-start;
-            gap: 1rem;
-            flex-wrap: wrap;
-            margin: 1.5rem 0;
-        }
-
-        .post-content .image-row figure {
-            margin: 0;
-            text-align: center;
-        }
-
-        .post-content .image-row figure img {
-            display: block;
-            width: 100%;
-            margin: 0 0 0.5rem;
-        }
-
-        .post-content blockquote {
-            border-left: 3px solid var(--accent);
-            margin: 1.5rem 0;
-            padding: 0.75rem 1.25rem;
-            background: var(--bg-secondary);
-            border-radius: 0 6px 6px 0;
-            color: var(--text-secondary);
-            font-style: italic;
-        }
-
-        .post-content blockquote p:last-child {
-            margin-bottom: 0;
-        }
-
-        .post-content pre {
-            background: var(--bg-secondary);
-            border: 1px solid var(--border);
-            border-radius: 6px;
-            padding: 1rem 1.25rem;
-            overflow-x: auto;
-            margin: 1.5rem 0;
-            font-size: 0.88rem;
-            line-height: 1.55;
-        }
-
-        .post-content code {
-            font-size: 0.88em;
-            background: var(--bg-secondary);
-            padding: 0.15rem 0.4rem;
-            border-radius: 4px;
-            border: 1px solid var(--border);
-        }
-
-        .post-content pre code {
-            background: none;
-            border: none;
-            padding: 0;
-            font-size: inherit;
-        }
-
-        .post-content ul,
-        .post-content ol {
-            margin: 1rem 0 1.25rem 1.5rem;
-        }
-
-        .post-content li > ul,
-        .post-content li > ol {
-            margin-top: 0.2rem;
-            margin-bottom: 0.2rem;
-        }
-
-        .post-content li > p {
-            margin-bottom: 0.3rem;
-        }
-
-        .post-content li {
-            margin-bottom: 0.4rem;
-        }
-
-        .post-content hr {
-            border: none;
-            border-top: 1px solid var(--border);
-            margin: 2.5rem 0;
-        }
-
-        /* ── Post navigation ───────────────────────────────── */
-        .post-nav {
-            display: flex;
-            justify-content: space-between;
-            gap: 1rem;
-            margin-top: 3rem;
-            padding-top: 1.5rem;
-            border-top: 1px solid var(--border);
-        }
-
-        .post-nav-link {
-            color: var(--accent);
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 500;
-            max-width: 45%;
-        }
-
-        .post-nav-link:hover {
-            text-decoration: underline;
-        }
-
-        .post-nav-link.next {
-            text-align: right;
-            margin-left: auto;
-        }
-
-        @media (max-width: 600px) {
-            .post-header h1 {
-                font-size: 1.75rem;
-            }
-
-            .post-nav {
-                flex-direction: column;
-            }
-
-            .post-nav-link {
-                max-width: 100%;
-            }
-
-            .post-nav-link.next {
-                text-align: left;
-            }
-        }
-
-        /* ── Item / Ability card blocks ────────────────────────── */
-        .item-block {
-            background: var(--bg-secondary);
-            border: 2px dotted var(--border);
-            border-radius: 6px;
-            padding: 0.75rem 1rem;
-            margin: 1.5rem 0;
-            font-size: 0.92rem;
-            line-height: 1.6;
-        }
-
-        .item-block .item-name {
-            font-weight: 700;
-            color: var(--accent);
-        }
-
-        .item-block .item-type {
-            color: var(--text-secondary);
-            font-size: 0.85em;
-        }
-
-        .item-block .item-desc {
-            margin: 0.4rem 0;
-            font-style: italic;
-            color: var(--text-secondary);
-        }
-
-        .item-block .item-effect {
-            margin: 0.4rem 0;
-        }
-
-        .item-block .item-stats {
-            color: #00b894;
-            font-weight: 600;
-            margin-top: 0.4rem;
-        }
-
-        .item-block ul {
-            margin: 0.4rem 0;
-            padding-left: 1.25rem;
-        }
-
-        .item-block li {
-            margin-bottom: 0.25rem;
-        }
-
-        /* ── Spoiler text ──────────────────────────────────── */
-        .spoiler {
-            background: var(--text-primary);
-            color: transparent;
-            border-radius: 3px;
-            padding: 0 0.25rem;
-            cursor: pointer;
-            transition: background 0.2s ease, color 0.2s ease;
-        }
-
-        .spoiler a {
-            color: inherit;
-            text-decoration: none;
-            pointer-events: none;
-        }
-
-        .spoiler:hover,
-        .spoiler:focus,
-        .spoiler.revealed {
-            background: var(--bg-secondary);
-            color: var(--text-primary);
-        }
-
-        .spoiler:hover a,
-        .spoiler:focus a,
-        .spoiler.revealed a {
-            color: var(--accent);
-            text-decoration: underline;
-            pointer-events: auto;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Botanical Consortium (Adventure Site) - Studio Quagg</title>
+  <meta name="description" content="Here is my attempt/write-up for an Adventure Site I recently ran as part of my ongoing BREAK!! campaign. Given this is more a “throwaway” site of my campaign than a presentable module or anything, it...">
+  <meta property="og:title" content="The Botanical Consortium (Adventure Site)">
+  <meta property="og:description" content="Here is my attempt/write-up for an Adventure Site I recently ran as part of my ongoing BREAK!! campaign. Given this is more a “throwaway” site of my campaign than a presentable module or anything, it...">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://its.quagg.studio/blog/posts-html/2026-04-23-the-botanical-consortium-adventure-site.html">
+  <meta property="og:site_name" content="Studio Quagg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="The Botanical Consortium (Adventure Site)">
+  <meta name="twitter:description" content="Here is my attempt/write-up for an Adventure Site I recently ran as part of my ongoing BREAK!! campaign. Given this is more a “throwaway” site of my campaign than a presentable module or anything, it...">
+  <link rel="canonical" href="https://its.quagg.studio/blog/posts-html/2026-04-23-the-botanical-consortium-adventure-site.html">
+  <link rel="icon" href="../../assets/direction-b/q-avatar.jpg">
+  <link rel="alternate" type="application/rss+xml" title="Studio Quagg - Blog" href="../feed.xml">
+  <link rel="stylesheet" href="../../direction-b.css">
+  <link rel="stylesheet" href="../../direction-b-post.css">
+  <script data-goatcounter="https://quagg.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="../../index.html" class="nav-logo">Studio Quagg</a>
-            <button class="nav-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-links">
-                <li><a href="../../index.html">Home</a></li>
-                <li><a href="../../break.html">BREAK!! Homebrew</a></li>
-                <li><a href="../../imperium-shipyard.html">Imperium-Shipyard [MgT1E]</a></li>
-                <li><a href="../../bnb-loot-generator.html">B&B Loot Generator</a></li>
-            </ul>
+  <main class="site">
+    <div class="d2 postpage">
+      <header class="d2-head">
+        <div class="d2-id">
+          <p class="d2-mark"><a href="../../index.html">Studio <span class="d2-q">Q</span>uagg</a></p>
+          <p class="d2-bio">A collection of hobby projects, homebrew content, and digital tool making.</p>
         </div>
-    </nav>
+        <div class="d2-sep">
+          <span class="d2-divider" role="presentation"></span>
+        </div>
+      </header>
 
-    <main class="blog-post-page">
-        <a href="../" class="back-link">← Back to Blog</a>
+      <div class="d2-cols">
+        <div class="d2-main">
+          <article class="post is-homebrew" data-post="2026-04-23-the-botanical-consortium-adventure-site">
+            <p class="post-crumb"><a href="../index.html">← All posts</a></p>
 
-        <article>
-            <header class="post-header">
-                <h1>The Botanical Consortium (Adventure Site)</h1>
-                <div class="post-meta">
-                    <span class="post-date">April 23, 2026</span>
-                    <div class="post-tags"><span class="blog-tag">BREAK!! Homebrew</span></div>
-                </div>
+            <header class="post-head">
+              <h1 class="post-title">The Botanical Consortium (Adventure Site)</h1>
+              <p class="post-meta"><time class="post-date" datetime="2026-04-23">April 23, 2026</time><span class="post-kicker">BREAK!! Homebrew</span></p>
             </header>
 
-            <div class="post-content">
-                <p>Here is my attempt/write-up for an Adventure Site I recently ran as part of my ongoing BREAK!! campaign. Given this is more a &ldquo;throwaway&rdquo; site of my campaign than a presentable module or anything, it is fairly rough around the edges without full completeness. It was quite inspired by the <a href="https://breakrpg.blogspot.com/2017/06/magitech-facility-demo-adventure-site.html">Magitech Facility</a> BREAK!! demo adventure site - credit where it is due. Other credits include Elsewhere inspiration from the <a href="https://soulmuppetpublishing.itch.io/the-gardens-of-ynn">Gardens of Ynn</a> and map usage from <a href="https://dysonlogos.blog/2023/05/16/bore-facility-p44/">DysonLogos</a>.</p>
+            <div class="post-body">
+              <p>Here is my attempt/write-up for an Adventure Site I recently ran as part of my ongoing BREAK!! campaign. Given this is more a &ldquo;throwaway&rdquo; site of my campaign than a presentable module or anything, it is fairly rough around the edges without full completeness. It was quite inspired by the <a href="https://breakrpg.blogspot.com/2017/06/magitech-facility-demo-adventure-site.html">Magitech Facility</a> BREAK!! demo adventure site - credit where it is due. Other credits include Elsewhere inspiration from the <a href="https://soulmuppetpublishing.itch.io/the-gardens-of-ynn">Gardens of Ynn</a> and map usage from <a href="https://dysonlogos.blog/2023/05/16/bore-facility-p44/">DysonLogos</a>.</p>
 <p>I hope you find some use of it!</p>
 <p><strong>Site&rsquo;s History:</strong> What started in the early 3rd Aeon as a well-intentioned joint venture in botany between the budding empires of Gley and Calian quickly devolved into their usual hijinks of manipulating the laws of the world around them. Their founding mantra was &ldquo;to understand the life around us is to understand ourselves&rdquo;. While some might argue they kept to that mantra, the meaning of it changed drastically when they found the means of opening a portal to an Elsewhere of twisted gardens called <a href="https://soulmuppetpublishing.itch.io/the-gardens-of-ynn">Ynn</a>. It was discovered by the Head Calian Researcher Norin Rex that root snippings from the plants of this Elsewhere could alter the flesh of mortal creatures; creatures which would survive the transformation. Thus, the seeds of Fleshwarping were sown and experiments were attempted in secret behind Gley&rsquo;s oversight. It is claimed by some that the eventual fall and abandonment of this Facility came as the result of the secret literally bursting forth&hellip;in the form of a Grimwing breaching containment and razing the place to the ground.</p>
 <p><strong>The Site Now:</strong> Most folks living in the area have long considered the Facility just another relic of history in the local jungle, and one best left alone. Only occasionally would a Goop be seen roaming around it and even scarcer yet would one wander far enough to be a threat to anyone. Recently, however, it has seemingly kicked to life again and has begun poisoning the local riverways with a junky sludge causing folks to become Jellyfied if consumed directly. With the rivers being their primary water source, concern is rising amongst those nearby that they will have to uproot. </p>
@@ -472,59 +132,75 @@
 </div>
             </div>
 
-            <div class="post-nav"><a href="2026-04-25-session-report-42-break-we-re-sturdy-enough.html" class="post-nav-link prev">← Session Report 42 (BREAK!!) - We're Sturdy Enough</a><a href="2026-04-16-session-report-41-break-not-more-plants.html" class="post-nav-link next">Session Report 41 (BREAK!!) - Not More Plants! →</a></div>
-        </article>
+            <footer class="post-foot">
+              <nav class="post-nav" aria-label="Post navigation"><a href="2026-04-25-session-report-42-break-we-re-sturdy-enough.html" class="post-next"><span>Previous post</span>← Session Report 42 (BREAK!!) - We&#x27;re Sturdy Enough</a><a href="2026-04-16-session-report-41-break-not-more-plants.html" class="post-next"><span>Next post</span>Session Report 41 (BREAK!!) - Not More Plants! →</a></nav>
+            </footer>
 
-        <!-- Comments -->
-        <section class="comments-section">
-            <h2>Comments</h2>
-            <script src="https://giscus.app/client.js"
-                data-repo="qu-gg/qu-gg.github.io"
-                data-repo-id="MDEwOlJlcG9zaXRvcnkxNTg3NDE5NjY="
-                data-category="Blog Comments"
-                data-category-id="DIC_kwDOCXY1zs4C4zuu"
-                data-mapping="pathname"
-                data-strict="0"
-                data-reactions-enabled="0"
-                data-emit-metadata="0"
-                data-input-position="top"
-                data-theme="light"
-                data-lang="en"
-                data-loading="lazy"
-                crossorigin="anonymous"
-                async>
-            </script>
-        </section>
-    </main>
+            <section class="post-comments" aria-labelledby="comments-title">
+              <h2 id="comments-title">Comments</h2>
+              <div class="post-comments-box">
+                <script src="https://giscus.app/client.js"
+                  data-repo="qu-gg/qu-gg.github.io"
+                  data-repo-id="MDEwOlJlcG9zaXRvcnkxNTg3NDE5NjY="
+                  data-category="Blog Comments"
+                  data-category-id="DIC_kwDOCXY1zs4C4zuu"
+                  data-mapping="pathname"
+                  data-strict="0"
+                  data-reactions-enabled="0"
+                  data-emit-metadata="0"
+                  data-input-position="top"
+                  data-theme="light"
+                  data-lang="en"
+                  data-loading="lazy"
+                  crossorigin="anonymous"
+                  async>
+                </script>
+              </div>
+            </section>
+          </article>
+        </div>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <nav class="webring" aria-label="Webring">
-            <a href="https://rootr.ing/" class="webring-label">rootring</a>
-            <span class="webring-sep">·</span>
-            <a href="https://rootr.ing/prev?site=http://its.quagg.studio/">Prev</a>
-            <span class="webring-sep">·</span>
-            <a href="https://rootr.ing/random">Random</a>
-            <span class="webring-sep">·</span>
-            <a href="https://rootr.ing/directory">Directory</a>
-            <span class="webring-sep">·</span>
-            <a href="https://rootr.ing/next?site=http://its.quagg.studio/">Next</a>
+        <aside class="d2-rail">
+          <section>
+            <h2>Projects</h2>
+            <ul class="d2-projects">
+              <li><a href="../../break.html"><img src="../../assets/direction-b/project-break.png" alt=""><span><b>BREAK!! Homebrew</b><i>Compendiums, tools, oh my!</i></span></a></li>
+              <li><a href="../../the-helical-expeditions/helical-expeditions-book.html"><img src="../../assets/direction-b/project-helical.png" alt=""><span><b>The Helical Expeditions</b><i>20 2-page BREAK!! Sessions</i></span></a></li>
+              <li><a href="https://github.com/Imperium-Tech/imperium-shipyard" target="_blank" rel="noopener"><img src="../../assets/direction-b/imperium-banner.png" alt="" style="object-position: left center;"><span><b>Imperium Shipyard</b><i>Ship Designer for MgT1E</i></span></a></li>
+              <li><a href="https://github.com/qu-gg/BnB-LootGenerator" target="_blank" rel="noopener"><img src="../../assets/direction-b/project-bnb.png" alt=""><span><b>B&amp;B Loot Generator</b><i>1 trillion possible guns..?</i></span></a></li>
+            </ul>
+          </section>
+          <section>
+            <h2>Blogroll</h2>
+            <ul class="d2-blogroll">
+              <li><a href="https://thealexandrian.net/wordpress/53960/roleplaying-games/scenario-structure-challenge-8-bounty-hunting">Scenario Structure Challenge #8: Bounty Hunting</a><span>The Alexandrian · 3d</span></li>
+              <li><a href="https://writeodd.bearblog.dev/rage-against-the-odds/">RAGE AGAINST THE ODDS — a one post game.</a><span>Writing my Odd Game · 5d</span></li>
+              <li><a href="https://www.prismaticwasteland.com/blog/prismatic-wrapped-2026">Prismatic Wrapped, 2026</a><span>Prismatic Wasteland · 7d</span></li>
+              <li><a href="https://breakrpg.blogspot.com/2026/12/holiday-personae-of-outer-world-setting.html">Holiday Personae of Outer World (Setting)</a><span>BREAK!! RPG Blog · 11d</span></li>
+            </ul>
+          </section>
+          <section>
+            <h2>Neighbors on the Webring</h2>
+            <p class="d2-ring"><a href="https://rootr.ing/">rootr.ing</a> · <a class="plain" href="https://rootr.ing/prev?site=http://its.quagg.studio/">prev</a> · <a class="plain" href="https://rootr.ing/random">random</a> · <a class="plain" href="https://rootr.ing/next?site=http://its.quagg.studio/">next</a></p>
+          </section>
+        </aside>
+      </div>
+
+      <footer class="bp-foot">
+        <nav class="bp-webring" aria-label="Webring">
+          <a class="bp-webring-label" href="https://rootr.ing/">rootring</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://rootr.ing/prev?site=http://its.quagg.studio/">Prev</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://rootr.ing/random">Random</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://rootr.ing/directory">Directory</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://rootr.ing/next?site=http://its.quagg.studio/">Next</a>
         </nav>
         <p>© 2025 Studio Quagg</p>
-    </footer>
-
-    <script>
-        document.querySelector('.nav-toggle').addEventListener('click', function() {
-            this.classList.toggle('active');
-            document.querySelector('.nav-links').classList.toggle('active');
-        });
-
-        // Spoiler text: toggle on click/tap for mobile support
-        document.querySelectorAll('.spoiler').forEach(function(el) {
-            el.addEventListener('click', function() {
-                this.classList.toggle('revealed');
-            });
-        });
-    </script>
+      </footer>
+    </div>
+  </main>
 </body>
 </html>

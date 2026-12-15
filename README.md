@@ -4,6 +4,16 @@
 
 Welcome to Studio Quagg - my collection of tabletop RPG homebrew content, digital tools, and creative projects. This repository hosts the source for my personal website.
 
+## Site structure
+
+- `/index.html` - Direction B homepage. Five latest posts, feed blogroll, social carousel, and art grid are rendered from `blog-data.json`, `feed-data.json`, and `art-feed-data.json`.
+- `/blog/` - Direction B archive and search. `/blog/posts-html/{slug}.html` holds the generated posts.
+- `/break.html` - Direction B BREAK!! homepage.
+- Shared Direction B styles: `direction-b.css`, `direction-b-post.css`, `direction-b-archive.css`, `direction-b-break.css`, `direction-b-feed.css`.
+- Shared scripts: `scripts/home.js`, `scripts/archive.js`, `scripts/break-carousel.js`, `scripts/break-sections.js`.
+- Blog generation: `python3 scripts/build-blog.py` (requires `markdown` and `pyyaml`). Output paths and RSS/Giscus URLs are unchanged.
+- Legacy pages (feeds, art feed, tools, compendiums, species, and the Helical book/adventures) retain `style.css` / `break-style.css`. See `PORT-PLAN.md` for the full audit.
+
 ## What's Here
 
 ### BREAK!! Homebrew Content
@@ -110,4 +120,4 @@ Individual tool projects (Imperium Shipyard, BnB Loot Generator) have their own 
 
 ---
 
-*Last Updated: January 2026*
+*Last Updated: December 2026*

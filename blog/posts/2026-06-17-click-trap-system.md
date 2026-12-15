@@ -59,6 +59,7 @@ Iterate and make the table your own! It is easy to reflavor or add traps, reward
     Players declare Prone/Jump/Brace; the columns then show which Reaction has an Edge or Snag, and what a failed Check means. <br>It is recommended to pre-set the traps in an Adventure Site but a roll distribution is provided.
   </p>
 
+  <div class="click-table-scroll">
   <table style="width:100%;border-collapse:collapse;font-size:.85rem;background:#f4f5f7;border:1px solid var(--border);border-radius:6px;overflow:hidden;table-layout:fixed;">
     <colgroup>
       <col style="width:4.5rem;">
@@ -93,6 +94,7 @@ Iterate and make the table your own! It is easy to reflavor or add traps, reward
       <tr style="background:#ebecef;"><td style="text-align:left;padding:.3rem .6rem;color:var(--text-secondary);font-weight:600;white-space:nowrap;">20</td><td style="text-align:left;padding:.3rem .55rem;color:var(--text-primary);font-weight:700;">Dark Apparition</td><td style="text-align:center;padding:.3rem .4rem;color:var(--text-primary);">AUR</td><td style="text-align:center;padding:.3rem .4rem;color:var(--text-primary);">Prone</td><td style="text-align:center;padding:.3rem .4rem;color:var(--text-secondary);">-</td><td style="text-align:left;padding:.3rem .6rem;color:var(--text-primary);font-weight:700;letter-spacing:.03em;">MIND</td></tr>
     </tbody>
   </table>
+  </div>
 
   <div style="display:flex;align-items:center;justify-content:center;gap:.6rem;margin:1.2rem 0 .65rem;">
     <span style="flex:1;max-width:5rem;height:2px;background:linear-gradient(90deg,transparent,#e84393);"></span>

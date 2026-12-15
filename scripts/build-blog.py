@@ -312,36 +312,40 @@ def build_post_html(meta: dict, body_html: str, summary: str = "", prev_post=Non
     utc_dt = et_to_utc(str(meta["date"]), meta.get("time", "00:00"))
     date_display = utc_dt.strftime("%B %d, %Y")
 
-    # Build tag pills
-    tags_html = ""
     tags = meta.get("tags", [])
     if isinstance(tags, str):
         tags = [t.strip() for t in tags.split(",")]
-    if tags:
-        tags_html = " ".join(
-            f'<span class="blog-tag">{tag}</span>' for tag in tags
-        )
+    first_tag = tags[0] if tags else "Post"
+    tag_class = {
+        "Meta": "is-meta",
+        "Session Report": "is-session",
+    }.get(first_tag, "is-homebrew")
 
     # Build prev/next navigation
-    nav_html = '<div class="post-nav">'
+    nav_html = '<nav class="post-nav" aria-label="Post navigation">'
     if prev_post:
-        nav_html += f'<a href="{prev_post["slug"]}.html" class="post-nav-link prev">← {prev_post["title"]}</a>'
-    else:
-        nav_html += '<span></span>'
+        nav_html += (
+            f'<a href="{prev_post["slug"]}.html" class="post-next">'
+            f'<span>Previous post</span>← {html_lib.escape(prev_post["title"])}</a>'
+        )
     if next_post:
-        nav_html += f'<a href="{next_post["slug"]}.html" class="post-nav-link next">{next_post["title"]} →</a>'
-    else:
-        nav_html += '<span></span>'
-    nav_html += '</div>'
+        nav_html += (
+            f'<a href="{next_post["slug"]}.html" class="post-next">'
+            f'<span>Next post</span>{html_lib.escape(next_post["title"])} →</a>'
+        )
+    nav_html += '</nav>'
 
     # Replace placeholders
     slug = meta.get("slug", "")
     post_url = f"{BASE_URL}/blog/posts-html/{slug}.html"
-    html = template.replace("{{TITLE}}", meta["title"])
+    html = template.replace("{{TITLE}}", html_lib.escape(meta["title"]))
     html = html.replace("{{DATE}}", date_display)
-    html = html.replace("{{TAGS}}", tags_html)
-    html = html.replace("{{SUMMARY}}", summary)
+    html = html.replace("{{DATE_ISO}}", str(meta["date"]))
+    html = html.replace("{{TAG_CLASS}}", tag_class)
+    html = html.replace("{{KICKER}}", html_lib.escape(first_tag))
+    html = html.replace("{{SUMMARY}}", html_lib.escape(summary))
     html = html.replace("{{URL}}", post_url)
+    html = html.replace("{{SLUG}}", slug)
     # Fix image paths: posts reference images/ relative to blog/, but HTML
     # lives in blog/posts-html/, so rewrite to ../images/
     body_html = re.sub(r'src="images/', 'src="../images/', body_html)
