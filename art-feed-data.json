@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T12:01:23.501931Z",
+  "lastUpdated": "2026-12-16T00:03:39.685595Z",
   "profiles": {
     "bluesky:naldodrinan.bsky.social": {
       "handle": "naldodrinan.bsky.social",
@@ -52,6 +52,154 @@
   },
   "posts": [
     {
+      "uri": "at://did:plc:k6af2yjpo7uadycikf4ohz27/app.bsky.feed.post/3n4qmclbsvs2f",
+      "source": "bluesky",
+      "author": {
+        "handle": "wyllora.bsky.social",
+        "displayName": "Wyllora -\ud83e\udeadPenned to Good Society fanzine",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:k6af2yjpo7uadycikf4ohz27/bafkreigjbxnqtf5yfqnjk26sa6zfqrmhapr5ei5uz2tza5xxzqpgkaldmm"
+      },
+      "record": {
+        "text": "Heard the fans of the game Break!! are putting together a fanzine! Absolutely love to see more fanzines for ttrpgs \ud83e\udd29\n\nbreakrpg.blogspot.com/2026/11/zine...",
+        "createdAt": "2026-12-15T23:32:07.894Z"
+      },
+      "indexedAt": "2026-12-15T23:32:10.241Z",
+      "replyCount": 1,
+      "repostCount": 6,
+      "likeCount": 6,
+      "embed": {
+        "type": "external",
+        "uri": "https://breakrpg.blogspot.com/2026/11/zine-issue-1-is-now-accepting.html?m=1",
+        "title": "ZINE!! Issue #1 is now accepting submissions!",
+        "description": "Some members our awesome discord  community are putting together BREAK!!'s very first fan zine (appropriately named ZINE!!) and are now acce...",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k6af2yjpo7uadycikf4ohz27/bafkreihmktyvhnlwaj3g5wkbp24il7daruzjjwzraofzszymzqagptwkxe"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:ib7naxquxssnwmkbh7zvcauk/app.bsky.feed.post/3n4ppqny5hc2r",
+      "source": "bluesky",
+      "author": {
+        "handle": "cairnpress.ink",
+        "displayName": "warden",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ib7naxquxssnwmkbh7zvcauk/bafkreih7bke2lpqb6f6ehlckjmrcta4sta2yariry4sdjoxcbnnwlz5vvi"
+      },
+      "record": {
+        "text": "MACE OF THE MONKEY KING IS LIVE!\nwww.kickstarter.com/projects/cai...",
+        "createdAt": "2026-12-15T15:01:01.977Z"
+      },
+      "indexedAt": "2026-12-15T15:01:04.154Z",
+      "replyCount": 5,
+      "repostCount": 53,
+      "likeCount": 85,
+      "embed": {
+        "type": "external",
+        "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king",
+        "title": "Mace of the Monkey King",
+        "description": "A new tabletop roleplaying game & adventure from Zedeck Siew, inspired by Eastern zodiacs and shadow puppet theatre",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ib7naxquxssnwmkbh7zvcauk/bafkreifbiqiexjy7awq4zwgjieodox5n2ev5r5tmvfpvlwp375ctornxmu"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:o4clyujg33gf5bw6ppma6pwo/app.bsky.feed.post/3n4po4cy77k2w",
+      "source": "bluesky",
+      "author": {
+        "handle": "binarystar.games",
+        "displayName": "Binary",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:o4clyujg33gf5bw6ppma6pwo/bafkreiexvyghszrfmtogl2jh2agqzp4r4ohwxh3n4hl7atafqgh6evwqim"
+      },
+      "record": {
+        "text": "Just sent out my monthly newsletter. It's here too! binarystargames.kit.com/posts/bsg-ne...\n\n(If you want to be on it, you can subscribe from there.)",
+        "createdAt": "2026-12-15T14:31:45.614Z"
+      },
+      "indexedAt": "2026-12-15T14:31:47.651Z",
+      "replyCount": 1,
+      "repostCount": 2,
+      "likeCount": 9,
+      "embed": {
+        "type": "external",
+        "uri": "https://binarystargames.kit.com/posts/bsg-newsletter-12-2026",
+        "title": "BSG Newsletter, 12/2026",
+        "description": "",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:o4clyujg33gf5bw6ppma6pwo/bafkreign6uvlpmu4tvhyhb4zdrtvsdmlq3odzdanndozu3hwj4my454dzq"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:rmtojcus3eq6cyrt4fc466bu/app.bsky.feed.post/3n4pj7hgyes2u",
+      "source": "bluesky",
+      "author": {
+        "handle": "penflower-ink.bsky.social",
+        "displayName": "Penflower Ink",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rmtojcus3eq6cyrt4fc466bu/bafkreic6je44q4aaogk7ic5urcpntratsg5pom4o5zs4pp5odiv6kcovlq"
+      },
+      "record": {
+        "text": "New video: I made a fantasy TTRPG world map using the roll tables in my new game, Chimeric Fantasy!\nyoutu.be/__cWm6jYcH8?...",
+        "createdAt": "2026-12-15T13:04:02.244Z"
+      },
+      "indexedAt": "2026-12-15T13:04:06.147Z",
+      "replyCount": 1,
+      "repostCount": 3,
+      "likeCount": 4,
+      "embed": {
+        "type": "external",
+        "uri": "https://youtu.be/__cWm6jYcH8?si=ZE5AVxLNXekmEPIv",
+        "title": "Creating a Fantasy World Map Using Roll Tables",
+        "description": "YouTube video by Penflower Ink",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rmtojcus3eq6cyrt4fc466bu/bafkreidn54wl5gvbsrqh74rvzmsodisardrim3n5yf2wzbja65oqjjjivm"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:v3eyk4vpqk4eroenx2w32s6j/app.bsky.feed.post/3n4pgj3pgx22o",
+      "source": "bluesky",
+      "author": {
+        "handle": "ateliermimir.bsky.social",
+        "displayName": "Atelier Mimir",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:v3eyk4vpqk4eroenx2w32s6j/bafkreidxxlgqe4lssodda3ihfql4ajn4dcixxj3p74u7yhgwbsvxxc5i3e"
+      },
+      "record": {
+        "text": "\u5e74\u5185\u6700\u5f8c\u306e\u30a4\u30d9\u30f3\u30c8\u306f\u51ac\u30b3\u30df\u3067\u3059\u3002\u5f53\u65e5\u306f\u30b2\u30fc\u30e0\u30d6\u30c3\u30af\u3084RPG\u7cfb\u306e\u30b2\u30fc\u30e0\u3092\u8ca9\u58f2\u3057\u307e\u3059\u3002\u304a\u8d8a\u3057\u306e\u65b9\u306f\u305c\u3072\u30d6\u30fc\u30b9\u306b\u304a\u7acb\u3061\u5bc4\u308a\u304f\u3060\u3055\u3044\u3002\u5546\u54c1\u306f\u901a\u8ca9\u3067\u3082\u8ca9\u58f2\u4e2d\u3067\u3059\u2728\u30d7\u30ec\u30bc\u30f3\u30c8\u306b\u3082\u305c\u3072\ud83c\udf84\n\nMy final event of the year will be Winter Comiket! I\u2019ll be selling gamebooks and RPG games at the event.\nbitaby.booth.pm\n \n#C109 #\u30b3\u30df\u30b1109 #\u30b3\u30df\u30b1 #\u51ac\u30b3\u30df",
+        "createdAt": "2026-12-15T12:15:44.110Z"
+      },
+      "indexedAt": "2026-12-15T12:15:53.041Z",
+      "replyCount": 0,
+      "repostCount": 4,
+      "likeCount": 9,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:v3eyk4vpqk4eroenx2w32s6j/bafkreiahblz2636l3cr4usliz4ivhdduqiapuoznwxd3ybxndngkdel6ky",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:v3eyk4vpqk4eroenx2w32s6j/bafkreiahblz2636l3cr4usliz4ivhdduqiapuoznwxd3ybxndngkdel6ky",
+            "alt": ""
+          }
+        ]
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
       "uri": "at://did:plc:jtd7af5iuwku3z752h4ywebm/app.bsky.feed.post/3n4ngrjr5ts2x",
       "source": "bluesky",
       "author": {
@@ -64,9 +212,9 @@
         "createdAt": "2026-12-14T17:15:07.954Z"
       },
       "indexedAt": "2026-12-14T17:15:11.555Z",
-      "replyCount": 4,
-      "repostCount": 57,
-      "likeCount": 93,
+      "replyCount": 6,
+      "repostCount": 63,
+      "likeCount": 101,
       "embed": {
         "type": "external",
         "uri": "https://youtu.be/K1UOa8FOLWo",
@@ -94,8 +242,8 @@
       },
       "indexedAt": "2026-12-14T02:06:38.751Z",
       "replyCount": 2,
-      "repostCount": 44,
-      "likeCount": 80,
+      "repostCount": 47,
+      "likeCount": 85,
       "embed": {
         "type": "external",
         "uri": "https://marquesarthur.itch.io/osr-public-domain-database",
@@ -220,7 +368,7 @@
       "author": {
         "handle": "laesquinadelrol.com",
         "displayName": "Mario",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ofnt2jf5tmy46vtdcz24kjeo/bafkreic2jk5tk5kxqp6gtp6f44ybj7qjbxnx5ibm6kcugmim747mv6eoqe"
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ofnt2jf5tmy46vtdcz24kjeo/bafkreibjit6cdel2f2hpmbz3bf37kyfxgmmdfenwzjii2gwu5ci6oqkawu"
       },
       "record": {
         "text": "Our games are on sale on @rpgtrader.com \n\nGrab your digital copies now! #ttrpg \n\nrpgtrader.com/creator/2045...",
@@ -456,7 +604,7 @@
       "indexedAt": "2026-12-10T21:12:34.144Z",
       "replyCount": 11,
       "repostCount": 94,
-      "likeCount": 225,
+      "likeCount": 226,
       "embed": {
         "type": "external",
         "uri": "https://joel-happyhil.itch.io/dollhouse",
@@ -551,71 +699,13 @@
       "indexedAt": "2026-12-10T16:00:36.153Z",
       "replyCount": 0,
       "repostCount": 13,
-      "likeCount": 42,
+      "likeCount": 44,
       "embed": {
         "type": "external",
         "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king",
         "title": "Coming soon: Mace of the Monkey King",
         "description": "A new tabletop roleplaying game & adventure from Zedeck Siew, inspired by Eastern zodiacs and shadow puppet theatre",
         "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ib7naxquxssnwmkbh7zvcauk/bafkreicku7onticd5uzohb7nr7uunr2qkboenyhjr2tnvfychbzedri2p4"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:5pf4bcxd3o4ev3cxlurtped7/app.bsky.feed.post/3n4cibrlqpc2z",
-      "source": "bluesky",
-      "author": {
-        "handle": "bastionland.bsky.social",
-        "displayName": "Chris McDowall",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:5pf4bcxd3o4ev3cxlurtped7/bafkreig6qx52vldqlybadi2o3bgjzuv674pd7xuinoux2rqzw2im2pzlae"
-      },
-      "record": {
-        "text": "Bundle of Holding is doing a Bastionland Bundle for the next 19 days. \n\n15USD for:\n- Mythic Bastionland\n- Electric Bastionland\n- Into the Odd Remastered\n- Twelve Failed Careers of Oddmas\n\nbundleofholding.com/presents/Myt...",
-        "createdAt": "2026-12-10T08:42:49.657Z"
-      },
-      "indexedAt": "2026-12-10T08:42:49.346Z",
-      "replyCount": 3,
-      "repostCount": 53,
-      "likeCount": 136,
-      "embed": {
-        "type": "external",
-        "uri": "https://bundleofholding.com/presents/MythicBastionland",
-        "title": "Mythic Bastionland Bundle",
-        "description": "Adventurer! This new Mythic Bastionland Bundle presents .PDF ebooks featuring Mythic Bastionland, the myth-hunting tabletop roleplaying game, along with other Odd RPGs from designer Chris McDowall at ...",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5pf4bcxd3o4ev3cxlurtped7/bafkreigumhvz6eeuy24iktilpc3dojmp7uswzqs5ksxuyww3kwkkdtraqi"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:rmtojcus3eq6cyrt4fc466bu/app.bsky.feed.post/3n4ci3vs3522d",
-      "source": "bluesky",
-      "author": {
-        "handle": "penflower-ink.bsky.social",
-        "displayName": "Penflower Ink",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rmtojcus3eq6cyrt4fc466bu/bafkreic6je44q4aaogk7ic5urcpntratsg5pom4o5zs4pp5odiv6kcovlq"
-      },
-      "record": {
-        "text": "My mind is filled with thoughts of layout, illustrations and a printed book that can be physically held in one\u2019s hands\u2026\n\u2026but none of those thoughts can crystallise into reality unless Chimeric Fantasy reaches its second funding goal on RPG Trader!",
-        "createdAt": "2026-12-10T08:39:32.730Z"
-      },
-      "indexedAt": "2026-12-10T08:39:35.945Z",
-      "replyCount": 0,
-      "repostCount": 6,
-      "likeCount": 11,
-      "embed": {
-        "type": "external",
-        "uri": "https://rpgtrader.com/products/10998/chimeric-fantasy",
-        "title": "Chimeric Fantasy on RPG Trader",
-        "description": "Modular Fantasy TTRPG & Resource Book",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:rmtojcus3eq6cyrt4fc466bu/bafkreifb3f4gkdts4ahd7m4bqkqbdfdlqxgt5ijiilicpiz5xhceo3hv5i"
       },
       "repostBy": {
         "handle": "naldodrinan.bsky.social",
@@ -645,38 +735,6 @@
         "title": "Junk Food Games on RPG Trader",
         "description": "Hello! My name is Chris (he/him)! I make tabletop games, often with friends, as Junk Food Games. Everything we make is human made. This means no AI used in any of our games. I also have a discord wher...",
         "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vre5tdog4sb7yvu32eg3t3tu/bafkreighv2phj5aclfzdplf4yqcuw5x4cprga65absnz55fdv7syri2ofq"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:cdxsm75rownk2vqn7545giu5/app.bsky.feed.post/3n47aswg5i22t",
-      "source": "bluesky",
-      "author": {
-        "handle": "seraphina.diceexploder.com",
-        "displayName": "Seraphina Garcia Ramirez \ud83d\udd1c PaxU Philly",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:cdxsm75rownk2vqn7545giu5/bafkreibrpqqvo6b2yxqyc6tggggyxcvmo6t5gepxvkjp2cnljxeaut2q4q"
-      },
-      "record": {
-        "text": "Now that I am finally home from PaxU, here\u2019s a photo of my con haul! Truly an amazing time, so many new and old friends, and so many fun games! Thanks for the memories!",
-        "createdAt": "2026-12-09T01:51:15.981Z"
-      },
-      "indexedAt": "2026-12-09T01:51:18.650Z",
-      "replyCount": 10,
-      "repostCount": 8,
-      "likeCount": 103,
-      "embed": {
-        "type": "images",
-        "images": [
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdxsm75rownk2vqn7545giu5/bafkreidjdrbskn7rzxwxu2mcuxzsxxx524eeaxnqrvrunxeonmjrfiydfa",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:cdxsm75rownk2vqn7545giu5/bafkreidjdrbskn7rzxwxu2mcuxzsxxx524eeaxnqrvrunxeonmjrfiydfa",
-            "alt": "Books, games, zines, box sets, and various miscellany laid out on a wooden floor"
-          }
-        ]
       },
       "repostBy": {
         "handle": "naldodrinan.bsky.social",
@@ -2344,7 +2402,7 @@
       "indexedAt": "2025-12-26T11:59:46.332Z",
       "replyCount": 36,
       "repostCount": 1237,
-      "likeCount": 6513,
+      "likeCount": 6512,
       "embed": {
         "type": "images",
         "images": [
