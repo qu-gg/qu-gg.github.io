@@ -47,7 +47,7 @@ a { color: inherit; }
   background: url("assets/direction-b/q-avatar.jpg") 60% 45% / 135% auto no-repeat;
 }
 .d2-bio { font-size: 14px; line-height: 1.55; color: var(--muted); margin: 0 auto; max-width: 620px; }
-.d2-sep { width: 320px; max-width: 86%; margin: 10px auto; }
+.d2-sep { width: 320px; max-width: 86%; margin: 10px auto 16px; }
 .d2-divider {
   display: block; width: 100%; height: 25px; background: var(--accent);
   -webkit-mask: url("assets/direction-b/divider-b.png") center / 100% 100% no-repeat;
