@@ -10,20 +10,20 @@ mock has been removed.
 
 - Add a Direction B layer; do not restyle the existing legacy pages.
 - New shared CSS:
-  - `direction-b.css` - shell, masthead, rail, post list, footer, variables.
-  - `direction-b-post.css` - article, item blocks, spoilers, tables, figures, post nav, comments.
-  - `direction-b-archive.css` - archive header, search, list.
-  - `direction-b-break.css` - BREAK page.
-  - `direction-b-feed.css` - social/art feed carousel.
-  - `direction-b-glossary.css` - BREAK!! glossary and index.
-  - `direction-b-compendium.css` - BREAK!! item and adversary tools.
+  - `site.css` - shell, masthead, rail, post list, footer, variables.
+  - `post.css` - article, item blocks, spoilers, tables, figures, post nav, comments.
+  - `archive.css` - archive header, search, list.
+  - `break.css` - BREAK page.
+  - `feed.css` - social/art feed carousel.
+  - `glossary.css` - BREAK!! glossary and index.
+  - `compendium.css` - BREAK!! item and adversary tools.
 - New scripts:
   - `scripts/home.js` - homepage blog list, blogroll, social carousel, art grid.
   - `scripts/archive.js` - archive search/list.
   - `scripts/break-carousel.js`
   - `scripts/break-sections.js`
 - New assets:
-  - `assets/direction-b/` - `q-avatar.jpg`, `divider-b.png`, project crops, Imperium banner.
+  - `assets/site/` - `q-avatar.jpg`, `divider-b.png`, project crops, Imperium banner.
   - `assets/break/` - map, cover, dividers, 20 adventure thumbs, 3 species, tools.
 - Legacy `style.css` and `break-style.css` are frozen in `archive/legacy-site/`;
   no production page loads them.
@@ -75,11 +75,11 @@ Reference-only mock (removed after cutover verification):
 ## Phase 1 - shared layer
 
 - [x] Create assets and copy only shell/project/BREAK images.
-- [x] Create `direction-b.css`; rewrite divider mask URL.
-- [x] Create `direction-b-feed.css`.
-- [x] Create `direction-b-archive.css`.
-- [x] Create `direction-b-post.css`.
-- [x] Create `direction-b-break.css`; rewrite asset URLs.
+- [x] Create `site.css`; rewrite divider mask URL.
+- [x] Create `feed.css`.
+- [x] Create `archive.css`.
+- [x] Create `post.css`.
+- [x] Create `break.css`; rewrite asset URLs.
 - [x] Copy `break-carousel.js`, `break-sections.js` into `scripts/`.
 - [x] Add production-aware `scripts/home.js` and `scripts/archive.js`.
 
@@ -122,7 +122,7 @@ Reference-only mock (removed after cutover verification):
 - [x] Replace `/break.html` with the mock page, rewritten to root paths.
 - [x] Align masthead center with homepage: outer `.break-site` 1098px,
       inner `.breakpage` 900px centred.
-- [x] Load `direction-b.css` + `direction-b-break.css`.
+- [x] Load `site.css` + `break.css`.
 - [x] Keep 20 adventures, species, compendiums, project links.
 - [x] Keep removal of Questline converter / Other Resources.
 - [x] Keep scripts for carousel + section toggles.
