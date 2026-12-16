@@ -15,14 +15,10 @@
   line-height: 1.55;
 }
 
-/* Masthead */
-.bp-masthead { text-align: center; }
-.bp-masthead .d2-mark { margin: 0; }
-
 /* Intro */
 .bp-intro {
   display: grid; grid-template-columns: minmax(0, 1fr) 420px;
-  gap: 32px; align-items: start; padding: 30px 0 0;
+  gap: 32px; align-items: start;
 }
 .bp-introcopy { position: relative; z-index: 2; max-width: 400px; }
 .bp-h1 {
@@ -77,13 +73,6 @@
   transform: skewX(calc(-1 * var(--map-cut-angle))); transform-origin: top left;
   z-index: 2; pointer-events: none;
   background: linear-gradient(90deg, var(--page) 0%, rgba(247, 248, 250, 0) 100%);
-}
-
-.bp-divider {
-  width: 240px; height: 19px; margin: 22px auto 0;
-  background: var(--accent);
-  -webkit-mask: url("assets/direction-b/divider-b.png") center / 100% 100% no-repeat;
-  mask: url("assets/direction-b/divider-b.png") center / 100% 100% no-repeat;
 }
 
 /* Top-level sections */
@@ -441,11 +430,9 @@
 
 @media (max-width: 560px) {
   .breakpage { padding: 26px 22px 24px; }
-  .bp-intro { padding-top: 30px; }
   .bp-map > a { height: 190px; }
   .bp-h1 { font-size: 34px; }
   .bp-lede { font-size: 15px; }
-  .bp-divider { width: 194px; height: 15px; margin-top: 18px; }
   .bp-top { margin-top: 30px; }
   .bp-top--first { margin-top: 26px; }
   .bp-top-head { padding: 16px 0; }
