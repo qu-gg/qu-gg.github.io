@@ -12,7 +12,7 @@
     <meta property="og:type" content="website">
 
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="break-style.css">
+    <link rel="stylesheet" href="break-style.css?v=2">
     <script data-goatcounter="https://quagg.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
@@ -21,7 +21,7 @@
         .db-page {
             max-width: 100%;
             margin: 0 auto;
-            padding: 1.5rem;
+            padding: 0 1.5rem 1.5rem;
         }
 
         .db-header {
@@ -750,7 +750,7 @@
         /* Responsive */
         @media (max-width: 768px) {
             .db-page {
-                padding: 1rem 0.5rem;
+                padding: 0 0.5rem 1rem;
             }
 
             .db-header, .db-toolbar {
@@ -774,23 +774,16 @@
     </style>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="nav-logo">Studio Quagg</a>
-            <button class="nav-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="break.html">BREAK!! Homebrew</a></li>
-                <li><a href="imperium-shipyard.html">Imperium-Shipyard [MgT1E]</a></li>
-                <li><a href="bnb-loot-generator.html">B&B Loot Generator</a></li>
-            </ul>
+    <!-- Shared site header -->
+    <header class="sitehead">
+        <div class="d2-id">
+            <p class="d2-mark"><a href="index.html">Studio <span class="d2-q">Q</span>uagg</a></p>
+            <p class="d2-bio">A collection of hobby projects, homebrew content, and digital tool making.</p>
         </div>
-    </nav>
+        <div class="d2-sep">
+            <span class="d2-divider" role="presentation"></span>
+        </div>
+    </header>
 
     <main class="db-page">
         <div class="db-header">
@@ -1548,11 +1541,6 @@
             renderAdversaryCard(adv);
         }
 
-        // Mobile nav toggle
-        document.querySelector('.nav-toggle').addEventListener('click', function() {
-            this.classList.toggle('active');
-            document.querySelector('.nav-links').classList.toggle('active');
-        });
     })();
     </script>
 </body>
