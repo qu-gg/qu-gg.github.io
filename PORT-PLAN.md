@@ -3,7 +3,7 @@
 Local implementation plan. Check items off as they land. No production page is
 considered cut over until the verification phase passes.
 
-Status: implemented and verified on 2026-12-14. The reference `design-samples/`
+Status: implemented and verified on 2026-12-15. The reference `design-samples/`
 mock has been removed.
 
 ## Architecture
@@ -15,6 +15,7 @@ mock has been removed.
   - `direction-b-archive.css` - archive header, search, list.
   - `direction-b-break.css` - BREAK page.
   - `direction-b-feed.css` - social/art feed carousel.
+  - `direction-b-glossary.css` - BREAK!! glossary and index.
 - New scripts:
   - `scripts/home.js` - homepage blog list, blogroll, social carousel, art grid.
   - `scripts/archive.js` - archive search/list.
@@ -33,6 +34,7 @@ mock has been removed.
 - [x] `/blog/index.html` (archive)
 - [x] `/blog/post-template.html` and every `/blog/posts-html/*.html`
 - [x] `/break.html`
+- [x] `/break-blog-index/glossary.html`
 
 ## Pages kept on legacy CSS
 
@@ -42,7 +44,6 @@ mock has been removed.
 - [x] `/feeds.html`
 - [x] `/gm-screen.html`
 - [x] `/personal.html`
-- [x] `/break-blog-index/glossary.html`
 - [x] `/break-random-character/index.html` (also own `styles.css`)
 
 `style.css` + `break-style.css` (legacy BREAK shell):

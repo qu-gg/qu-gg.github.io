@@ -3,288 +3,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BREAK!! Glossary &amp; Search</title>
+    <title>BREAK!! Glossary &amp; Index — Studio Quagg</title>
+    <meta name="description" content="Curated index of recurring terms plus full-text search across every post on the official BREAK!! blog.">
+
+    <link rel="icon" href="../assets/direction-b/q-avatar.jpg">
 
     <!-- Open Graph / Link Embed -->
-    <meta property="og:title" content="BREAK!! Blog Index">
-    <meta property="og:description" content="Glossary of the official BREAK!! blog - browse canonical terms or search for specific keywords!">
+    <meta property="og:title" content="BREAK!! Glossary &amp; Index">
+    <meta property="og:description" content="Glossary of the official BREAK!! blog — browse canonical terms or search for specific keywords.">
     <meta property="og:image" content="https://qu-gg.github.io/break-blog-index/BreakBlogIndex.webp">
     <meta property="og:url" content="https://qu-gg.github.io/break-blog-index/glossary.html">
     <meta property="og:type" content="website">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="BREAK!! Blog Index">
-    <meta name="twitter:description" content="Glossary of the official BREAK!! blog - browse canonical terms or search for specific keywords!">
+    <meta name="twitter:title" content="BREAK!! Glossary &amp; Index">
+    <meta name="twitter:description" content="Glossary of the official BREAK!! blog — browse canonical terms or search for specific keywords.">
     <meta name="twitter:image" content="https://qu-gg.github.io/break-blog-index/BreakBlogIndex.webp">
 
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../direction-b.css">
+    <link rel="stylesheet" href="../direction-b-glossary.css">
     <script data-goatcounter="https://quagg.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-    <style>
-        .page-wrap { max-width: var(--max-width); margin: 2rem auto; padding: 0 1.5rem; }
-        .page-head h1 { font-family: var(--font-display); font-size: 2.25rem; margin-bottom: .25rem; }
-        .page-head p { color: var(--text-secondary); margin-bottom: 1rem; }
-        .meta-row { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; align-items: center;
-                    color: var(--text-secondary); font-size: .9rem; margin-bottom: 1.25rem; }
-        .meta-row a { color: var(--accent); }
-
-        .controls { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center;
-                    padding: .85rem 1rem; background: var(--bg-secondary);
-                    border: 1px solid var(--border); border-radius: 8px;
-                    box-shadow: 0 2px 8px var(--shadow); margin-bottom: 1.25rem; }
-        .controls input[type="search"] { flex: 1 1 240px; min-width: 0;
-                    padding: .5rem .75rem; font-size: .95rem;
-                    border: 1px solid var(--border); border-radius: 6px; font-family: inherit;
-                    background: var(--bg-primary); color: var(--text-primary); }
-        .controls input[type="search"]:focus { outline: none; border-color: var(--accent);
-                    box-shadow: 0 0 0 2px rgba(108,92,231,.18); }
-        .alpha-bar { display: flex; flex-wrap: wrap; gap: .15rem; }
-        .alpha-bar a { display: inline-block; min-width: 1.6em; padding: .25rem .35rem;
-                       text-align: center; text-decoration: none; color: var(--text-secondary);
-                       border-radius: 4px; font-weight: 600; font-size: .85rem;
-                       transition: all .15s; }
-        .alpha-bar a:hover { background: var(--accent); color: #fff; }
-        .alpha-bar a.empty { color: var(--border); pointer-events: none; }
-
-        .hint { color: var(--text-secondary); font-size: .82rem; margin: 0 0 1.25rem;
-                line-height: 1.5; }
-        .hint[hidden] { display: none; }
-
-        /* Inline help tip ("?" with hover/focus popover) */
-        .help-tip { position: relative; display: inline-flex; align-items: center;
-                    justify-content: center; width: 1.05em; height: 1.05em;
-                    margin-left: .3rem; padding: 0; border-radius: 50%;
-                    background: transparent; border: 1px solid var(--border);
-                    color: var(--text-secondary); font: 600 .72rem/1 var(--font-body, inherit);
-                    cursor: help; vertical-align: middle; user-select: none; }
-        .help-tip:hover, .help-tip:focus-visible {
-            background: var(--accent); border-color: var(--accent); color: #fff; outline: none; }
-        .help-tip .help-pop {
-            position: absolute; left: 50%; top: calc(100% + .55rem); transform: translateX(-50%);
-            min-width: 220px; max-width: 320px; padding: .6rem .75rem;
-            background: var(--bg-primary); color: var(--text-primary);
-            border: 1px solid var(--border); border-radius: 8px;
-            box-shadow: 0 6px 18px var(--shadow);
-            font: 400 .82rem/1.45 var(--font-body, inherit);
-            text-align: left; cursor: default;
-            opacity: 0; pointer-events: none; transition: opacity .15s; z-index: 60; }
-        .help-tip .help-pop::after {
-            content: ''; position: absolute; left: 50%; bottom: 100%; transform: translateX(-50%);
-            border: 6px solid transparent; border-bottom-color: var(--border); }
-        .help-tip:hover .help-pop, .help-tip:focus-visible .help-pop,
-        .help-tip .help-pop:hover { opacity: 1; pointer-events: auto; }
-        @media (max-width: 600px) {
-            .help-tip .help-pop { left: auto; right: 0; transform: none; }
-            .help-tip .help-pop::after { left: auto; right: .55rem; transform: none; }
-        }
-
-        /* Category filter row */
-        .filter-row { display: flex; flex-wrap: wrap; gap: .5rem .65rem; align-items: center;
-                      margin: -.5rem 0 1.25rem; }
-        .filter-label { color: var(--text-secondary); font-size: .82rem; font-weight: 600;
-                        text-transform: uppercase; letter-spacing: .04em; }
-        .cat-select { padding: .35rem .6rem; font-size: .85rem; font-family: inherit;
-                      border: 1px solid var(--border); border-radius: 6px;
-                      background: var(--bg-secondary); color: var(--text-primary);
-                      cursor: pointer; }
-        .cat-select:focus { outline: none; border-color: var(--accent);
-                            box-shadow: 0 0 0 2px rgba(108,92,231,.18); }
-        .active-filters { display: flex; flex-wrap: wrap; gap: .35rem; }
-        .filter-chip { display: inline-flex; align-items: center; gap: .35rem;
-                       padding: .2rem .55rem; background: rgba(108,92,231,.12);
-                       border: 1px solid rgba(108,92,231,.35); color: var(--text-primary);
-                       border-radius: 999px; font-size: .8rem; line-height: 1.4;
-                       font-family: inherit; }
-        .filter-chip button { background: transparent; border: 0; padding: 0;
-                              color: var(--text-secondary); cursor: pointer;
-                              font-size: .9rem; line-height: 1; font-family: inherit;
-                              border-radius: 50%; width: 1.1em; height: 1.1em;
-                              display: inline-flex; align-items: center; justify-content: center; }
-        .filter-chip button:hover { background: var(--accent); color: #fff; }
-
-        /* Inline category tag inside an entry card */
-        .entry-cat { font-size: .68rem; text-transform: uppercase; letter-spacing: .06em;
-                     color: var(--text-secondary); padding: .1rem .45rem;
-                     border: 1px solid var(--border); border-radius: 999px;
-                     background: var(--bg-primary); cursor: pointer; user-select: none;
-                     transition: border-color .15s, color .15s, background .15s; }
-        .entry-cat:hover { border-color: var(--accent); color: var(--accent); }
-
-        /* Differentiated section headers */
-        .section { margin-bottom: 1.75rem; }
-        .section[hidden] { display: none; }
-        .section-head { display: flex; align-items: baseline; gap: .65rem; flex-wrap: wrap;
-                        margin-bottom: .75rem; padding-bottom: .4rem;
-                        border-bottom: 1px solid var(--border); }
-        .section-head h2 { font-family: var(--font-display); font-size: 1.25rem;
-                            color: var(--text-primary); margin: 0; font-weight: 600;
-                            display: flex; align-items: baseline; gap: .45rem; }
-        .section-head h2 .swatch { display: inline-block; width: .6rem; height: .6rem;
-                                   border-radius: 2px; transform: translateY(-1px); }
-        .section-head .sub { color: var(--text-secondary); font-size: .85rem; }
-        .section-head .count { margin-left: auto; color: var(--text-secondary);
-                               font-size: .82rem; font-variant-numeric: tabular-nums; }
-        #curated-section .swatch { background: var(--accent); }
-        #fulltext-section .swatch { background: #2980b9; }
-
-        /* Browse-mode letter buckets */
-        .letter-section { margin-bottom: 1.75rem; }
-        .letter-head { font-family: var(--font-display); font-size: 1.75rem;
-                       color: var(--text-primary); border-bottom: 1px solid var(--border);
-                       padding-bottom: .25rem; margin-bottom: .75rem;
-                       scroll-margin-top: 80px; }
-        .letter-section[hidden] { display: none; }
-
-        .glossary-list { display: grid; gap: .4rem; }
-
-        /* Glossary entry card — purple left rail (curated) */
-        .entry { padding: .55rem .85rem; background: var(--bg-secondary);
-                 border: 1px solid var(--border); border-left: 3px solid var(--accent);
-                 border-radius: 6px;
-                 transition: border-color .15s, box-shadow .15s; }
-        .entry:hover { border-color: var(--accent); }
-        .entry[hidden] { display: none; }
-        .entry-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem .9rem; }
-        .entry-term { font-family: var(--font-display); font-size: 1.1rem;
-                      font-weight: 600; color: var(--text-primary); }
-        .entry-stats { color: var(--text-secondary); font-size: .82rem;
-                       font-variant-numeric: tabular-nums; }
-        .entry-toggle { margin-left: auto; background: transparent; border: 1px solid var(--border);
-                        border-radius: 6px; padding: .2rem .6rem; font-size: .78rem; cursor: pointer;
-                        color: var(--text-secondary); font-family: inherit;
-                        transition: all .15s; }
-        .entry-toggle:hover { border-color: var(--accent); color: var(--accent); }
-
-        .post-refs { margin-top: .55rem; padding-top: .5rem; border-top: 1px dashed var(--border);
-                     display: none; }
-        .entry.expanded { box-shadow: 0 2px 8px var(--shadow); border-color: var(--accent); }
-        .entry.expanded .post-refs { display: block; }
-        .post-ref { display: flex; flex-wrap: wrap; gap: .25rem .65rem; padding: .35rem 0;
-                    font-size: .85rem; }
-        .post-ref + .post-ref { border-top: 1px dotted var(--border); }
-        .post-ref a { color: var(--accent); text-decoration: none; flex: 1 1 60%; }
-        .post-ref a:hover { text-decoration: underline; }
-        .post-ref .ref-meta { color: var(--text-secondary); font-size: .78rem;
-                              font-variant-numeric: tabular-nums; }
-        .post-ref .ref-snippet { flex: 1 1 100%; color: var(--text-secondary);
-                                  font-size: .82rem; line-height: 1.5; }
-
-        mark { background: rgba(108,92,231,.18); color: inherit;
-               padding: 0 2px; border-radius: 3px; }
-        .result mark { background: rgba(41,128,185,.18); }
-
-        /* Full-text result card — blue left rail */
-        .result { padding: .65rem .9rem; background: var(--bg-secondary);
-                  border: 1px solid var(--border); border-left: 3px solid #2980b9;
-                  border-radius: 6px; transition: border-color .15s; }
-        .result + .result { margin-top: .5rem; }
-        .result:hover { border-color: #2980b9; }
-        .result-title { font-family: var(--font-display); font-size: 1.05rem;
-                        font-weight: 600; margin-bottom: .15rem; }
-        .result-title a { color: var(--text-primary); text-decoration: none; }
-        .result-title a:hover { color: #2980b9; }
-        .result-blurb { color: var(--text-secondary); font-size: .9rem;
-                        line-height: 1.45; margin: .35rem 0 .15rem; }
-        .result-meta { color: var(--text-secondary); font-size: .8rem;
-                       font-variant-numeric: tabular-nums; }
-
-        .empty { padding: 1.1rem; text-align: center; color: var(--text-secondary);
-                 background: var(--bg-secondary); border: 1px dashed var(--border);
-                 border-radius: 6px; font-size: .9rem; }
-
-        .show-more { display: block; margin: .75rem auto 0; padding: .4rem 1rem;
-                     background: transparent; border: 1px solid var(--border);
-                     border-radius: 6px; cursor: pointer; color: var(--text-secondary);
-                     font-family: inherit; font-size: .82rem;
-                     transition: all .15s; }
-        .show-more:hover { border-color: #2980b9; color: #2980b9; }
-
-        .back-to-top { position: fixed; left: 1.25rem; bottom: 1.25rem; z-index: 50;
-                       width: 44px; height: 44px; border-radius: 50%;
-                       background: var(--bg-secondary); color: var(--text-secondary);
-                       border: 1px solid var(--border); box-shadow: 0 2px 8px var(--shadow);
-                       cursor: pointer; font-size: 1.2rem; line-height: 1; display: flex;
-                       align-items: center; justify-content: center;
-                       opacity: 0; pointer-events: none; transform: translateY(8px);
-                       transition: opacity .2s, transform .2s, color .15s, border-color .15s; }
-        .back-to-top.visible { opacity: 1; pointer-events: auto; transform: none; }
-        .back-to-top:hover { color: var(--accent); border-color: var(--accent); }
-
-        @media (max-width: 600px) {
-            .page-head h1 { font-size: 1.6rem; }
-            .letter-head { font-size: 1.35rem; }
-            .entry-term { font-size: 1.02rem; }
-        }
-    </style>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="../index.html" class="nav-logo">Studio Quagg</a>
-            <button class="nav-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-links">
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="../break.html" class="active">BREAK!! Homebrew</a></li>
-                <li><a href="../imperium-shipyard.html">Imperium-Shipyard [MgT1E]</a></li>
-                <li><a href="../bnb-loot-generator.html">B&amp;B Loot Generator</a></li>
-            </ul>
+  <main class="site">
+    <div class="d2 glossarypage">
+      <header class="d2-head">
+        <div class="d2-id">
+          <p class="d2-mark"><a href="../index.html">Studio <span class="d2-q">Q</span>uagg</a></p>
+          <p class="d2-bio">A collection of hobby projects, homebrew content, and digital tool making.</p>
         </div>
-    </nav>
+        <div class="d2-sep">
+          <span class="d2-divider" role="presentation"></span>
+        </div>
+      </header>
 
-    <main class="page-wrap">
-        <header class="page-head">
-            <h1>BREAK!! Glossary/Index</h1>
-            <p>Curated index of recurring terms plus full-text search across every post on the
-               <a href="https://breakrpg.blogspot.com/" target="_blank" rel="noopener">official BREAK!! blog</a>.</p>
-            <div class="meta-row">
-                <span id="meta-counts">Loading…</span>
-            </div>
+      <div class="glossary-wrap">
+        <header class="glossary-head">
+          <h1 class="glossary-title">Glossary &amp; Index</h1>
+          <p class="glossary-lede">Curated index of recurring terms plus full-text search across every post on the <a href="https://breakrpg.blogspot.com/" target="_blank" rel="noopener">official BREAK!! blog</a>.</p>
+          <p class="glossary-meta" id="meta-counts">Loading…</p>
         </header>
 
-        <section class="controls" aria-label="Search and filters">
-            <input type="search" id="search" placeholder="Search… (e.g. Old Iron, Balladeer, kickstarter)" autocomplete="off">
-            <nav class="alpha-bar" id="alpha-bar" aria-label="Jump to letter"></nav>
+        <section class="glossary-tools" aria-label="Search and filters">
+          <div class="controls">
+            <div class="search-field">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+              <input type="search" id="search" placeholder="Search terms or posts…" autocomplete="off" aria-label="Search glossary and posts">
+            </div>
+            <div class="filter-field">
+              <label class="sr-only" for="cat-filter">Filter by category</label>
+              <select id="cat-filter" class="cat-select">
+                <option value="">Filter by category…</option>
+              </select>
+            </div>
+          </div>
+          <div class="alpha-row">
+            <span class="alpha-label" aria-hidden="true">A–Z</span>
+            <div class="alpha-bar" id="alpha-bar" role="group" aria-label="Filter by letter"></div>
+            <button type="button" class="alpha-reset" id="alpha-reset" aria-label="Reset alphabet filter" hidden>Reset</button>
+          </div>
+          <div id="active-filters" class="active-filters" aria-live="polite"></div>
         </section>
-        <div class="filter-row" aria-label="Filter by category">
-            <label class="filter-label" for="cat-filter">Filter by category</label>
-            <select id="cat-filter" class="cat-select">
-                <option value="">Add a category…</option>
-            </select>
-            <div id="active-filters" class="active-filters" aria-live="polite"></div>
-        </div>
         <p class="hint" id="mode-hint" hidden></p>
 
-        <!-- BROWSE MODE: alphabetical glossary -->
         <div id="browse-view"></div>
 
-        <!-- SEARCH MODE: two clearly-labeled result blocks -->
         <div id="search-view" hidden>
-            <section class="section" id="curated-section">
-                <div class="section-head">
-                    <h2><span class="swatch" aria-hidden="true"></span>Curated terms</h2>
-                    <span class="sub">from the glossary</span>
-                    <span class="count" id="curated-count"></span>
-                </div>
-                <div class="glossary-list" id="curated-results"></div>
-                <p class="empty" id="curated-empty" hidden>No glossary entries match.</p>
-            </section>
+          <section class="section" id="curated-section">
+            <div class="section-head">
+              <h2>Curated terms</h2>
+              <span class="sub">from the glossary</span>
+              <span class="count" id="curated-count"></span>
+            </div>
+            <div class="glossary-list" id="curated-results"></div>
+            <p class="empty" id="curated-empty" hidden>No glossary entries match.</p>
+          </section>
 
-            <section class="section" id="fulltext-section">
-                <div class="section-head">
-                    <h2><span class="swatch" aria-hidden="true"></span>Full-text matches</h2>
-                    <span class="sub">across all blog posts</span>
-                    <span class="count" id="fulltext-count"></span>
-                </div>
-                <div id="fulltext-results"></div>
-                <p class="empty" id="fulltext-empty" hidden></p>
-            </section>
+          <section class="section" id="fulltext-section">
+            <div class="section-head">
+              <h2>Full-text matches</h2>
+              <span class="sub">across all blog posts</span>
+              <span class="count" id="fulltext-count"></span>
+            </div>
+            <div id="fulltext-results"></div>
+            <p class="empty" id="fulltext-empty" hidden></p>
+          </section>
         </div>
-    </main>
+      </div>
+
+      <footer class="bp-foot">
+        <nav class="bp-webring" aria-label="Webring">
+          <a class="bp-webring-label" href="https://rootr.ing/">rootring</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://rootr.ing/prev?site=http://its.quagg.studio/">Prev</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://rootr.ing/random">Random</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://rootr.ing/directory">Directory</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://rootr.ing/next?site=http://its.quagg.studio/">Next</a>
+        </nav>
+        <p><span class="bp-copy-site">© 2025 Studio Quagg</span><span class="bp-copy-sep" aria-hidden="true"> · </span><span class="bp-copy-credit">BREAK!! is © Reynaldo Madriñan &amp; Grey Wizard</span></p>
+      </footer>
+    </div>
+  </main>
 
     <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
 
@@ -296,7 +119,7 @@
         const FULLTEXT_PAGE = 25;
         const FULLTEXT_CAP = 200;
 
-        const state = { search: "", fullTextLimit: FULLTEXT_INITIAL, cats: new Set() };
+        const state = { search: "", fullTextLimit: FULLTEXT_INITIAL, cats: new Set(), letters: new Set() };
         let GLOSS = null;
         let SEARCH = null;
         const cardCache = new Map(); // entry.term -> rendered card (reused across modes)
@@ -345,6 +168,12 @@
             const live = liveEntries();
             if (!state.cats.size) return live;
             return live.filter(e => state.cats.has(e.category));
+        }
+        // Category-filtered entries narrowed by the alphabet selection.
+        function browseEntries(){
+            const entries = visibleEntries();
+            if (!state.letters.size) return entries;
+            return entries.filter(e => state.letters.has(letterOf(e.term)));
         }
         function categoryTitle(id){
             const c = (GLOSS.categories || []).find(c => c.id === id);
@@ -421,24 +250,60 @@
             bar.innerHTML = '';
             const have = new Set(visibleEntries().map(e => letterOf(e.term)));
             for (const ch of ['#', ...ALPHA]){
-                const a = document.createElement('a');
-                a.href = '#letter-' + (ch === '#' ? 'num' : ch);
-                a.textContent = ch;
-                if (!have.has(ch)) a.classList.add('empty');
-                bar.appendChild(a);
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'alpha-key';
+                btn.dataset.letter = ch;
+                btn.textContent = ch;
+                btn.setAttribute('aria-pressed', String(state.letters.has(ch)));
+                if (!have.has(ch) && !state.letters.has(ch)) btn.disabled = true;
+                btn.addEventListener('click', () => toggleLetter(ch));
+                bar.appendChild(btn);
             }
+            const reset = document.getElementById('alpha-reset');
+            if (reset) reset.hidden = !state.letters.size;
+        }
+
+        function toggleLetter(ch){
+            const y = window.scrollY;
+            if (state.letters.has(ch)) state.letters.delete(ch);
+            else state.letters.add(ch);
+            renderAlphaBar();
+            if (!state.search){
+                renderBrowseView();
+                window.scrollTo(0, y);
+            }
+            const next = document.querySelector('.alpha-key[data-letter="' + ch + '"]');
+            if (next && !next.disabled) next.focus({preventScroll: true});
+        }
+
+        function resetLetters(){
+            if (!state.letters.size) return;
+            const y = window.scrollY;
+            state.letters.clear();
+            renderAlphaBar();
+            if (!state.search){
+                renderBrowseView();
+                window.scrollTo(0, y);
+            }
+            const next = document.querySelector('.alpha-key:not(:disabled)');
+            if (next) next.focus({preventScroll: true});
         }
 
         function renderBrowseView(){
             const root = document.getElementById('browse-view');
             root.innerHTML = '';
             const buckets = new Map();
-            for (const e of visibleEntries()){
+            for (const e of browseEntries()){
                 const k = letterOf(e.term);
                 if (!buckets.has(k)) buckets.set(k, []);
                 buckets.get(k).push(e);
             }
             const order = ['#', ...ALPHA].filter(k => buckets.has(k));
+            if (!order.length){
+                root.innerHTML = '<p class="empty">No glossary entries match these filters.</p>';
+                return;
+            }
             for (const k of order){
                 const section = document.createElement('section');
                 section.className = 'letter-section';
@@ -468,8 +333,9 @@
                   (e.post_count===1?'':'s') + ' · ' + e.occurrences + ' mention' +
                   (e.occurrences===1?'':'s') + '</span>'
                 : '<span class="entry-stats">no matches yet</span>';
+            const refsId = card.id + '-posts';
             const toggle = e.post_count
-                ? '<button type="button" class="entry-toggle">Show posts</button>'
+                ? '<button type="button" class="entry-toggle" aria-expanded="false" aria-label="Show posts" aria-controls="' + refsId + '" title="Show posts"></button>'
                 : '';
 
             const catTag = '<span class="entry-cat" data-cat="' + escapeHtml(e.category) +
@@ -477,10 +343,13 @@
                 escapeHtml(categoryTitle(e.category)) + '</span>';
             card.innerHTML =
                 '<div class="entry-head">' +
-                    '<span class="entry-term">' + escapeHtml(e.term) + '</span>' +
-                    catTag + stats + toggle +
+                    '<div class="entry-main">' +
+                        '<span class="entry-term">' + escapeHtml(e.term) + '</span>' +
+                        catTag +
+                    '</div>' +
+                    stats + toggle +
                 '</div>' +
-                '<div class="post-refs"></div>';
+                '<div class="post-refs" id="' + refsId + '"></div>';
             const tag = card.querySelector('.entry-cat');
             tag.addEventListener('click', (ev) => {
                 ev.stopPropagation();
@@ -489,9 +358,12 @@
 
             const btn = card.querySelector('.entry-toggle');
             if (btn){
+                card.classList.add('is-clickable');
                 btn.addEventListener('click', () => {
                     const expanded = card.classList.toggle('expanded');
-                    btn.textContent = expanded ? 'Hide posts' : 'Show posts';
+                    btn.setAttribute('aria-expanded', String(expanded));
+                    btn.setAttribute('aria-label', expanded ? 'Hide posts' : 'Show posts');
+                    btn.title = expanded ? 'Hide posts' : 'Show posts';
                     if (expanded && !card.querySelector('.post-refs').children.length){
                         const refs = card.querySelector('.post-refs');
                         for (const p of e.posts){
@@ -507,6 +379,10 @@
                             refs.appendChild(row);
                         }
                     }
+                });
+                card.addEventListener('click', (ev) => {
+                    if (ev.target.closest('a, button, .entry-cat, .post-refs')) return;
+                    btn.click();
                 });
             }
             cardCache.set(e.term, card);
@@ -542,6 +418,8 @@
                 sel.value = '';
                 if (v) addCategoryFilter(v);
             });
+            const reset = document.getElementById('alpha-reset');
+            reset.addEventListener('click', resetLetters);
         }
 
         function applyMode(){
@@ -745,12 +623,5 @@
     })();
     </script>
 
-    <script>
-        // Mobile nav toggle
-        document.querySelector('.nav-toggle').addEventListener('click', function() {
-            this.classList.toggle('active');
-            document.querySelector('.nav-links').classList.toggle('active');
-        });
-    </script>
 </body>
 </html>
