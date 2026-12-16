@@ -33,6 +33,71 @@ body {
     font-family: "Generator Sans", sans-serif;
 }
 
+/* Shared Direction B site header */
+.generator-sitehead {
+    width: min(1180px, 100%);
+    margin: 0 auto;
+    padding: 36px 1.5rem 0;
+    text-align: center;
+    font-family: var(--font-body);
+}
+.generator-sitehead .d2-id { display: block; }
+.generator-sitehead .d2-mark {
+    margin: 0 0 10px;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.025em;
+    color: var(--generator-ink);
+}
+.generator-sitehead .d2-mark a { color: inherit; text-decoration: none; }
+.generator-sitehead .d2-q {
+    position: relative;
+    display: inline-block;
+    font-size: 1.35em;
+    line-height: 0.86;
+    isolation: isolate;
+}
+.generator-sitehead .d2-q::before {
+    content: "";
+    position: absolute;
+    left: 50%; top: 50%;
+    transform: translate(-50%, -50%);
+    width: 0.58em; height: 0.58em;
+    border-radius: 50%;
+    z-index: -1;
+    background: url("../assets/direction-b/q-avatar.jpg") 60% 45% / 135% auto no-repeat;
+}
+.generator-sitehead .d2-bio {
+    margin: 0 auto;
+    max-width: 620px;
+    color: var(--generator-muted);
+    font-size: 14px;
+    line-height: 1.55;
+}
+.generator-sitehead .d2-sep {
+    width: 320px;
+    max-width: 86%;
+    margin: 10px auto 16px;
+}
+.generator-sitehead .d2-divider {
+    display: block;
+    width: 100%; height: 25px;
+    background: var(--accent);
+    -webkit-mask: url("../assets/direction-b/divider-b.png") center / 100% 100% no-repeat;
+    mask: url("../assets/direction-b/divider-b.png") center / 100% 100% no-repeat;
+}
+
+@media (max-width: 900px) {
+    .generator-sitehead { padding-top: 28px; }
+}
+
+@media (max-width: 560px) {
+    .generator-sitehead { padding: 26px 1rem 0; }
+    .generator-sitehead .d2-mark { font-size: 27px; }
+    .generator-sitehead .d2-bio { font-size: 13px; }
+}
+
 .generator-masthead {
     min-height: 255px;
     display: flex;
