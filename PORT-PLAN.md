@@ -16,6 +16,7 @@ mock has been removed.
   - `direction-b-break.css` - BREAK page.
   - `direction-b-feed.css` - social/art feed carousel.
   - `direction-b-glossary.css` - BREAK!! glossary and index.
+  - `direction-b-compendium.css` - BREAK!! item and adversary tools.
 - New scripts:
   - `scripts/home.js` - homepage blog list, blogroll, social carousel, art grid.
   - `scripts/archive.js` - archive search/list.
@@ -24,7 +25,8 @@ mock has been removed.
 - New assets:
   - `assets/direction-b/` - `q-avatar.jpg`, `divider-b.png`, project crops, Imperium banner.
   - `assets/break/` - map, cover, dividers, 20 adventure thumbs, 3 species, tools.
-- Keep `style.css` and `break-style.css` for legacy pages.
+- Legacy `style.css` and `break-style.css` are frozen in `archive/legacy-site/`;
+  no production page loads them.
 - Keep output paths unchanged: `/`, `/blog/`, `/blog/posts-html/{slug}.html`,
   `/break.html`. Preserve RSS and Giscus pathname mapping.
 
@@ -35,24 +37,20 @@ mock has been removed.
 - [x] `/blog/post-template.html` and every `/blog/posts-html/*.html`
 - [x] `/break.html`
 - [x] `/break-blog-index/glossary.html`
+- [x] `/break-homebrew-item-compendium.html`
+- [x] `/break-homebrew-adversary-compendium.html`
+- [x] `/break-random-character/`
 
-## Pages kept on legacy CSS
+## Archived legacy pages
 
-`style.css` (legacy shell):
+Six deprecated tools redirect to `archive/legacy-site/`:
 
 - [x] `/art-feed.html`
 - [x] `/feeds.html`
 - [x] `/gm-screen.html`
 - [x] `/personal.html`
-- [x] `/break-random-character/index.html` (also own `styles.css`)
-
-`style.css` + `break-style.css` (legacy BREAK shell):
-
 - [x] `/bnb-loot-generator.html`
 - [x] `/imperium-shipyard.html`
-- [x] `/break-homebrew-item-compendium.html`
-- [x] `/break-homebrew-adversary-compendium.html`
-- [x] `/break-blog-index/*` future pages
 
 Inline-only legacy pages (no shared stylesheet link; do not touch):
 
@@ -138,16 +136,25 @@ Reference-only mock (removed after cutover verification):
 - [x] Every post: one `h1`, item blocks, spoilers, tables, figures, prev/next,
       Giscus, OG/canonical, footer.
 - [x] BREAK: 20 slides, arrows/keys, images, links.
-- [x] Playwright 1440/900/560/390: no overflow, no failed local requests,
-      no broken local images.
-- [x] `git status` review; legacy pages keep old CSS.
+- [x] Playwright active pages at 1440/390: no overflow, no failed local
+      requests, no broken local images.
+- [x] `git status` review; archived legacy pages keep old CSS.
 - [x] README updated.
+- [x] Compendium tools: shared Direction B shell and one compendium stylesheet;
+      item/adversary card generation, filters, sorting, row expansion, no overflow.
+- [x] Random Character: Direction B shell and local CSS only; 3-card batch,
+      FoundryVTT/QuestlineVTT exports, and image copy verified.
+- [x] Repo audit: no root legacy CSS or `.sitehead` references; all active local
+      `href`/`src` targets resolve; 1440/390 page checks have no console errors
+      or failed local requests.
 
 ## Defaults / risks
 
-- Separate CSS, not overwriting `style.css`; legacy pages stay intact.
 - Homepage feeds follow the mock: 9 social / 6 art, no author filters, no lightbox.
 - Build remains the only writer of `blog/posts-html/`.
 - Asset duplication is limited to the shell/project/BREAK images.
-- Keep URLs and filenames unchanged to preserve RSS and Giscus.
+- Legacy pages are frozen in `archive/legacy-site/`; production keeps no
+  compatibility stylesheet.
+- Compendium tables remain full-width scroll containers; cards stay width-capped
+  and stack by column at mobile widths.
 - Do not strip post content inline styles during the port.

@@ -1,0 +1,958 @@
+
+/* Shared BREAK!! compendium shell and theme. */
+
+
+.compendiumpage {
+    --comp-bg: #fafafa;
+    --comp-surface: #ffffff;
+    --comp-ink: #2d3436;
+    --comp-muted: #636e72;
+    --comp-rule: #dfe6e9;
+    --comp-display: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    --comp-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --accent-deep: #5b4cdb;
+
+    background: var(--comp-bg);
+    color: var(--comp-ink);
+    font-family: var(--comp-body);
+    font-size: 16px;
+    padding-inline: 0;
+}
+
+.compendiumpage *,
+.compendiumpage *::before,
+.compendiumpage *::after {
+    box-sizing: border-box;
+}
+
+.db-page *,
+.db-page *::before,
+.db-page *::after {
+    margin: 0;
+    padding: 0;
+}
+
+.compendiumpage .d2-head { padding-inline: 40px; }
+
+@media (max-width: 560px) {
+    .compendiumpage .d2-head { padding-inline: 18px; }
+}
+
+        /* ===== Item Compendium Styles ===== */
+        .db-page {
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 0 1.5rem 1.5rem;
+        }
+
+        .db-header {
+            max-width: 900px;
+            margin: 0 auto 1.5rem;
+            padding-left: 2rem;
+        }
+
+        .db-header h1 {
+            font-size: 2rem;
+            margin: 0 0 0.25rem;
+            color: var(--accent);
+        }
+
+        .db-meta {
+            color: var(--comp-muted);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .db-meta span {
+            margin-right: 0;
+        }
+
+        .db-meta-sep {
+            color: var(--comp-muted);
+        }
+
+        .db-link-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            padding: 0.25rem 0.65rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--accent);
+            border: 1.5px solid var(--accent);
+            border-radius: 999px;
+            text-decoration: none;
+            transition: background 0.15s, color 0.15s;
+        }
+
+        .db-link-pill:hover {
+            background: var(--accent);
+            color: #fff;
+        }
+
+        /* Toolbar */
+        .db-toolbar {
+            max-width: 900px;
+            margin: 0 auto 1rem;
+            padding-left: 1.85rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            align-items: center;
+        }
+
+        .db-search {
+            flex: 1;
+            min-width: 200px;
+            padding: 0.5rem 0.75rem;
+            border: 1px solid var(--comp-rule);
+            border-radius: 8px;
+            font-size: 0.9rem;
+            background: var(--comp-surface);
+            color: var(--comp-ink);
+            font-family: var(--comp-body);
+        }
+
+        .db-search:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.15);
+        }
+
+        .db-filter {
+            padding: 0.5rem 0.75rem;
+            border: 1px solid var(--comp-rule);
+            border-radius: 8px;
+            font-size: 0.85rem;
+            background: var(--comp-surface);
+            color: var(--comp-ink);
+            font-family: var(--comp-body);
+            cursor: pointer;
+        }
+
+        .db-filter:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .db-count {
+            font-size: 0.85rem;
+            color: var(--comp-muted);
+            margin-left: auto;
+        }
+
+        /* Spreadsheet container — fills remaining viewport height */
+        .db-table-wrapper {
+            overflow: auto;
+            border: 1px solid var(--comp-rule);
+            border-radius: 12px;
+            background: var(--comp-surface);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+            max-width: 100%;
+            height: calc(100dvh - 20rem);
+            min-height: 300px;
+        }
+
+        .db-table {
+            width: max-content;
+            border-collapse: separate;
+            border-spacing: 0;
+            font-size: 0.82rem;
+            line-height: 1.4;
+            table-layout: auto;
+        }
+
+        /* Header row */
+        .db-table thead th {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background: var(--accent);
+            color: #fff;
+            font-family: var(--comp-body);
+            font-weight: 600;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            padding: 0.6rem 0.75rem;
+            text-align: left;
+            white-space: nowrap;
+            cursor: pointer;
+            user-select: none;
+            border-bottom: 2px solid rgba(0,0,0,0.15);
+            border-right: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .db-table thead th:last-child {
+            border-right: none;
+        }
+
+        .db-table thead th:hover {
+            background: var(--accent-deep);
+        }
+
+        .db-table thead th .sort-indicator {
+            margin-left: 0.3em;
+            opacity: 0.5;
+            font-size: 0.7em;
+        }
+
+        .db-table thead th.sort-asc .sort-indicator,
+        .db-table thead th.sort-desc .sort-indicator {
+            opacity: 1;
+        }
+
+        /* Frozen first column */
+        .db-table th.col-frozen,
+        .db-table td.col-frozen {
+            position: sticky;
+            left: 0;
+            z-index: 20;
+            min-width: 140px;
+        }
+
+        .db-table thead th.col-frozen {
+            z-index: 25;
+            background: var(--accent);
+        }
+
+        .db-table td.col-frozen {
+            background: var(--comp-surface);
+            font-weight: 600;
+            color: var(--comp-ink);
+            border-right: 2px solid var(--comp-rule);
+            box-shadow: 2px 0 4px rgba(0,0,0,0.06);
+        }
+
+        /* Body cells */
+        .db-table tbody td {
+            padding: 0.5rem 0.75rem;
+            border-bottom: 2px solid var(--comp-rule);
+            border-right: 1px solid #edf0f2;
+            color: var(--comp-ink);
+            vertical-align: top;
+            max-width: 300px;
+        }
+
+        .db-table tbody td:last-child {
+            border-right: none;
+        }
+
+        .db-table .col-compact {
+            text-align: center;
+            white-space: nowrap;
+            min-width: 80px;
+            max-width: 150px;
+        }
+
+        /* Long text columns are capped and expandable */
+        .db-table .col-text {
+            min-width: 200px;
+            max-width: 350px;
+        }
+
+        .db-table .col-text .cell-content {
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .db-table tr.row-expanded .col-text .cell-content {
+            -webkit-line-clamp: unset;
+            display: block;
+        }
+
+        /* Alternating rows */
+        .db-table tbody tr:nth-child(even) td {
+            background: var(--comp-bg);
+        }
+
+        .db-table tbody tr:nth-child(even) td.col-frozen {
+            background: var(--comp-bg);
+            box-shadow: 2px 0 4px rgba(0,0,0,0.06);
+        }
+
+        /* Row hover */
+        .db-table tbody tr:hover td {
+            background: #edeafc;
+        }
+
+        .db-table tbody tr:hover td.col-frozen {
+            background: #e0dcf7;
+            box-shadow: 2px 0 4px rgba(0,0,0,0.06);
+        }
+
+        /* Expanded row highlight */
+        .db-table tbody tr.row-expanded td {
+            background: #f5f3ff;
+        }
+
+        .db-table tbody tr.row-expanded td.col-frozen {
+            background: #edeafc;
+        }
+
+        /* Selected row */
+        .db-table tbody tr.row-selected td {
+            background: #e0dcf7;
+        }
+
+        .db-table tbody tr.row-selected td.col-frozen {
+            background: #d5d0f0;
+            box-shadow: 2px 0 4px rgba(0,0,0,0.06);
+        }
+
+        /* Type badges (table only) */
+        .badge {
+            display: inline-block;
+            padding: 0.15rem 0.5rem;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .badge-artifact { background: #a29bfe; color: #2d1b69; }
+        .badge-cursed { background: #fd79a8; color: #6b1a3a; }
+        .badge-consumable { background: #55efc4; color: #1a6b4a; }
+        .badge-equipment { background: #dfe6e9; color: #2d3436; }
+        .badge-weapon { background: #ffeaa7; color: #6c5800; }
+
+        /* Empty state */
+        .db-empty {
+            text-align: center;
+            padding: 3rem 1rem;
+            color: var(--comp-muted);
+            font-size: 1rem;
+        }
+
+        /* ===== Item Card ===== */
+        .item-card-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem 1rem;
+        }
+
+        .item-card {
+            width: 450px;
+            background: var(--comp-surface);
+            border: 1px solid var(--comp-rule);
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+            overflow: hidden;
+            font-family: var(--comp-body);
+        }
+
+        .item-card-title {
+            background: var(--accent);
+            color: #fff;
+            padding: 0.6rem 1rem;
+            border-bottom: 2px solid rgba(0,0,0,0.15);
+            display: flex;
+            align-items: baseline;
+            gap: 0.5rem;
+        }
+
+        .item-card-name {
+            font-family: var(--comp-display);
+            font-size: 1.15rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        .item-card-type-label {
+            font-size: 0.8rem;
+            font-weight: 400;
+            opacity: 0.85;
+            font-style: italic;
+        }
+
+        .item-card-body {
+            padding: 0.85rem 1rem;
+        }
+
+        .item-card-flavor {
+            font-style: italic;
+            color: var(--comp-muted);
+            font-size: 0.82rem;
+            line-height: 1.5;
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px dashed var(--comp-rule);
+        }
+
+        .item-card-desc {
+            font-size: 0.85rem;
+            line-height: 1.55;
+            color: var(--comp-ink);
+        }
+
+        .item-card-desc b {
+            color: var(--comp-ink);
+        }
+
+        .item-card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 1rem;
+            background: var(--comp-bg);
+            border-top: 1px solid var(--comp-rule);
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--comp-ink);
+        }
+
+        .item-card-footer .footer-label {
+            color: var(--comp-muted);
+            font-weight: 400;
+            margin-right: 0.2rem;
+        }
+
+        .item-card-credit {
+            margin-left: auto;
+            font-weight: 400;
+            font-size: 0.75rem;
+            color: var(--comp-muted);
+            font-style: italic;
+        }
+
+        /* Placeholder when no item is selected */
+        .item-card-placeholder {
+            width: 450px;
+            border: 2px dashed var(--comp-rule);
+            border-radius: 4px;
+            padding: 3rem 1rem;
+            text-align: center;
+            color: var(--comp-muted);
+            font-size: 0.95rem;
+        }
+
+        .copy-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            margin-top: 0.75rem;
+            padding: 0.4rem 0.85rem;
+            font-size: 0.82rem;
+            font-family: var(--comp-body);
+            color: var(--accent);
+            background: var(--comp-surface);
+            border: 1.5px solid var(--accent);
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.15s, color 0.15s;
+        }
+
+        .copy-btn:hover {
+            background: var(--accent);
+            color: #fff;
+        }
+
+        .copy-btn.copied {
+            background: #00b894;
+            border-color: #00b894;
+            color: #fff;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .db-page {
+                padding: 0 0.5rem 1rem;
+            }
+
+            .db-header, .db-toolbar {
+                padding: 0 0.5rem;
+            }
+
+            .db-table {
+                font-size: 0.75rem;
+            }
+
+            .db-table thead th,
+            .db-table tbody td {
+                padding: 0.4rem 0.5rem;
+            }
+
+            .db-table .col-text {
+                min-width: 150px;
+                max-width: 250px;
+            }
+
+            .item-card, .item-card-placeholder {
+                width: 100%;
+                max-width: 450px;
+            }
+        }
+        /* Numeric stat columns get tighter widths */
+        .db-table .col-stat {
+            text-align: center;
+            max-width: 60px;
+            white-space: nowrap;
+        }
+
+        /* Compact centered columns (Rank, SPD, Size, Allegiance) */
+        .adversarypage .db-table .col-compact {
+            text-align: center;
+            white-space: pre-line;
+            min-width: 80px;
+            max-width: 120px;
+        }
+
+    
+
+        .badge-mook {
+            background: #dfe6e9;
+            color: #2d3436;
+        }
+
+        .badge-boss {
+            background: #ffeaa7;
+            color: #6c5800;
+        }
+
+        .badge-mega-boss {
+            background: #fab1a0;
+            color: #6b2c1a;
+        }
+
+        .badge-colossus {
+            background: #a29bfe;
+            color: #2d1b69;
+        }
+        /* ===== Adversary Card ===== */
+        .adversary-card-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem 1rem;
+        }
+
+        .adversary-card {
+            width: 600px;
+            background: var(--comp-surface);
+            border: 1px solid var(--comp-rule);
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+            overflow: hidden;
+            font-family: var(--comp-body);
+        }
+
+        .adversary-card-title {
+            background: var(--accent);
+            color: #fff;
+            padding: 0.6rem 1rem;
+            border-bottom: 2px solid rgba(0,0,0,0.15);
+            display: flex;
+            align-items: baseline;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .adversary-card-name {
+            font-family: var(--comp-display);
+            font-size: 1.15rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            flex: 1;
+        }
+
+        .adversary-card-badges {
+            display: flex;
+            gap: 0.35rem;
+            align-items: center;
+        }
+
+        .badge-rank {
+            display: inline-block;
+            padding: 0.15rem 0.5rem;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            white-space: nowrap;
+            background: rgba(255,255,255,0.25);
+            color: #fff;
+        }
+
+        .adversary-card-stats {
+            display: flex;
+            justify-content: space-around;
+            align-items: stretch;
+            padding: 0.6rem 0.5rem;
+            border-bottom: 2px solid var(--comp-rule);
+            background: var(--comp-bg);
+            gap: 0.5rem;
+        }
+
+        .adversary-stat-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-width: 60px;
+            flex: 1;
+        }
+
+        .adversary-stat-label {
+            font-weight: 700;
+            color: var(--accent);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.15rem;
+        }
+
+        .adversary-stat-value {
+            font-weight: 700;
+            font-size: 1rem;
+            color: var(--comp-ink);
+            text-align: center;
+            line-height: 1.4;
+            white-space: pre-line;
+        }
+
+        .adversary-stat-emoji {
+            font-size: 1.15rem;
+            margin-right: 0.25rem;
+        }
+
+        .aptitude-row {
+            display: flex;
+            justify-content: space-around;
+            padding: 0.4rem 0.5rem;
+            border-bottom: 1px solid var(--comp-rule);
+            background: var(--comp-bg);
+            gap: 0.3rem;
+        }
+
+        .aptitude-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-width: 50px;
+        }
+
+        .aptitude-label-row {
+            display: flex;
+            align-items: baseline;
+            gap: 4px;
+            margin-bottom: 0.2rem;
+        }
+
+        .aptitude-label {
+            font-weight: 700;
+            color: var(--accent);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .aptitude-value-inline {
+            font-weight: 700;
+            font-size: 1rem;
+            color: var(--comp-ink);
+        }
+
+        .aptitude-bar-track {
+            width: 100%;
+            margin-top: 0.15rem;
+        }
+
+        .aptitude-bar-bg {
+            width: 100%;
+            height: 6px;
+            background: var(--comp-rule);
+            border-radius: 3px;
+            overflow: hidden;
+        }
+
+        .aptitude-bar-fill {
+            height: 100%;
+            border-radius: 3px;
+            transition: width 0.2s;
+        }
+
+        .aptitude-bar-fill.m { background: #e06c75; }
+        .aptitude-bar-fill.d { background: #56b6c2; }
+        .aptitude-bar-fill.g { background: #c678dd; }
+        .aptitude-bar-fill.i { background: #d19a66; }
+        .aptitude-bar-fill.a { background: #98c379; }
+
+        .adversary-card-body {
+            padding: 0.85rem 1rem;
+        }
+
+        /* ===== Multi-Column Flow Layout ===== */
+        .adversary-card.two-column {
+            width: 900px;
+        }
+
+        .adversary-card.three-column {
+            width: 1200px;
+        }
+
+        /* Flexbox (not grid) so html2canvas renders the columns correctly on copy */
+        .adversary-card-columns {
+            display: flex;
+            align-items: stretch;
+        }
+
+        .adversary-card-columns > * {
+            flex: 1 1 0;
+        }
+
+        .body-column-left {
+            border-right: 1px solid var(--comp-rule);
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+
+        .body-column-mid {
+            border-right: 1px solid var(--comp-rule);
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+
+        .body-column-right {
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+
+        /* Padding wrapper for variable body sections inside columns */
+        .adversary-card-body-inner {
+            padding: 0.85rem 1rem;
+            flex: 1;
+        }
+
+        /* In multi-col mode, stats/aptitude bg only covers left col — keep transparent */
+        .adversary-card.two-column .adversary-card-stats,
+        .adversary-card.two-column .aptitude-row,
+        .adversary-card.two-column .adversary-allegiance-row,
+        .adversary-card.three-column .adversary-card-stats,
+        .adversary-card.three-column .aptitude-row,
+        .adversary-card.three-column .adversary-allegiance-row {
+            background: transparent;
+        }
+
+        /* Allegiance (Bright/Dark points) component */
+        .adversary-allegiance-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            padding: 0.4rem 0.5rem;
+            border-bottom: 1px solid var(--comp-rule);
+            background: var(--comp-bg);
+        }
+
+        .alleg-label {
+            font-weight: 700;
+            color: var(--accent);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-right: 0.15rem;
+        }
+
+        .alleg-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.25rem;
+            padding: 0.12rem 0.55rem;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .alleg-dark { background: #2d1b4e; color: #d8ccf0; }
+        .alleg-bright { background: #fdf0c8; color: #8a6d1a; }
+        .alleg-unaligned {
+            background: var(--comp-rule);
+            color: var(--comp-muted);
+            font-weight: 600;
+        }
+
+        .adversary-card-flavor {
+            font-style: italic;
+            color: var(--comp-muted);
+            font-size: 0.82rem;
+            line-height: 1.5;
+            margin: 0.6rem 0.75rem 0.3rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px dashed var(--comp-rule);
+        }
+
+        .adversary-card-weapon {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--comp-ink);
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px dashed var(--comp-rule);
+        }
+
+        .adversary-card-weapon ul {
+            margin: 0.3rem 0 0 0;
+            padding-left: 1.2rem;
+        }
+
+        .adversary-card-weapon li {
+            margin-bottom: 0.2rem;
+            line-height: 1.4;
+        }
+
+        .adversary-section-title {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--accent);
+            margin: 0.75rem 0 0.3rem;
+            padding-bottom: 0.15rem;
+            border-bottom: 1px solid var(--accent);
+        }
+
+        .adversary-ability {
+            margin-bottom: 0.5rem;
+            font-size: 0.82rem;
+            line-height: 1.5;
+            color: var(--comp-ink);
+            background: var(--comp-bg);
+            border: 1px solid var(--comp-rule);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .adversary-ability-name {
+            display: block;
+            font-weight: 700;
+            font-size: 0.8rem;
+            color: var(--accent);
+            padding: 0.28rem 0.65rem;
+            border-bottom: 1px solid var(--comp-rule);
+        }
+
+        .adversary-ability-flavor {
+            display: block;
+            font-style: italic;
+            color: var(--comp-muted);
+            font-size: 0.78rem;
+            padding: 0.3rem 0.65rem 0;
+            line-height: 1.4;
+        }
+
+        .adversary-ability-effects {
+            display: block;
+            padding: 0.3rem 0.65rem 0.4rem;
+        }
+
+        .adversary-info-grid {
+            column-count: 2;
+            column-gap: 1rem;
+            column-fill: balance;
+            margin-top: 0.5rem;
+        }
+
+        .adversary-info-item {
+            break-inside: avoid;
+            font-size: 0.8rem;
+            line-height: 1.45;
+            color: var(--comp-ink);
+            margin-bottom: 0.35rem;
+        }
+
+        .adversary-info-label {
+            font-weight: 700;
+            color: var(--accent);
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            display: block;
+            margin-bottom: 0.1rem;
+        }
+
+        .adversary-card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 1rem;
+            background: var(--comp-bg);
+            border-top: 1px solid var(--comp-rule);
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--comp-ink);
+        }
+
+        .adversary-card-footer .footer-label {
+            color: var(--comp-muted);
+            font-weight: 400;
+            margin-right: 0.2rem;
+        }
+
+        .adversary-card-credit {
+            margin-left: auto;
+            font-weight: 400;
+            font-size: 0.75rem;
+            color: var(--comp-muted);
+            font-style: italic;
+        }
+
+        .adversary-card-tag {
+            font-size: 0.7rem;
+            font-weight: 600;
+            font-style: italic;
+            color: var(--comp-muted);
+            opacity: 0.85;
+        }
+
+        .adversary-card-placeholder {
+            width: 600px;
+            border: 2px dashed var(--comp-rule);
+            border-radius: 4px;
+            padding: 3rem 1rem;
+            text-align: center;
+            color: var(--comp-muted);
+            font-size: 0.95rem;
+        }
+
+
+@media (max-width: 768px) {
+    .adversary-card-container {
+        padding: 1rem 0.5rem;
+        align-items: center;
+    }
+
+    .adversary-card-container .adversary-card,
+    .adversary-card-container .adversary-card.two-column,
+    .adversary-card-container .adversary-card.three-column,
+    .adversary-card-placeholder {
+        width: 100%;
+        max-width: 600px;
+    }
+
+    .adversary-card-columns { flex-direction: column; }
+
+    .body-column-left,
+    .body-column-mid {
+        border-right: 0;
+        border-bottom: 1px solid var(--comp-rule);
+    }
+}
+
+@media (max-width: 600px) {
+    .db-header h1 {
+        font-size: 1.65rem;
+        line-height: 1.15;
+    }
+}
+

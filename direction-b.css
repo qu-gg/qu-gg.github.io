@@ -24,6 +24,8 @@ a { color: inherit; }
   container-type: inline-size;
 }
 
+.site--full { max-width: none; }
+
 .d2 {
   --accent: #6c5ce7; --accent-deep: #5646c9; --cat-session: #267b74; --cat-homebrew: #8a5a1e;
   --page: #f7f8fa; --ink: #23272f; --muted: #69707d; --rule: #dce2ec;

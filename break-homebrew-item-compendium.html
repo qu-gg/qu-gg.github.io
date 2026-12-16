@@ -11,480 +11,27 @@
     <meta property="og:url" content="https://qu-gg.github.io/break-homebrew-item-compendium.html">
     <meta property="og:type" content="website">
 
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="break-style.css?v=2">
+    <link rel="stylesheet" href="direction-b.css">
+    <link rel="stylesheet" href="direction-b-compendium.css">
     <script data-goatcounter="https://quagg.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
-    <style>
-        /* ===== Item Compendium Styles ===== */
-        .db-page {
-            max-width: 100%;
-            margin: 0 auto;
-            padding: 0 1.5rem 1.5rem;
-        }
-
-        .db-header {
-            max-width: 900px;
-            margin: 0 auto 1.5rem;
-            padding-left: 2rem;
-        }
-
-        .db-header h1 {
-            font-size: 2rem;
-            margin: 0 0 0.25rem;
-            color: var(--accent);
-        }
-
-        .db-meta {
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            margin-bottom: 1rem;
-            display: flex;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-        }
-
-        .db-meta span {
-            margin-right: 0;
-        }
-
-        .db-meta-sep {
-            color: var(--text-secondary);
-        }
-
-        .db-link-pill {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-            padding: 0.25rem 0.65rem;
-            font-size: 0.8rem;
-            font-weight: 500;
-            color: var(--accent);
-            border: 1.5px solid var(--accent);
-            border-radius: 999px;
-            text-decoration: none;
-            transition: background 0.15s, color 0.15s;
-        }
-
-        .db-link-pill:hover {
-            background: var(--accent);
-            color: #fff;
-        }
-
-        /* Toolbar */
-        .db-toolbar {
-            max-width: 900px;
-            margin: 0 auto 1rem;
-            padding-left: 1.85rem;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.75rem;
-            align-items: center;
-        }
-
-        .db-search {
-            flex: 1;
-            min-width: 200px;
-            padding: 0.5rem 0.75rem;
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            font-size: 0.9rem;
-            background: var(--bg-secondary);
-            color: var(--text-primary);
-            font-family: var(--font-body);
-        }
-
-        .db-search:focus {
-            outline: none;
-            border-color: var(--accent);
-            box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.15);
-        }
-
-        .db-filter {
-            padding: 0.5rem 0.75rem;
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            font-size: 0.85rem;
-            background: var(--bg-secondary);
-            color: var(--text-primary);
-            font-family: var(--font-body);
-            cursor: pointer;
-        }
-
-        .db-filter:focus {
-            outline: none;
-            border-color: var(--accent);
-        }
-
-        .db-count {
-            font-size: 0.85rem;
-            color: var(--text-secondary);
-            margin-left: auto;
-        }
-
-        /* Spreadsheet container — fills remaining viewport height */
-        .db-table-wrapper {
-            overflow: auto;
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            background: var(--bg-secondary);
-            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
-            max-width: 100%;
-            height: calc(100dvh - 20rem);
-            min-height: 300px;
-        }
-
-        .db-table {
-            width: max-content;
-            border-collapse: separate;
-            border-spacing: 0;
-            font-size: 0.82rem;
-            line-height: 1.4;
-            table-layout: auto;
-        }
-
-        /* Header row */
-        .db-table thead th {
-            position: sticky;
-            top: 0;
-            z-index: 10;
-            background: var(--accent);
-            color: #fff;
-            font-family: var(--font-body);
-            font-weight: 600;
-            font-size: 0.78rem;
-            text-transform: uppercase;
-            letter-spacing: 0.03em;
-            padding: 0.6rem 0.75rem;
-            text-align: left;
-            white-space: nowrap;
-            cursor: pointer;
-            user-select: none;
-            border-bottom: 2px solid rgba(0,0,0,0.15);
-            border-right: 1px solid rgba(255,255,255,0.2);
-        }
-
-        .db-table thead th:last-child {
-            border-right: none;
-        }
-
-        .db-table thead th:hover {
-            background: var(--accent-hover);
-        }
-
-        .db-table thead th .sort-indicator {
-            margin-left: 0.3em;
-            opacity: 0.5;
-            font-size: 0.7em;
-        }
-
-        .db-table thead th.sort-asc .sort-indicator,
-        .db-table thead th.sort-desc .sort-indicator {
-            opacity: 1;
-        }
-
-        /* Frozen first column */
-        .db-table th.col-frozen,
-        .db-table td.col-frozen {
-            position: sticky;
-            left: 0;
-            z-index: 20;
-            min-width: 140px;
-        }
-
-        .db-table thead th.col-frozen {
-            z-index: 25;
-            background: var(--accent);
-        }
-
-        .db-table td.col-frozen {
-            background: var(--bg-secondary);
-            font-weight: 600;
-            color: var(--text-primary);
-            border-right: 2px solid var(--border);
-            box-shadow: 2px 0 4px rgba(0,0,0,0.06);
-        }
-
-        /* Body cells */
-        .db-table tbody td {
-            padding: 0.5rem 0.75rem;
-            border-bottom: 2px solid var(--border);
-            border-right: 1px solid #edf0f2;
-            color: var(--text-primary);
-            vertical-align: top;
-            max-width: 300px;
-        }
-
-        .db-table tbody td:last-child {
-            border-right: none;
-        }
-
-        .db-table .col-compact {
-            text-align: center;
-            white-space: nowrap;
-            min-width: 80px;
-            max-width: 150px;
-        }
-
-        /* Long text columns are capped and expandable */
-        .db-table .col-text {
-            min-width: 200px;
-            max-width: 350px;
-        }
-
-        .db-table .col-text .cell-content {
-            display: -webkit-box;
-            -webkit-line-clamp: 3;
-            -webkit-box-orient: vertical;
-            overflow: hidden;
-            cursor: pointer;
-        }
-
-        .db-table tr.row-expanded .col-text .cell-content {
-            -webkit-line-clamp: unset;
-            display: block;
-        }
-
-        /* Alternating rows */
-        .db-table tbody tr:nth-child(even) td {
-            background: var(--bg-primary);
-        }
-
-        .db-table tbody tr:nth-child(even) td.col-frozen {
-            background: var(--bg-primary);
-            box-shadow: 2px 0 4px rgba(0,0,0,0.06);
-        }
-
-        /* Row hover */
-        .db-table tbody tr:hover td {
-            background: #edeafc;
-        }
-
-        .db-table tbody tr:hover td.col-frozen {
-            background: #e0dcf7;
-            box-shadow: 2px 0 4px rgba(0,0,0,0.06);
-        }
-
-        /* Expanded row highlight */
-        .db-table tbody tr.row-expanded td {
-            background: #f5f3ff;
-        }
-
-        .db-table tbody tr.row-expanded td.col-frozen {
-            background: #edeafc;
-        }
-
-        /* Selected row */
-        .db-table tbody tr.row-selected td {
-            background: #e0dcf7;
-        }
-
-        .db-table tbody tr.row-selected td.col-frozen {
-            background: #d5d0f0;
-            box-shadow: 2px 0 4px rgba(0,0,0,0.06);
-        }
-
-        /* Type badges (table only) */
-        .badge {
-            display: inline-block;
-            padding: 0.15rem 0.5rem;
-            border-radius: 999px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            white-space: nowrap;
-        }
-
-        .badge-artifact { background: #a29bfe; color: #2d1b69; }
-        .badge-cursed { background: #fd79a8; color: #6b1a3a; }
-        .badge-consumable { background: #55efc4; color: #1a6b4a; }
-        .badge-equipment { background: #dfe6e9; color: #2d3436; }
-        .badge-weapon { background: #ffeaa7; color: #6c5800; }
-
-        /* Empty state */
-        .db-empty {
-            text-align: center;
-            padding: 3rem 1rem;
-            color: var(--text-secondary);
-            font-size: 1rem;
-        }
-
-        /* ===== Item Card ===== */
-        .item-card-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            padding: 2rem 1rem;
-        }
-
-        .item-card {
-            width: 450px;
-            background: var(--bg-secondary);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.04);
-            overflow: hidden;
-            font-family: var(--font-body);
-        }
-
-        .item-card-title {
-            background: var(--accent);
-            color: #fff;
-            padding: 0.6rem 1rem;
-            border-bottom: 2px solid rgba(0,0,0,0.15);
-            display: flex;
-            align-items: baseline;
-            gap: 0.5rem;
-        }
-
-        .item-card-name {
-            font-family: var(--font-display);
-            font-size: 1.15rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-        }
-
-        .item-card-type-label {
-            font-size: 0.8rem;
-            font-weight: 400;
-            opacity: 0.85;
-            font-style: italic;
-        }
-
-        .item-card-body {
-            padding: 0.85rem 1rem;
-        }
-
-        .item-card-flavor {
-            font-style: italic;
-            color: var(--text-secondary);
-            font-size: 0.82rem;
-            line-height: 1.5;
-            margin-bottom: 0.75rem;
-            padding-bottom: 0.75rem;
-            border-bottom: 1px dashed var(--border);
-        }
-
-        .item-card-desc {
-            font-size: 0.85rem;
-            line-height: 1.55;
-            color: var(--text-primary);
-        }
-
-        .item-card-desc b {
-            color: var(--text-primary);
-        }
-
-        .item-card-footer {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0.5rem 1rem;
-            background: var(--bg-primary);
-            border-top: 1px solid var(--border);
-            font-size: 0.82rem;
-            font-weight: 600;
-            color: var(--text-primary);
-        }
-
-        .item-card-footer .footer-label {
-            color: var(--text-secondary);
-            font-weight: 400;
-            margin-right: 0.2rem;
-        }
-
-        .item-card-credit {
-            margin-left: auto;
-            font-weight: 400;
-            font-size: 0.75rem;
-            color: var(--text-secondary);
-            font-style: italic;
-        }
-
-        /* Placeholder when no item is selected */
-        .item-card-placeholder {
-            width: 450px;
-            border: 2px dashed var(--border);
-            border-radius: 4px;
-            padding: 3rem 1rem;
-            text-align: center;
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-        }
-
-        .copy-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            margin-top: 0.75rem;
-            padding: 0.4rem 0.85rem;
-            font-size: 0.82rem;
-            font-family: var(--font-body);
-            color: var(--accent);
-            background: var(--bg-secondary);
-            border: 1.5px solid var(--accent);
-            border-radius: 8px;
-            cursor: pointer;
-            transition: background 0.15s, color 0.15s;
-        }
-
-        .copy-btn:hover {
-            background: var(--accent);
-            color: #fff;
-        }
-
-        .copy-btn.copied {
-            background: #00b894;
-            border-color: #00b894;
-            color: #fff;
-        }
-
-        /* Responsive */
-        @media (max-width: 768px) {
-            .db-page {
-                padding: 0 0.5rem 1rem;
-            }
-
-            .db-header, .db-toolbar {
-                padding: 0 0.5rem;
-            }
-
-            .db-table {
-                font-size: 0.75rem;
-            }
-
-            .db-table thead th,
-            .db-table tbody td {
-                padding: 0.4rem 0.5rem;
-            }
-
-            .db-table .col-text {
-                min-width: 150px;
-                max-width: 250px;
-            }
-
-            .item-card, .item-card-placeholder {
-                width: 100%;
-                max-width: 450px;
-            }
-        }
-    </style>
 </head>
 <body>
     <!-- Shared site header -->
-    <header class="sitehead">
-        <div class="d2-id">
-            <p class="d2-mark"><a href="index.html">Studio <span class="d2-q">Q</span>uagg</a></p>
-            <p class="d2-bio">A collection of hobby projects, homebrew content, and digital tool making.</p>
-        </div>
-        <div class="d2-sep">
-            <span class="d2-divider" role="presentation"></span>
-        </div>
-    </header>
+    <main class="site site--full">
+        <div class="d2 compendiumpage itempage">
+            <header class="d2-head">
+                <div class="d2-id">
+                    <p class="d2-mark"><a href="index.html">Studio <span class="d2-q">Q</span>uagg</a></p>
+                    <p class="d2-bio">A collection of hobby projects, homebrew content, and digital tool making.</p>
+                </div>
+                <div class="d2-sep">
+                    <span class="d2-divider" role="presentation"></span>
+                </div>
+            </header>
 
-    <main class="db-page">
+            <div class="db-page">
         <div class="db-header">
             <h1>Unofficial BREAK!! Homebrew Item Compendium</h1>
             <div class="db-meta">
@@ -494,7 +41,7 @@
                 <span class="db-meta-sep">·</span>
                 <a href="https://docs.google.com/spreadsheets/d/1nUPZZgctg5Litgy1SfKZHqxSoaf8itK-vL53dxkN1eM/edit?usp=sharing" target="_blank" rel="noopener" class="db-link-pill">Original Google Sheet</a>
             </div>
-            <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">
+            <p style="color: var(--comp-muted); font-size: 0.9rem; margin: 0;">
                 Community-sourced items for the <a href="https://www.breakrpg.com/" target="_blank" rel="noopener" style="color: var(--accent);">BREAK!!</a> TTRPG system.
                 Click a row to expand its text, or generate its card below!
             </p>
@@ -528,22 +75,24 @@
                 Select an item from the table above to see its card.
             </div>
         </div>
-    </main>
+            </div>
 
-    <footer class="footer">
-        <nav class="webring" aria-label="Webring">
-            <a href="https://rootr.ing/" class="webring-label">rootring</a>
-            <span class="webring-sep">·</span>
-            <a href="https://rootr.ing/prev?site=http://its.quagg.studio/">Prev</a>
-            <span class="webring-sep">·</span>
-            <a href="https://rootr.ing/random">Random</a>
-            <span class="webring-sep">·</span>
-            <a href="https://rootr.ing/directory">Directory</a>
-            <span class="webring-sep">·</span>
-            <a href="https://rootr.ing/next?site=http://its.quagg.studio/">Next</a>
-        </nav>
-        <p>© 2025 Studio Quagg · BREAK!! is © Reynaldo Madriñan & Grey Wizard</p>
-    </footer>
+            <footer class="bp-foot">
+                <nav class="bp-webring" aria-label="Webring">
+                    <a class="bp-webring-label" href="https://rootr.ing/">rootring</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="https://rootr.ing/prev?site=http://its.quagg.studio/">Prev</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="https://rootr.ing/random">Random</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="https://rootr.ing/directory">Directory</a>
+                    <span aria-hidden="true">·</span>
+                    <a href="https://rootr.ing/next?site=http://its.quagg.studio/">Next</a>
+                </nav>
+                <p><span class="bp-copy-site">© 2025 Studio Quagg</span><span class="bp-copy-sep" aria-hidden="true"> · </span><span class="bp-copy-credit">BREAK!! is © Reynaldo Madriñan &amp; Grey Wizard</span></p>
+            </footer>
+        </div>
+    </main>
 
     <script>
     (function() {

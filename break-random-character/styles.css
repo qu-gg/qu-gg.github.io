@@ -1,3 +1,11 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
 @font-face {
     font-family: "Generator Sans";
     src: url("../fonts/LiberationSans-Regular.ttf") format("truetype");
@@ -24,78 +32,55 @@
     --generator-teal: #087f7a;
     --generator-purple: #673485;
     --generator-line: #d9d5da;
+    --generator-display: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    --generator-body: "Generator Sans", sans-serif;
 }
 
 body {
     background-color: var(--generator-canvas);
     background-image: repeating-linear-gradient(0deg, rgba(37, 35, 41, 0.025) 0, rgba(37, 35, 41, 0.025) 1px, transparent 1px, transparent 5px);
     color: var(--generator-ink);
-    font-family: "Generator Sans", sans-serif;
+    font-family: var(--generator-body);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
-/* Shared Direction B site header */
-.generator-sitehead {
-    width: min(1180px, 100%);
-    margin: 0 auto;
-    padding: 36px 1.5rem 0;
-    text-align: center;
-    font-family: var(--font-body);
+/* Direction B page shell */
+.generator-shell {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 0;
 }
-.generator-sitehead .d2-id { display: block; }
-.generator-sitehead .d2-mark {
-    margin: 0 0 10px;
-    font-size: 32px;
-    font-weight: 600;
-    line-height: 1;
-    letter-spacing: -0.025em;
+
+.generatorpage {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background: transparent;
     color: var(--generator-ink);
+    font-family: var(--generator-body);
+    padding: 0;
 }
-.generator-sitehead .d2-mark a { color: inherit; text-decoration: none; }
-.generator-sitehead .d2-q {
-    position: relative;
-    display: inline-block;
-    font-size: 1.35em;
-    line-height: 0.86;
-    isolation: isolate;
-}
-.generator-sitehead .d2-q::before {
-    content: "";
-    position: absolute;
-    left: 50%; top: 50%;
-    transform: translate(-50%, -50%);
-    width: 0.58em; height: 0.58em;
-    border-radius: 50%;
-    z-index: -1;
-    background: url("../assets/direction-b/q-avatar.jpg") 60% 45% / 135% auto no-repeat;
-}
-.generator-sitehead .d2-bio {
-    margin: 0 auto;
-    max-width: 620px;
-    color: var(--generator-muted);
-    font-size: 14px;
-    line-height: 1.55;
-}
-.generator-sitehead .d2-sep {
-    width: 320px;
-    max-width: 86%;
-    margin: 10px auto 16px;
-}
-.generator-sitehead .d2-divider {
-    display: block;
-    width: 100%; height: 25px;
-    background: var(--accent);
-    -webkit-mask: url("../assets/direction-b/divider-b.png") center / 100% 100% no-repeat;
-    mask: url("../assets/direction-b/divider-b.png") center / 100% 100% no-repeat;
-}
+
+.generatorpage .d2-head { padding: 36px 1.5rem 0; }
+
+.generatorpage .bp-foot { width: 100%; }
+.generatorpage .d2-mark { color: var(--generator-ink); }
+.generatorpage .d2-bio { color: var(--generator-muted); }
 
 @media (max-width: 900px) {
-    .generator-sitehead { padding-top: 28px; }
+    .generatorpage .d2-head { padding-top: 28px; }
 }
 
 @media (max-width: 560px) {
-    .generator-sitehead { padding: 26px 1rem 0; }
-    .generator-sitehead .d2-mark { font-size: 27px; }
-    .generator-sitehead .d2-bio { font-size: 13px; }
+    .generatorpage .d2-head { padding: 26px 1rem 0; }
+    .generatorpage .d2-mark { font-size: 27px; }
+    .generatorpage .d2-bio { font-size: 13px; }
 }
 
 .generator-masthead {
@@ -136,7 +121,7 @@ body {
     max-width: none;
     margin: 0 0 0.35rem;
     color: #fff;
-    font-family: var(--font-display);
+    font-family: var(--generator-display);
     font-size: 4.25rem;
     line-height: 1;
     letter-spacing: 0;
@@ -194,7 +179,7 @@ body {
 
 .results-heading h2 {
     margin: 0;
-    font-family: var(--font-display);
+    font-family: var(--generator-display);
     color: var(--generator-ink);
     letter-spacing: 0;
 }
@@ -374,7 +359,7 @@ body {
     transform: rotate(45deg);
     border: 2px solid var(--generator-purple);
     color: var(--generator-purple);
-    font-family: var(--font-display);
+    font-family: var(--generator-display);
     font-size: 1.2rem;
     font-weight: 700;
 }
@@ -417,7 +402,7 @@ body {
     margin: 0;
     min-width: 0;
     overflow-wrap: anywhere;
-    font-family: var(--font-display);
+    font-family: var(--generator-display);
     font-size: 1.55rem;
     line-height: 1.15;
     letter-spacing: 0;
@@ -820,7 +805,7 @@ body {
 .stat-grid dd {
     margin: 0.15rem 0 0;
     color: var(--generator-ink);
-    font-family: var(--font-display);
+    font-family: var(--generator-display);
     font-size: 1.3rem;
     font-weight: 700;
 }
