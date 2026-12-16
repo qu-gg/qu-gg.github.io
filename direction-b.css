@@ -47,7 +47,7 @@ a { color: inherit; }
   background: url("assets/direction-b/q-avatar.jpg") 60% 45% / 135% auto no-repeat;
 }
 .d2-bio { font-size: 14px; line-height: 1.55; color: var(--muted); margin: 0 auto; max-width: 620px; }
-.d2-sep { width: 320px; max-width: 86%; margin: 20px auto 0; }
+.d2-sep { width: 320px; max-width: 86%; margin: 10px auto; }
 .d2-divider {
   display: block; width: 100%; height: 25px; background: var(--accent);
   -webkit-mask: url("assets/direction-b/divider-b.png") center / 100% 100% no-repeat;
@@ -58,7 +58,7 @@ a { color: inherit; }
 .d2-rss circle { fill: currentColor; stroke: none; }
 .d2-rss:hover { color: #b4560d; }
 
-.d2-cols { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 34px; padding-top: 24px; }
+.d2-cols { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 34px; }
 .d2-main { min-width: 0; }
 
 .d2-posts { list-style: none; margin: 0; padding: 0; }
@@ -119,7 +119,6 @@ a { color: inherit; }
 
 @container (max-width: 900px) {
   .d2 { padding: 28px 26px 22px; }
-  .d2-sep { margin-top: 16px; }
   .d2-cols { grid-template-columns: 1fr; gap: 24px; }
   .d2-rail { border-left: 0; border-top: 2px solid var(--accent); padding: 22px 0 0; }
 }
@@ -128,8 +127,6 @@ a { color: inherit; }
   .d2 { padding: 26px 18px 18px; }
   .d2-mark { font-size: 27px; }
   .d2-bio { font-size: 13px; }
-  .d2-sep { margin-top: 14px; }
-  .d2-cols { padding-top: 22px; }
   .d2-posts li { grid-template-columns: 44px minmax(0, 1fr); gap: 12px; padding: 14px 0 16px; }
   .d2-when b { font-size: 20px; }
   .d2-posts h2 { font-size: 18px; }
