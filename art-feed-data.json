@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T12:01:30.119118Z",
+  "lastUpdated": "2026-12-17T00:02:39.029030Z",
   "profiles": {
     "bluesky:naldodrinan.bsky.social": {
       "handle": "naldodrinan.bsky.social",
@@ -52,6 +52,35 @@
   },
   "posts": [
     {
+      "uri": "at://did:plc:jtd7af5iuwku3z752h4ywebm/app.bsky.feed.post/3n4sdcsmnak2x",
+      "source": "bluesky",
+      "author": {
+        "handle": "zedecksiew.bsky.social",
+        "displayName": "Zedeck Siew",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:jtd7af5iuwku3z752h4ywebm/bafkreifoc6t35p2pxq2fe4iapwgs3zopiaxd7enmynk3bdvjumwjl2xv74"
+      },
+      "record": {
+        "text": "\ud83d\ude48MACE OF THE MONKEY KING - KICKSTARTER NOW LIVE\ud83d\ude48\n\nAn original TTRPG system & adventure campaign. I made puppets & art for it, with two other artists I love. The book is done! @cairnpress.ink is publishing. We are funding a high-quality print run. Support us pls!\n\nwww.kickstarter.com/projects/cai...",
+        "createdAt": "2026-12-16T15:56:31.383Z"
+      },
+      "indexedAt": "2026-12-16T15:56:34.748Z",
+      "replyCount": 2,
+      "repostCount": 20,
+      "likeCount": 46,
+      "embed": {
+        "type": "external",
+        "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king/",
+        "title": "Mace of the Monkey King",
+        "description": "A new tabletop roleplaying game & adventure from Zedeck Siew, inspired by Eastern zodiacs and shadow puppet theatre",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jtd7af5iuwku3z752h4ywebm/bafkreiftrr6dn72p2yfr7h5j7ypwlmurdu7opcid6d6reuhonnlsthzfzy"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
       "uri": "at://did:plc:k6af2yjpo7uadycikf4ohz27/app.bsky.feed.post/3n4qmclbsvs2f",
       "source": "bluesky",
       "author": {
@@ -65,14 +94,43 @@
       },
       "indexedAt": "2026-12-15T23:32:10.241Z",
       "replyCount": 1,
-      "repostCount": 7,
-      "likeCount": 9,
+      "repostCount": 8,
+      "likeCount": 10,
       "embed": {
         "type": "external",
         "uri": "https://breakrpg.blogspot.com/2026/11/zine-issue-1-is-now-accepting.html?m=1",
         "title": "ZINE!! Issue #1 is now accepting submissions!",
         "description": "Some members our awesome discord  community are putting together BREAK!!'s very first fan zine (appropriately named ZINE!!) and are now acce...",
         "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:k6af2yjpo7uadycikf4ohz27/bafkreihmktyvhnlwaj3g5wkbp24il7daruzjjwzraofzszymzqagptwkxe"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:p6bhrb2rs6qdsobor73dcygg/app.bsky.feed.post/3n4q6opuohs2l",
+      "source": "bluesky",
+      "author": {
+        "handle": "jellyfishlines.itch.io",
+        "displayName": "\ud83e\udebcTTRPG Wes Anderson. Birthday tomorrow\ud83e\udebc",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:p6bhrb2rs6qdsobor73dcygg/bafkreiejxb2j3v4x7gj5756w2v5iptrsop575tbh537phr4eikdk3cvaba"
+      },
+      "record": {
+        "text": "New game! It is about The Bone Wars and I hope y'all enjoy. It is also available on my itch page and my RPG Trader. \nEnjoy :D\nwww.patreon.com/Jellyfishlin...",
+        "createdAt": "2026-12-15T19:28:22.979Z"
+      },
+      "indexedAt": "2026-12-15T19:28:24.245Z",
+      "replyCount": 2,
+      "repostCount": 14,
+      "likeCount": 19,
+      "embed": {
+        "type": "external",
+        "uri": "https://www.patreon.com/Jellyfishlines/posts/bad-to-bones-178361283?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link",
+        "title": "Bad to the Bones: A Game about the Bone Wars | Jellyfishlines",
+        "description": "Yes, I am crazy enough to write a game in an hour and right before Christmas. Bad to the Bones is a game about the Bone Wars, a period of Am",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:p6bhrb2rs6qdsobor73dcygg/bafkreict4ve5m5tgh42n3gak5g5qtbu3ttlstjyiwrzaqhw5y5j3ho4xwy"
       },
       "repostBy": {
         "handle": "naldodrinan.bsky.social",
@@ -94,8 +152,8 @@
       },
       "indexedAt": "2026-12-15T15:01:04.154Z",
       "replyCount": 5,
-      "repostCount": 54,
-      "likeCount": 91,
+      "repostCount": 59,
+      "likeCount": 98,
       "embed": {
         "type": "external",
         "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king",
@@ -152,8 +210,8 @@
       },
       "indexedAt": "2026-12-15T13:04:06.147Z",
       "replyCount": 1,
-      "repostCount": 4,
-      "likeCount": 5,
+      "repostCount": 6,
+      "likeCount": 11,
       "embed": {
         "type": "external",
         "uri": "https://youtu.be/__cWm6jYcH8?si=ZE5AVxLNXekmEPIv",
@@ -229,6 +287,35 @@
       }
     },
     {
+      "uri": "at://did:plc:r6zhixsoty3kyuiedcnb27th/app.bsky.feed.post/3n4muj2njks2t",
+      "source": "bluesky",
+      "author": {
+        "handle": "dungeonmotherkir.bsky.social",
+        "displayName": "Dungeon Mother Kir",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:r6zhixsoty3kyuiedcnb27th/bafkreierte2ocu4lwlrlfzdwoud3na5mykrp5o5gbqio55rzvt3udkox4q"
+      },
+      "record": {
+        "text": "Might be ambitious, but I\u2019ll try anyway! CALLING OUT SEAblings! If you're from or trace your roots back to Southeast Asia AND have a TTRPG you want to share, help me fill up this form: forms.gle/r7PMLi58mnm7...",
+        "createdAt": "2026-12-14T11:48:16.315Z"
+      },
+      "indexedAt": "2026-12-14T11:48:32.946Z",
+      "replyCount": 0,
+      "repostCount": 31,
+      "likeCount": 23,
+      "embed": {
+        "type": "external",
+        "uri": "https://forms.gle/r7PMLi58mnm7ahbV9",
+        "title": "\ud83d\udc09 Southeast Asian TTRPG Collection \u2728",
+        "description": "Help me collect a list of Tabletop Roleplaying Games created by my fellow SEAblings. If you yourself are not the creator, that's okay! Put your details in anyway :)",
+        "thumb": null
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
       "uri": "at://did:plc:bsf3hlwfz7huvscl52foaaos/app.bsky.feed.post/3n4ltz2afw22w",
       "source": "bluesky",
       "author": {
@@ -242,8 +329,8 @@
       },
       "indexedAt": "2026-12-14T02:06:38.751Z",
       "replyCount": 2,
-      "repostCount": 47,
-      "likeCount": 85,
+      "repostCount": 48,
+      "likeCount": 87,
       "embed": {
         "type": "external",
         "uri": "https://marquesarthur.itch.io/osr-public-domain-database",
@@ -504,7 +591,7 @@
       "source": "bluesky",
       "author": {
         "handle": "jellyfishlines.itch.io",
-        "displayName": "\ud83e\udebcTTRPG Wes Anderson \ud83d\udd1c Birthday\ud83e\udebc",
+        "displayName": "\ud83e\udebcTTRPG Wes Anderson. Birthday tomorrow\ud83e\udebc",
         "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:p6bhrb2rs6qdsobor73dcygg/bafkreiejxb2j3v4x7gj5756w2v5iptrsop575tbh537phr4eikdk3cvaba"
       },
       "record": {
@@ -514,7 +601,7 @@
       "indexedAt": "2026-12-12T11:55:06.642Z",
       "replyCount": 2,
       "repostCount": 16,
-      "likeCount": 64,
+      "likeCount": 66,
       "embed": {
         "type": "images",
         "images": [
@@ -590,35 +677,6 @@
       }
     },
     {
-      "uri": "at://did:plc:crhwbba6qdmvnifyen5pn2jc/app.bsky.feed.post/3n4ds6fybcb2q",
-      "source": "bluesky",
-      "author": {
-        "handle": "joelhappyhil.bsky.social",
-        "displayName": "Joel Happyhil - dollhouse out NOW!!!",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:crhwbba6qdmvnifyen5pn2jc/bafkreifmjnw5yfsrpwg6yae7clyq5yaqgv3te2sapq7wd5saheeqiozzka"
-      },
-      "record": {
-        "text": "Welcome, Handler. Let's get started.\njoel-happyhil.itch.io/dollhouse",
-        "createdAt": "2026-12-10T21:12:32.909Z"
-      },
-      "indexedAt": "2026-12-10T21:12:34.144Z",
-      "replyCount": 11,
-      "repostCount": 94,
-      "likeCount": 226,
-      "embed": {
-        "type": "external",
-        "uri": "https://joel-happyhil.itch.io/dollhouse",
-        "title": "Dollhouse by Joel Happyhil, blk_ivv",
-        "description": "a management TTRPG",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:crhwbba6qdmvnifyen5pn2jc/bafkreib62h5vuc4g63j7lyvxfyge5p3z7fmcsc3srinebsivbfmyb3ztrm"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
       "uri": "at://did:plc:dcvfdif45zm6464vzcwnmwkf/app.bsky.feed.post/3n4dhjbzp7c2g",
       "source": "bluesky",
       "author": {
@@ -648,93 +706,6 @@
             "alt": "Price sheet for isometric pixel art dioramas with starting price of $150."
           }
         ]
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:jr5vn2zn5mkxcyym4xyh57p4/app.bsky.feed.post/3n4dcm26vnc2l",
-      "source": "bluesky",
-      "author": {
-        "handle": "betterlegends.bsky.social",
-        "displayName": "Skullboy",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:jr5vn2zn5mkxcyym4xyh57p4/bafkreig26ysymiq6gfefhpuniipwfaluynwf2jcco2xk32lb3xe2wos54e"
-      },
-      "record": {
-        "text": "My players all wrote journal entries for their characters first sessions, I'm in love. betterlegends.com/dagamoor-ses...",
-        "createdAt": "2026-12-10T16:33:51.505Z"
-      },
-      "indexedAt": "2026-12-10T16:33:52.645Z",
-      "replyCount": 1,
-      "repostCount": 2,
-      "likeCount": 21,
-      "embed": {
-        "type": "external",
-        "uri": "https://betterlegends.com/dagamoor-session-reports/2026/12/10/journal-entries-1",
-        "title": "Journal Entries #1 \u2014 Better Legends",
-        "description": "Players that write journal entries get 200xp per entry, per week.       Excerpt from Muckrat\u2019s Journal:    My dearest Briony,&nbsp; I spent all these years seeking knowledge of this tower; collecting ...",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jr5vn2zn5mkxcyym4xyh57p4/bafkreiel4pu7bgsgcmteozuyn6goygxpolbkmo34sm3g3mdxj6sbtuqtrm"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:ib7naxquxssnwmkbh7zvcauk/app.bsky.feed.post/3n4daqjlah22s",
-      "source": "bluesky",
-      "author": {
-        "handle": "cairnpress.ink",
-        "displayName": "warden",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ib7naxquxssnwmkbh7zvcauk/bafkreih7bke2lpqb6f6ehlckjmrcta4sta2yariry4sdjoxcbnnwlz5vvi"
-      },
-      "record": {
-        "text": "Launching soon! Mace of the Monkey King by @zedecksiew.bsky.social. \n\nWhat's it about?\n- You are characters in a world of puppets\n- You explore a ruined town\n- You pick gods from the zodiac and have a race\n- You then put on a play about it\n\nRead more here:\n\nwww.kickstarter.com/projects/cai...",
-        "createdAt": "2026-12-10T16:00:34.372Z"
-      },
-      "indexedAt": "2026-12-10T16:00:36.153Z",
-      "replyCount": 0,
-      "repostCount": 13,
-      "likeCount": 44,
-      "embed": {
-        "type": "external",
-        "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king",
-        "title": "Coming soon: Mace of the Monkey King",
-        "description": "A new tabletop roleplaying game & adventure from Zedeck Siew, inspired by Eastern zodiacs and shadow puppet theatre",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ib7naxquxssnwmkbh7zvcauk/bafkreicku7onticd5uzohb7nr7uunr2qkboenyhjr2tnvfychbzedri2p4"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:vre5tdog4sb7yvu32eg3t3tu/app.bsky.feed.post/3n4bk2l2j5c2u",
-      "source": "bluesky",
-      "author": {
-        "handle": "junkfoodgames.bsky.social",
-        "displayName": "Chris | Junk Food Games",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:vre5tdog4sb7yvu32eg3t3tu/bafkreihycmrsd6krmtp2axs2lxfvln5sbcqtzneblb6zne7pyaeft5pswu"
-      },
-      "record": {
-        "text": "periodic reminder that I have games on RPG Trader! \n\nrpgtrader.com/creator/259/...",
-        "createdAt": "2026-12-09T23:41:55.665Z"
-      },
-      "indexedAt": "2026-12-09T23:41:55.246Z",
-      "replyCount": 1,
-      "repostCount": 11,
-      "likeCount": 12,
-      "embed": {
-        "type": "external",
-        "uri": "https://rpgtrader.com/creator/259/junk-food-games",
-        "title": "Junk Food Games on RPG Trader",
-        "description": "Hello! My name is Chris (he/him)! I make tabletop games, often with friends, as Junk Food Games. Everything we make is human made. This means no AI used in any of our games. I also have a discord wher...",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vre5tdog4sb7yvu32eg3t3tu/bafkreighv2phj5aclfzdplf4yqcuw5x4cprga65absnz55fdv7syri2ofq"
       },
       "repostBy": {
         "handle": "naldodrinan.bsky.social",
@@ -1897,7 +1868,7 @@
       "indexedAt": "2026-04-14T13:48:42.858Z",
       "replyCount": 28,
       "repostCount": 1440,
-      "likeCount": 6292,
+      "likeCount": 6291,
       "embed": {
         "type": "images",
         "images": [
