@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T12:01:16.873669Z",
+  "lastUpdated": "2026-12-19T00:02:41.645298Z",
   "profiles": {
     "bluesky:naldodrinan.bsky.social": {
       "handle": "naldodrinan.bsky.social",
@@ -52,6 +52,95 @@
   },
   "posts": [
     {
+      "uri": "at://did:plc:p6bhrb2rs6qdsobor73dcygg/app.bsky.feed.post/3n4xptuwrak2u",
+      "source": "bluesky",
+      "author": {
+        "handle": "jellyfishlines.itch.io",
+        "displayName": "\ud83e\udebcTTRPG Wes Anderson & Werner Herzog\ud83e\udebc",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:p6bhrb2rs6qdsobor73dcygg/bafkreiejxb2j3v4x7gj5756w2v5iptrsop575tbh537phr4eikdk3cvaba"
+      },
+      "record": {
+        "text": "Hey, yall want a dinosaur related game from me? \ud83d\udc40\n\njellyfishlines.itch.io/bttb",
+        "createdAt": "2026-12-18T19:24:07.842Z"
+      },
+      "indexedAt": "2026-12-18T19:24:08.753Z",
+      "replyCount": 1,
+      "repostCount": 3,
+      "likeCount": 6,
+      "embed": {
+        "type": "external",
+        "uri": "https://jellyfishlines.itch.io/bttb",
+        "title": "Bad to the Bones by Jellyfishlines",
+        "description": "",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:p6bhrb2rs6qdsobor73dcygg/bafkreidqfo7em7lzgl6oj72trw572oscqgbqe3xek6kvmgsxrvhitncrw4"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:crhwbba6qdmvnifyen5pn2jc/app.bsky.feed.post/3n4xbpb2ypv2s",
+      "source": "bluesky",
+      "author": {
+        "handle": "joelhappyhil.bsky.social",
+        "displayName": "Joel Happyhil - dollhouse out NOW!!!",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:crhwbba6qdmvnifyen5pn2jc/bafkreifmjnw5yfsrpwg6yae7clyq5yaqgv3te2sapq7wd5saheeqiozzka"
+      },
+      "record": {
+        "text": "For those of you who didn't already see, everything (other than dollhouse) is on sale for the winter times on itch!!!!!!! Go Buy!!!!!!!!\nitch.io/s/241333/win...",
+        "createdAt": "2026-12-18T15:11:00.279Z"
+      },
+      "indexedAt": "2026-12-18T15:11:01.052Z",
+      "replyCount": 0,
+      "repostCount": 15,
+      "likeCount": 25,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:crhwbba6qdmvnifyen5pn2jc/bafkreif3s36ujogmwf6zww3lmcj3jfxg4va3nd5i7qkn7bu4sbar75hgha",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:crhwbba6qdmvnifyen5pn2jc/bafkreif3s36ujogmwf6zww3lmcj3jfxg4va3nd5i7qkn7bu4sbar75hgha",
+            "alt": ""
+          }
+        ]
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:3nbrcmrud3qaxczckbswhrfc/app.bsky.feed.post/3n4xb6mwer22q",
+      "source": "bluesky",
+      "author": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      },
+      "record": {
+        "text": "We're wrapping up 2026, so it's time for me to start (loosely) planning out our next year of blog posts. I love hearing requests and suggestions, so please feel free to comment with yours!\n\nTo tie things together, I'll add a few of my favorite posts in the comments as well:",
+        "createdAt": "2026-12-18T15:01:42.404Z"
+      },
+      "indexedAt": "2026-12-18T15:01:44.944Z",
+      "replyCount": 2,
+      "repostCount": 6,
+      "likeCount": 38,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreihhqmiacxi7hkywou7o52m436xhuauzvcxknbt3gkruwrjtpts7dq",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreihhqmiacxi7hkywou7o52m436xhuauzvcxknbt3gkruwrjtpts7dq",
+            "alt": "Mariah Doeheart (From the BREAK!! rpg) investigates some magitech wreckage."
+          }
+        ]
+      },
+      "repostBy": null
+    },
+    {
       "uri": "at://did:plc:yx3ezcig5ovqeiv5xs2s4hx5/app.bsky.feed.post/3n4vuc22snk2e",
       "source": "bluesky",
       "author": {
@@ -66,7 +155,7 @@
       "indexedAt": "2026-12-18T01:38:49.442Z",
       "replyCount": 0,
       "repostCount": 1,
-      "likeCount": 2,
+      "likeCount": 3,
       "embed": {
         "type": "external",
         "uri": "https://www.twitch.tv/mildrathemonk",
@@ -94,8 +183,8 @@
       },
       "indexedAt": "2026-12-17T16:56:17.853Z",
       "replyCount": 2,
-      "repostCount": 26,
-      "likeCount": 64,
+      "repostCount": 30,
+      "likeCount": 72,
       "embed": {
         "type": "external",
         "uri": "https://eldjester.itch.io/soar-shirtless-on-a-rooftop",
@@ -123,8 +212,8 @@
       },
       "indexedAt": "2026-12-17T14:03:24.843Z",
       "replyCount": 0,
-      "repostCount": 3,
-      "likeCount": 15,
+      "repostCount": 4,
+      "likeCount": 17,
       "embed": {
         "type": "images",
         "images": [
@@ -166,7 +255,7 @@
       "indexedAt": "2026-12-17T13:02:06.944Z",
       "replyCount": 1,
       "repostCount": 9,
-      "likeCount": 42,
+      "likeCount": 44,
       "embed": {
         "type": "external",
         "uri": "https://www.patreon.com/betweentwocairns/posts/mutiny-on-moraes-177858370",
@@ -223,8 +312,8 @@
       },
       "indexedAt": "2026-12-16T15:56:34.748Z",
       "replyCount": 2,
-      "repostCount": 38,
-      "likeCount": 74,
+      "repostCount": 39,
+      "likeCount": 78,
       "embed": {
         "type": "external",
         "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king/",
@@ -272,7 +361,7 @@
       "source": "bluesky",
       "author": {
         "handle": "jellyfishlines.itch.io",
-        "displayName": "\ud83e\udebcTTRPG Wes Anderson: BIRTH\ud83e\udebc",
+        "displayName": "\ud83e\udebcTTRPG Wes Anderson & Werner Herzog\ud83e\udebc",
         "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:p6bhrb2rs6qdsobor73dcygg/bafkreiejxb2j3v4x7gj5756w2v5iptrsop575tbh537phr4eikdk3cvaba"
       },
       "record": {
@@ -459,7 +548,7 @@
       "indexedAt": "2026-12-14T13:24:46.843Z",
       "replyCount": 2,
       "repostCount": 7,
-      "likeCount": 19,
+      "likeCount": 20,
       "embed": {
         "type": "external",
         "uri": "https://www.kickstarter.com/projects/dungeoncat/gloomheart?ref=snedif",
@@ -698,6 +787,35 @@
       }
     },
     {
+      "uri": "at://did:plc:wr6sxtxamginthyzzvahgwwc/app.bsky.feed.post/3n4il32t2b22r",
+      "source": "bluesky",
+      "author": {
+        "handle": "hodagsoup.bsky.social",
+        "displayName": "Daria LeFevre",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:wr6sxtxamginthyzzvahgwwc/bafkreidbif3abgb7xhow26mht3qbvcxsc4y5lbn3klbdnvg4kolk5czfni"
+      },
+      "record": {
+        "text": "Creature Capture Cards Is Out Now! (In the purely digital sense.) \n\nIf you'd like to try out a Tarot powered creature collecting #TTRPG solo or with up to 4 friends, check it out here: huskinbee37.itch.io/creature-cap...",
+        "createdAt": "2026-12-12T18:48:44.102Z"
+      },
+      "indexedAt": "2026-12-12T18:48:43.840Z",
+      "replyCount": 2,
+      "repostCount": 20,
+      "likeCount": 40,
+      "embed": {
+        "type": "external",
+        "uri": "https://huskinbee37.itch.io/creature-capture-cards",
+        "title": "Creature Capture Cards by HuskinBee37",
+        "description": "A Monster Catching Tabletop RPG that uses Tarot Cards as dice!",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wr6sxtxamginthyzzvahgwwc/bafkreidyy6lw2c4ekk7bmonp4ybitmptp6ctif2px7x2jxgqngfwntimim"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
       "uri": "at://did:plc:o4clyujg33gf5bw6ppma6pwo/app.bsky.feed.post/3n4ifvrff7k2i",
       "source": "bluesky",
       "author": {
@@ -719,85 +837,6 @@
         "title": "The Demons of Volinn, Part 3: Where are we?",
         "description": "This is my third post about The Demons of Volinn, a new and in-progress game I started for Minimalist Jam V! Part 1 is here and part 2 is here.\nSouls games are pretty big on an implied setting, right?...",
         "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:o4clyujg33gf5bw6ppma6pwo/bafkreigg4zkr3g4mp3xzaq3rlojowgg6ya5tymdvjkseaayjvkefoufcd4"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:qvmb6sue7sheq6dybzge2l7t/app.bsky.feed.post/3n4i3fefdv22w",
-      "source": "bluesky",
-      "author": {
-        "handle": "thresherboyfriend.bsky.social",
-        "displayName": "leo \ud83e\udd88",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qvmb6sue7sheq6dybzge2l7t/bafkreidwndbulpa4oih5e5f2hqrxqswnx7bex3ri7ef2pclvfcvndwp3ay"
-      },
-      "record": {
-        "text": "some key spreads for Look Up to the Stars, the incredible Galactic/Going Rogue anthology for @jumpgategames.itch.io ! this might be the single largest breadth of styles i've used for a single project and oh my god it was so, SO much fun",
-        "createdAt": "2026-12-12T14:08:09.773Z"
-      },
-      "indexedAt": "2026-12-12T14:08:14.446Z",
-      "replyCount": 5,
-      "repostCount": 28,
-      "likeCount": 64,
-      "embed": {
-        "type": "images",
-        "images": [
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qvmb6sue7sheq6dybzge2l7t/bafkreibo4nqlfpdaoplaiik7pmpqfper6f72qf2lz6f2n5xpavzvoo3dby",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qvmb6sue7sheq6dybzge2l7t/bafkreibo4nqlfpdaoplaiik7pmpqfper6f72qf2lz6f2n5xpavzvoo3dby",
-            "alt": ""
-          },
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qvmb6sue7sheq6dybzge2l7t/bafkreiaongbwiqizdljd2j72rf7qjlukxsvv4yq6woc5n25sqj7glohod4",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qvmb6sue7sheq6dybzge2l7t/bafkreiaongbwiqizdljd2j72rf7qjlukxsvv4yq6woc5n25sqj7glohod4",
-            "alt": ""
-          },
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qvmb6sue7sheq6dybzge2l7t/bafkreihup5fpbyih2h7zyeukze3kg2fbco7tiapf75yapcsgehlifbaapa",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qvmb6sue7sheq6dybzge2l7t/bafkreihup5fpbyih2h7zyeukze3kg2fbco7tiapf75yapcsgehlifbaapa",
-            "alt": ""
-          },
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qvmb6sue7sheq6dybzge2l7t/bafkreibmegfddqfqoesrezfpbqziqhp3lj5wuvnnpbcruuujshn2juxhoa",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qvmb6sue7sheq6dybzge2l7t/bafkreibmegfddqfqoesrezfpbqziqhp3lj5wuvnnpbcruuujshn2juxhoa",
-            "alt": ""
-          }
-        ]
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:p6bhrb2rs6qdsobor73dcygg/app.bsky.feed.post/3n4htxf6alc2q",
-      "source": "bluesky",
-      "author": {
-        "handle": "jellyfishlines.itch.io",
-        "displayName": "\ud83e\udebcTTRPG Wes Anderson: BIRTH\ud83e\udebc",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:p6bhrb2rs6qdsobor73dcygg/bafkreiejxb2j3v4x7gj5756w2v5iptrsop575tbh537phr4eikdk3cvaba"
-      },
-      "record": {
-        "text": "Hi, I\u2019m Irving. I\u2019m an Ennie nom\u2019d ttrpg designer that has made Augury, TOWNIE(S), and The City I Love. I\u2019ve also worked on Absurdia, Public Access. Wrote microfic for Dollhouse RPG.  \nHire me: jellyfishlines@proton.me \nSupport me: patreon.com/Jellyfishlines. \nMy games: jellyfishlines.itch.io.",
-        "createdAt": "2026-12-12T11:55:04.680Z"
-      },
-      "indexedAt": "2026-12-12T11:55:06.642Z",
-      "replyCount": 2,
-      "repostCount": 16,
-      "likeCount": 69,
-      "embed": {
-        "type": "images",
-        "images": [
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:p6bhrb2rs6qdsobor73dcygg/bafkreiagpk3wtwacv3yw7ptboox6z7ll4bhz53bmy3zvg5c6vdp5yysfgu",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:p6bhrb2rs6qdsobor73dcygg/bafkreiagpk3wtwacv3yw7ptboox6z7ll4bhz53bmy3zvg5c6vdp5yysfgu",
-            "alt": "Me, a white trans guy looking confident while facing the camera with my arms crossed. "
-          }
-        ]
       },
       "repostBy": {
         "handle": "naldodrinan.bsky.social",
@@ -1819,8 +1858,8 @@
       },
       "indexedAt": "2026-05-12T07:36:22.665Z",
       "replyCount": 9,
-      "repostCount": 510,
-      "likeCount": 2656,
+      "repostCount": 509,
+      "likeCount": 2655,
       "embed": {
         "type": "images",
         "images": [
@@ -2113,7 +2152,7 @@
       "indexedAt": "2026-03-12T14:58:47.559Z",
       "replyCount": 19,
       "repostCount": 760,
-      "likeCount": 3878,
+      "likeCount": 3877,
       "embed": {
         "type": "images",
         "images": [
@@ -2465,7 +2504,7 @@
       "indexedAt": "2025-12-26T11:59:46.332Z",
       "replyCount": 36,
       "repostCount": 1237,
-      "likeCount": 6510,
+      "likeCount": 6509,
       "embed": {
         "type": "images",
         "images": [
@@ -2629,7 +2668,7 @@
       "indexedAt": "2025-11-19T11:15:17.757Z",
       "replyCount": 7,
       "repostCount": 667,
-      "likeCount": 2951,
+      "likeCount": 2950,
       "embed": {
         "type": "images",
         "images": [
@@ -2799,7 +2838,7 @@
       "indexedAt": "2025-10-29T18:01:12.962Z",
       "replyCount": 7,
       "repostCount": 445,
-      "likeCount": 1875,
+      "likeCount": 1874,
       "embed": {
         "type": "images",
         "images": [
@@ -2890,7 +2929,7 @@
       "indexedAt": "2025-08-14T03:17:39.013Z",
       "replyCount": 54,
       "repostCount": 1940,
-      "likeCount": 8416,
+      "likeCount": 8415,
       "embed": {
         "type": "images",
         "images": [
@@ -3143,7 +3182,7 @@
       "indexedAt": "2025-02-25T22:30:05.756Z",
       "replyCount": 64,
       "repostCount": 2337,
-      "likeCount": 11797,
+      "likeCount": 11796,
       "embed": {
         "type": "images",
         "images": [
@@ -3200,7 +3239,7 @@
       "indexedAt": "2025-02-13T22:10:43.449Z",
       "replyCount": 13,
       "repostCount": 720,
-      "likeCount": 3322,
+      "likeCount": 3321,
       "embed": {
         "type": "images",
         "images": [
@@ -3479,7 +3518,7 @@
       "indexedAt": "2024-11-25T04:48:26.864Z",
       "replyCount": 87,
       "repostCount": 2632,
-      "likeCount": 15551,
+      "likeCount": 15550,
       "embed": {
         "type": "images",
         "images": [
