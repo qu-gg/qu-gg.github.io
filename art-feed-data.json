@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T00:02:48.357264Z",
+  "lastUpdated": "2026-12-20T12:01:15.732544Z",
   "profiles": {
     "bluesky:naldodrinan.bsky.social": {
       "handle": "naldodrinan.bsky.social",
@@ -52,6 +52,67 @@
   },
   "posts": [
     {
+      "uri": "at://did:plc:cdxsm75rownk2vqn7545giu5/app.bsky.feed.post/3n52tg4echk2j",
+      "source": "bluesky",
+      "author": {
+        "handle": "seraphina.diceexploder.com",
+        "displayName": "Seraphina Garcia Ramirez \ud83d\udd1c PaxU Philly",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:cdxsm75rownk2vqn7545giu5/bafkreibrpqqvo6b2yxqyc6tggggyxcvmo6t5gepxvkjp2cnljxeaut2q4q"
+      },
+      "record": {
+        "text": "I'm going to be playing Mace of the Monkey King on @plusoneexp.bsky.social with @zedecksiew.bsky.social, @weirdblueyonder.bsky.social, and Tony in a few minutes! This game is really beautiful and I'm so excited to jump in- come join us! youtube.com/plusoneexp",
+        "createdAt": "2026-12-20T01:06:00.047Z"
+      },
+      "indexedAt": "2026-12-20T01:06:02.044Z",
+      "replyCount": 0,
+      "repostCount": 8,
+      "likeCount": 22,
+      "embed": {
+        "type": "external",
+        "uri": "http://youtube.com/plusoneexp",
+        "title": "Plus One Exp",
+        "description": "Plus One Exp is dedicated to featuring independent tabletop game content with a strong focus on indie RPGs. You can expect a mix of actual play content, reviews, game design conversations, and playcra...",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:cdxsm75rownk2vqn7545giu5/bafkreiemls4fcba5ef3zgo26qwllcgpfjsyt2pirhc2fmaiy4nlr7ob6pi"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:jtd7af5iuwku3z752h4ywebm/app.bsky.feed.post/3n4zgy5mqpc23",
+      "source": "bluesky",
+      "author": {
+        "handle": "zedecksiew.bsky.social",
+        "displayName": "Zedeck Siew",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:jtd7af5iuwku3z752h4ywebm/bafkreifoc6t35p2pxq2fe4iapwgs3zopiaxd7enmynk3bdvjumwjl2xv74"
+      },
+      "record": {
+        "text": "Actual Play Livestream\n\nMACE OF THE MONKEY KING with @plusoneexp.bsky.social @seraphina.diceexploder.com @weirdblueyonder.bsky.social @22to22.bsky.social \n\nMorning Sunday Dec 20 (Asia Pacific)\nEvening Saturday Dec 19 (NA / LatAm)\nat www.twitch.tv/tonyplusone\n\n(OH SIMIAN LORD AVERT ALL TECH ISSUES)",
+        "createdAt": "2026-12-19T11:50:46.965Z"
+      },
+      "indexedAt": "2026-12-19T11:50:53.344Z",
+      "replyCount": 1,
+      "repostCount": 17,
+      "likeCount": 42,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jtd7af5iuwku3z752h4ywebm/bafkreia5bkngzzaaqoistv4456pjsuufvdwjizvoukqs3tajpd7pvzuplq",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:jtd7af5iuwku3z752h4ywebm/bafkreia5bkngzzaaqoistv4456pjsuufvdwjizvoukqs3tajpd7pvzuplq",
+            "alt": ""
+          }
+        ]
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
       "uri": "at://did:plc:swuapggv22vw4ldlmlry2xrb/app.bsky.feed.post/3n4ycqwqli22q",
       "source": "bluesky",
       "author": {
@@ -95,7 +156,7 @@
       "indexedAt": "2026-12-19T00:48:59.852Z",
       "replyCount": 1,
       "repostCount": 6,
-      "likeCount": 26,
+      "likeCount": 28,
       "embed": {
         "type": "images",
         "images": [
@@ -216,8 +277,8 @@
       },
       "indexedAt": "2026-12-18T15:01:44.944Z",
       "replyCount": 3,
-      "repostCount": 9,
-      "likeCount": 50,
+      "repostCount": 10,
+      "likeCount": 52,
       "embed": {
         "type": "images",
         "images": [
@@ -274,7 +335,7 @@
       "indexedAt": "2026-12-17T16:56:17.853Z",
       "replyCount": 2,
       "repostCount": 31,
-      "likeCount": 74,
+      "likeCount": 75,
       "embed": {
         "type": "external",
         "uri": "https://eldjester.itch.io/soar-shirtless-on-a-rooftop",
@@ -402,8 +463,8 @@
       },
       "indexedAt": "2026-12-16T15:56:34.748Z",
       "replyCount": 2,
-      "repostCount": 41,
-      "likeCount": 82,
+      "repostCount": 43,
+      "likeCount": 84,
       "embed": {
         "type": "external",
         "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king/",
@@ -787,35 +848,6 @@
       }
     },
     {
-      "uri": "at://did:plc:x4nyticnv2hnk3vq5z2qssra/app.bsky.feed.post/3n4ki7hcbns2x",
-      "source": "bluesky",
-      "author": {
-        "handle": "zakbfree.bsky.social",
-        "displayName": "Zak Barouh | Leaf & Lance \ud83c\udf31",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:x4nyticnv2hnk3vq5z2qssra/bafkreiarqdabuy2cxgtdg4lkpayai3jxfb35neipmjq3yy3ck7xgbn36mm"
-      },
-      "record": {
-        "text": "I was planning on another Jingle Jam stream today but not feeling very well so unfortunately won\u2019t be streaming.\n\nIf I\u2019m feeling up to it, I will try and get one in tomorrow - that\u2019s the last day to donate \u00a335 to support Trevor Project and get the games collection!\n\ntiltify.com/@zakbfree/ji...",
-        "createdAt": "2026-12-13T13:02:49.654Z"
-      },
-      "indexedAt": "2026-12-13T13:02:50.045Z",
-      "replyCount": 0,
-      "repostCount": 4,
-      "likeCount": 5,
-      "embed": {
-        "type": "external",
-        "uri": "https://tiltify.com/@zakbfree/jinglejam",
-        "title": "Tiltify - Made for Fundraisers",
-        "description": "We give you the tools to engage with your donors and raise more for your charity",
-        "thumb": null
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
       "uri": "at://did:plc:wr6sxtxamginthyzzvahgwwc/app.bsky.feed.post/3n4il32t2b22r",
       "source": "bluesky",
       "author": {
@@ -837,35 +869,6 @@
         "title": "Creature Capture Cards by HuskinBee37",
         "description": "A Monster Catching Tabletop RPG that uses Tarot Cards as dice!",
         "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:wr6sxtxamginthyzzvahgwwc/bafkreidyy6lw2c4ekk7bmonp4ybitmptp6ctif2px7x2jxgqngfwntimim"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:o4clyujg33gf5bw6ppma6pwo/app.bsky.feed.post/3n4ifvrff7k2i",
-      "source": "bluesky",
-      "author": {
-        "handle": "binarystar.games",
-        "displayName": "Binary",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:o4clyujg33gf5bw6ppma6pwo/bafkreiexvyghszrfmtogl2jh2agqzp4r4ohwxh3n4hl7atafqgh6evwqim"
-      },
-      "record": {
-        "text": "Wrote another post about The Demons of Volinn! This time it's about the setting. \n\nbinarystar.games/posts/origin...",
-        "createdAt": "2026-12-12T17:16:17.742Z"
-      },
-      "indexedAt": "2026-12-12T17:16:18.552Z",
-      "replyCount": 0,
-      "repostCount": 7,
-      "likeCount": 14,
-      "embed": {
-        "type": "external",
-        "uri": "https://binarystar.games/posts/original-20261211-the-demons-of-volinn-part-3-where-are-we/",
-        "title": "The Demons of Volinn, Part 3: Where are we?",
-        "description": "This is my third post about The Demons of Volinn, a new and in-progress game I started for Minimalist Jam V! Part 1 is here and part 2 is here.\nSouls games are pretty big on an implied setting, right?...",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:o4clyujg33gf5bw6ppma6pwo/bafkreigg4zkr3g4mp3xzaq3rlojowgg6ya5tymdvjkseaayjvkefoufcd4"
       },
       "repostBy": {
         "handle": "naldodrinan.bsky.social",
@@ -3462,7 +3465,7 @@
       "indexedAt": "2024-12-18T23:56:48.150Z",
       "replyCount": 60,
       "repostCount": 1871,
-      "likeCount": 8923,
+      "likeCount": 8922,
       "embed": {
         "type": "images",
         "images": [
