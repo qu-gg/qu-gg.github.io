@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T12:01:15.732544Z",
+  "lastUpdated": "2026-12-21T00:02:59.271973Z",
   "profiles": {
     "bluesky:naldodrinan.bsky.social": {
       "handle": "naldodrinan.bsky.social",
@@ -52,6 +52,70 @@
   },
   "posts": [
     {
+      "uri": "at://did:plc:4pnli5t3ty5ivsnjwtgtafas/app.bsky.feed.post/3n54exq5ocs2h",
+      "source": "bluesky",
+      "author": {
+        "handle": "windupvampire.bsky.social",
+        "displayName": "Wind-Up Vampire Press",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:4pnli5t3ty5ivsnjwtgtafas/bafkreid74ztx3fxnwfbjlwr5xg2rpgttxcqxctsf5lnblzhrjx2kjohgsu"
+      },
+      "record": {
+        "text": "Pages 12 & 13 of Fascination Street\n\nPrint $4.99 (Final print run!)\nshop.artisans.coop/fascination-...\nPdf free!\nrpgtrader.com/products/102...\nPdf free!\nwindupvampire.itch.io/fascination-...\n\n#ttrpg #troika #TroikaRPG",
+        "createdAt": "2026-12-20T15:52:44.555Z"
+      },
+      "indexedAt": "2026-12-20T15:53:42.052Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 3,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4pnli5t3ty5ivsnjwtgtafas/bafkreidn5s6dvusnuukodnik2h5l7ratfxbmhdpo53ke5c5klhoke4nvd4",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4pnli5t3ty5ivsnjwtgtafas/bafkreidn5s6dvusnuukodnik2h5l7ratfxbmhdpo53ke5c5klhoke4nvd4",
+            "alt": "Pages 12 & 13 of rpg book Fascination Street. Page 12 has an illustration of an armed knight whose head and body are made of plants, and they're standing between 2 manicured hedges. Page 13 has a description and rpg stats for the Hedge Knight."
+          }
+        ]
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:qeoty6zjf7prs56xxnkwyxax/app.bsky.feed.post/3n546uuznr22m",
+      "source": "bluesky",
+      "author": {
+        "handle": "hairic.bsky.social",
+        "displayName": "Hairic Lilred",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qeoty6zjf7prs56xxnkwyxax/bafkreiah7royqafmsw3lncngj5fs6gxyysrbwmz3bwrqsfpi5jug25yfmy"
+      },
+      "record": {
+        "text": "I organized another paper miniature jam over itch, join if you'd like to make some cool print and play stuff!",
+        "createdAt": "2026-12-20T14:03:46.567Z"
+      },
+      "indexedAt": "2026-12-20T14:03:47.646Z",
+      "replyCount": 2,
+      "repostCount": 7,
+      "likeCount": 21,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qeoty6zjf7prs56xxnkwyxax/bafkreictjaes7ykpx3sqsy4vlpxzjn4eahns7fasdv5na46tzlgbz7r76a",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qeoty6zjf7prs56xxnkwyxax/bafkreictjaes7ykpx3sqsy4vlpxzjn4eahns7fasdv5na46tzlgbz7r76a",
+            "alt": ""
+          }
+        ]
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
       "uri": "at://did:plc:cdxsm75rownk2vqn7545giu5/app.bsky.feed.post/3n52tg4echk2j",
       "source": "bluesky",
       "author": {
@@ -66,7 +130,7 @@
       "indexedAt": "2026-12-20T01:06:02.044Z",
       "replyCount": 0,
       "repostCount": 8,
-      "likeCount": 22,
+      "likeCount": 23,
       "embed": {
         "type": "external",
         "uri": "http://youtube.com/plusoneexp",
@@ -216,8 +280,8 @@
       },
       "indexedAt": "2026-12-18T18:07:20.252Z",
       "replyCount": 7,
-      "repostCount": 25,
-      "likeCount": 47,
+      "repostCount": 27,
+      "likeCount": 49,
       "embed": {
         "type": "external",
         "uri": "https://youtu.be/4xreiaGmyvI",
@@ -277,7 +341,7 @@
       },
       "indexedAt": "2026-12-18T15:01:44.944Z",
       "replyCount": 3,
-      "repostCount": 10,
+      "repostCount": 9,
       "likeCount": 52,
       "embed": {
         "type": "images",
@@ -464,7 +528,7 @@
       "indexedAt": "2026-12-16T15:56:34.748Z",
       "replyCount": 2,
       "repostCount": 43,
-      "likeCount": 84,
+      "likeCount": 85,
       "embed": {
         "type": "external",
         "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king/",
@@ -793,53 +857,6 @@
         "title": "Advent Calendar 2026",
         "description": "Download an exclusive free gift from a different creator each day from 1-25 December with a related one-day sale.",
         "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:i6vjqgzvwjnvwypedlphccb5/bafkreigrixkib76aunx5vkntfxvvjwtijwttguod4apoxqr56qyhm4lctu"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:4oinziik7xscky7moaojqwfu/app.bsky.feed.post/3n4krmswomk2s",
-      "source": "bluesky",
-      "author": {
-        "handle": "isaacisafraid.itch.io",
-        "displayName": "Afraid of Encounters (He/Him)",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:4oinziik7xscky7moaojqwfu/bafkreibdxm3rdmwirgynzfpdxzzqhcx3zloq2ukxtore2nlgbwuoqnbafe"
-      },
-      "record": {
-        "text": "Got the chance to run my Electric Bastionland adventure module, Bastion Elysium, at a table with some friends from the Indonesian TTRPG scene!\n\nCan't wait for people outside of the country to finally play this Disco Elysium-inspired adventure \ud83d\ude0a\n\nComing soon!",
-        "createdAt": "2026-12-13T15:51:21.742Z"
-      },
-      "indexedAt": "2026-12-13T15:51:27.754Z",
-      "replyCount": 2,
-      "repostCount": 10,
-      "likeCount": 35,
-      "embed": {
-        "type": "images",
-        "images": [
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4oinziik7xscky7moaojqwfu/bafkreiavgx7vqbwihnz374noaivstsci6674zzuo4iuicrg5nwogs7ti7m",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4oinziik7xscky7moaojqwfu/bafkreiavgx7vqbwihnz374noaivstsci6674zzuo4iuicrg5nwogs7ti7m",
-            "alt": ""
-          },
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4oinziik7xscky7moaojqwfu/bafkreiachcuuyikdiv5uqbwv76xrwd3khuy7pkjgjttzjwd26one6vzhmq",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4oinziik7xscky7moaojqwfu/bafkreiachcuuyikdiv5uqbwv76xrwd3khuy7pkjgjttzjwd26one6vzhmq",
-            "alt": ""
-          },
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4oinziik7xscky7moaojqwfu/bafkreigdpchdglvnsjhw6hutca2vwh3udw2fnvq2lkghdarj3mpu7yiq7q",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4oinziik7xscky7moaojqwfu/bafkreigdpchdglvnsjhw6hutca2vwh3udw2fnvq2lkghdarj3mpu7yiq7q",
-            "alt": ""
-          },
-          {
-            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:4oinziik7xscky7moaojqwfu/bafkreihkio33hd7ocaio4r3ipkvuvyrao5qghegvcysvyg5oaur62awbem",
-            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:4oinziik7xscky7moaojqwfu/bafkreihkio33hd7ocaio4r3ipkvuvyrao5qghegvcysvyg5oaur62awbem",
-            "alt": ""
-          }
-        ]
       },
       "repostBy": {
         "handle": "naldodrinan.bsky.social",
