@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T00:02:53.922949Z",
+  "lastUpdated": "2026-12-23T12:01:18.047797Z",
   "profiles": {
     "bluesky:naldodrinan.bsky.social": {
       "handle": "naldodrinan.bsky.social",
@@ -100,6 +100,64 @@
   },
   "posts": [
     {
+      "uri": "at://did:plc:vm36imjbu4isi3z6rug4sarb/app.bsky.feed.post/3n5czea57lc2l",
+      "source": "bluesky",
+      "author": {
+        "handle": "regularbird.bsky.social",
+        "displayName": "regularbird",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:vm36imjbu4isi3z6rug4sarb/bafkreigb2sht4qu2yz6nwugydz3eo2osaiab6yrnsetiahqeetrs6tzfbu"
+      },
+      "record": {
+        "text": "Time\u2019s up. Papa Hippo needs his money. We need to come up with $200 or he'll feed us to Cindy Crocodile, his daughter-in-law. We\u2019re going to rob a bank!\n\nregularbird.itch.io/the-town",
+        "createdAt": "2026-12-23T07:13:37.256Z"
+      },
+      "indexedAt": "2026-12-23T07:13:38.149Z",
+      "replyCount": 0,
+      "repostCount": 5,
+      "likeCount": 6,
+      "embed": {
+        "type": "external",
+        "uri": "https://regularbird.itch.io/the-town",
+        "title": "The Town! by regularbird",
+        "description": "A heist sandbox for Violence",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:vm36imjbu4isi3z6rug4sarb/bafkreie6uqre3777ylr46d2d73dgq6m7v7vw4yqhg7wx2aqqzyzuakjvie"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:x5y34knn6lefgipmjmdytmyb/app.bsky.feed.post/3n5cbflfuwk2h",
+      "source": "bluesky",
+      "author": {
+        "handle": "wayspell.bsky.social",
+        "displayName": "Wayspell",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:x5y34knn6lefgipmjmdytmyb/bafkreigbqegrf5rw63lcm7wgzhnmqunufkznhfnm6n3yfgbcugsjux4p7q"
+      },
+      "record": {
+        "text": "Are you (yourself) looking for 33 games/adventures for your ttrpg enjoyment this holiday season? Look no further! \n\nThe Light and Dark bundle has you covered.\n\nIt's got a game about an owl and a rooster; ghosts; a pit; and whatever it is I submitted. \n\nAll PWYW! Check it\nitch.io/b/4122/light...",
+        "createdAt": "2026-12-23T00:04:52.821Z"
+      },
+      "indexedAt": "2026-12-23T00:04:53.142Z",
+      "replyCount": 0,
+      "repostCount": 2,
+      "likeCount": 3,
+      "embed": {
+        "type": "external",
+        "uri": "https://itch.io/b/4122/light-and-dark",
+        "title": "Light And Dark by kumada1 and 27 others",
+        "description": "Light And Dark: 33 items for $0.00",
+        "thumb": null
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
       "uri": "at://did:plc:hfnxukc4a3nefh4qmkq5isgr/app.bsky.feed.post/3n5bgkpxpz22v",
       "source": "bluesky",
       "author": {
@@ -114,7 +172,7 @@
       "indexedAt": "2026-12-22T16:04:26.355Z",
       "replyCount": 1,
       "repostCount": 3,
-      "likeCount": 10,
+      "likeCount": 11,
       "embed": {
         "type": "external",
         "uri": "https://tbr.bearblog.dev/to-be-resolved-endies-2026/",
@@ -240,9 +298,9 @@
         "createdAt": "2026-12-22T08:43:09.798Z"
       },
       "indexedAt": "2026-12-22T08:43:04.443Z",
-      "replyCount": 3,
-      "repostCount": 11,
-      "likeCount": 33,
+      "replyCount": 4,
+      "repostCount": 15,
+      "likeCount": 41,
       "embed": {
         "type": "external",
         "uri": "https://write.as/trollish-delver/introducing-the-wedgecrawl",
@@ -299,8 +357,8 @@
       },
       "indexedAt": "2026-12-21T19:47:27.755Z",
       "replyCount": 9,
-      "repostCount": 64,
-      "likeCount": 132,
+      "repostCount": 65,
+      "likeCount": 137,
       "embed": {
         "type": "external",
         "uri": "https://willjobst.itch.io/plasmodics-mutant-freaks-in-the-weird-future",
@@ -467,8 +525,8 @@
       },
       "indexedAt": "2026-12-21T04:27:45.146Z",
       "replyCount": 1,
-      "repostCount": 6,
-      "likeCount": 9,
+      "repostCount": 7,
+      "likeCount": 10,
       "embed": {
         "type": "external",
         "uri": "https://toucantsam.itch.io/trouble-in-candy-land",
@@ -980,8 +1038,8 @@
       },
       "indexedAt": "2026-12-17T16:04:01.155Z",
       "replyCount": 5,
-      "repostCount": 41,
-      "likeCount": 187,
+      "repostCount": 42,
+      "likeCount": 193,
       "embed": {
         "type": "images",
         "images": [
@@ -1186,35 +1244,6 @@
       }
     },
     {
-      "uri": "at://did:plc:ib7naxquxssnwmkbh7zvcauk/app.bsky.feed.post/3n4ppqny5hc2r",
-      "source": "bluesky",
-      "author": {
-        "handle": "cairnpress.ink",
-        "displayName": "warden",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ib7naxquxssnwmkbh7zvcauk/bafkreih7bke2lpqb6f6ehlckjmrcta4sta2yariry4sdjoxcbnnwlz5vvi"
-      },
-      "record": {
-        "text": "MACE OF THE MONKEY KING IS LIVE!\nwww.kickstarter.com/projects/cai...",
-        "createdAt": "2026-12-15T15:01:01.977Z"
-      },
-      "indexedAt": "2026-12-15T15:01:04.154Z",
-      "replyCount": 5,
-      "repostCount": 59,
-      "likeCount": 101,
-      "embed": {
-        "type": "external",
-        "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king",
-        "title": "Mace of the Monkey King",
-        "description": "A new tabletop roleplaying game & adventure from Zedeck Siew, inspired by Eastern zodiacs and shadow puppet theatre",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ib7naxquxssnwmkbh7zvcauk/bafkreifbiqiexjy7awq4zwgjieodox5n2ev5r5tmvfpvlwp375ctornxmu"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
       "uri": "https://www.artstation.com/artwork/q02aQz",
       "source": "artstation",
       "author": {
@@ -1349,8 +1378,8 @@
       },
       "indexedAt": "2026-12-14T11:48:32.946Z",
       "replyCount": 0,
-      "repostCount": 31,
-      "likeCount": 23,
+      "repostCount": 32,
+      "likeCount": 25,
       "embed": {
         "type": "external",
         "uri": "https://forms.gle/r7PMLi58mnm7ahbV9",
@@ -1604,8 +1633,8 @@
         "type": "images",
         "images": [
           {
-            "thumb": "https://cdna.artstation.com/p/assets/images/images/104/618/536/large/satoshi-matsuura-2026-11-30-salmon-zombie-s.jpg?1796529424",
-            "fullsize": "https://cdna.artstation.com/p/assets/images/images/104/618/536/large/satoshi-matsuura-2026-11-30-salmon-zombie-s.jpg?1796529424",
+            "thumb": "https://cdna.artstation.com/p/assets/images/images/104/618/536/large/satoshi-matsuura-2026-11-30-salmon-zombie-s.webp?1796529424",
+            "fullsize": "https://cdna.artstation.com/p/assets/images/images/104/618/536/large/satoshi-matsuura-2026-11-30-salmon-zombie-s.webp?1796529424",
             "alt": ""
           }
         ]
@@ -3772,7 +3801,7 @@
       "indexedAt": "2026-09-02T13:52:58.111Z",
       "replyCount": 4,
       "repostCount": 6,
-      "likeCount": 38,
+      "likeCount": 39,
       "embed": {
         "type": "images",
         "images": [
@@ -5672,7 +5701,7 @@
       "indexedAt": "2026-04-14T13:48:42.858Z",
       "replyCount": 28,
       "repostCount": 1440,
-      "likeCount": 6292,
+      "likeCount": 6291,
       "embed": {
         "type": "images",
         "images": [
@@ -7979,7 +8008,7 @@
       "indexedAt": "2025-10-29T18:01:12.962Z",
       "replyCount": 7,
       "repostCount": 445,
-      "likeCount": 1874,
+      "likeCount": 1873,
       "embed": {
         "type": "images",
         "images": [
