@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T00:03:05.890290Z",
+  "lastUpdated": "2026-12-24T12:01:23.707005Z",
   "profiles": {
     "bluesky:naldodrinan.bsky.social": {
       "handle": "naldodrinan.bsky.social",
@@ -100,6 +100,64 @@
   },
   "posts": [
     {
+      "uri": "https://www.artstation.com/artwork/6vBRDx",
+      "source": "artstation",
+      "author": {
+        "handle": "hiziripro",
+        "displayName": "Satoshi Matsuura",
+        "avatar": null
+      },
+      "record": {
+        "text": "Grizzly\n\nI've posted a new illustration to my Patreon! Full size JPG, PSD and video files can be downloaded according to the amount of support. https://www.patreon.com/satoshi_matsuura",
+        "createdAt": "2026-12-24T05:00:23-06:00"
+      },
+      "indexedAt": "2026-12-24T05:00:23-06:00",
+      "replyCount": 0,
+      "repostCount": 0,
+      "likeCount": 0,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdnb.artstation.com/p/assets/images/images/105/102/611/large/satoshi-matsuura-2026-10-28-grizzly-s.jpg?1798109996",
+            "fullsize": "https://cdnb.artstation.com/p/assets/images/images/105/102/611/large/satoshi-matsuura-2026-10-28-grizzly-s.jpg?1798109996",
+            "alt": ""
+          }
+        ]
+      },
+      "repostBy": null,
+      "link": "https://www.artstation.com/artwork/6vBRDx"
+    },
+    {
+      "uri": "at://did:plc:dcvfdif45zm6464vzcwnmwkf/app.bsky.feed.post/3n5ewtd5fxc2t",
+      "source": "bluesky",
+      "author": {
+        "handle": "raul-volp.bsky.social",
+        "displayName": "Raul Volpato *COMMISSIONS OPEN*",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dcvfdif45zm6464vzcwnmwkf/bafkreidpqptmkpkcpqzkbuqivsd6zs7dheot3nelot5mjzdgds4f3gqphm"
+      },
+      "record": {
+        "text": "My itch.io page is awfully outdated, but if want to support me and gain some pixel art or paper miniatures for your ttrpg, get one there, I think there are some community copies. Part of my 2027 objective is to have new assets there.\n\nraul-volp.itch.io",
+        "createdAt": "2026-12-24T01:33:41.978Z"
+      },
+      "indexedAt": "2026-12-24T01:33:45.541Z",
+      "replyCount": 1,
+      "repostCount": 6,
+      "likeCount": 10,
+      "embed": {
+        "type": "external",
+        "uri": "https://raul-volp.itch.io/",
+        "title": "Raul Volpato",
+        "description": "",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:dcvfdif45zm6464vzcwnmwkf/bafkreicckvg44rhmqrrohxx2mwjknto7gglipedta66xbyyj4fgtj7dvce"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
       "uri": "at://did:plc:fs5h4aikxtuyuhok3hlw4pdh/app.bsky.feed.post/3n5ejlehxh225",
       "source": "bluesky",
       "author": {
@@ -113,8 +171,8 @@
       },
       "indexedAt": "2026-12-23T21:36:36.647Z",
       "replyCount": 0,
-      "repostCount": 18,
-      "likeCount": 26,
+      "repostCount": 39,
+      "likeCount": 60,
       "embed": {
         "type": "external",
         "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king?ref=android_project_share",
@@ -143,7 +201,7 @@
       "indexedAt": "2026-12-23T17:08:41.855Z",
       "replyCount": 1,
       "repostCount": 3,
-      "likeCount": 26,
+      "likeCount": 30,
       "embed": {
         "type": "images",
         "images": [
@@ -1239,35 +1297,6 @@
         "title": "Mace of the Monkey King",
         "description": "A new tabletop roleplaying game & adventure from Zedeck Siew, inspired by Eastern zodiacs and shadow puppet theatre",
         "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jtd7af5iuwku3z752h4ywebm/bafkreiftrr6dn72p2yfr7h5j7ypwlmurdu7opcid6d6reuhonnlsthzfzy"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:p6bhrb2rs6qdsobor73dcygg/app.bsky.feed.post/3n4q6opuohs2l",
-      "source": "bluesky",
-      "author": {
-        "handle": "jellyfishlines.itch.io",
-        "displayName": "\ud83e\udebcTTRPG Wes Anderson & Werner Herzog\ud83e\udebc",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:p6bhrb2rs6qdsobor73dcygg/bafkreiejxb2j3v4x7gj5756w2v5iptrsop575tbh537phr4eikdk3cvaba"
-      },
-      "record": {
-        "text": "New game! It is about The Bone Wars and I hope y'all enjoy. It is also available on my itch page and my RPG Trader. \nEnjoy :D\nwww.patreon.com/Jellyfishlin...",
-        "createdAt": "2026-12-15T19:28:22.979Z"
-      },
-      "indexedAt": "2026-12-15T19:28:24.245Z",
-      "replyCount": 2,
-      "repostCount": 14,
-      "likeCount": 19,
-      "embed": {
-        "type": "external",
-        "uri": "https://www.patreon.com/Jellyfishlines/posts/bad-to-bones-178361283?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link",
-        "title": "Bad to the Bones: A Game about the Bone Wars | Jellyfishlines",
-        "description": "Yes, I am crazy enough to write a game in an hour and right before Christmas. Bad to the Bones is a game about the Bone Wars, a period of Am",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:p6bhrb2rs6qdsobor73dcygg/bafkreict4ve5m5tgh42n3gak5g5qtbu3ttlstjyiwrzaqhw5y5j3ho4xwy"
       },
       "repostBy": {
         "handle": "naldodrinan.bsky.social",
@@ -6086,8 +6115,8 @@
       },
       "indexedAt": "2026-03-19T14:50:39.553Z",
       "replyCount": 14,
-      "repostCount": 613,
-      "likeCount": 2887,
+      "repostCount": 614,
+      "likeCount": 2888,
       "embed": {
         "type": "images",
         "images": [
@@ -10653,7 +10682,7 @@
       "indexedAt": "2024-12-06T12:26:21.361Z",
       "replyCount": 6,
       "repostCount": 405,
-      "likeCount": 2352,
+      "likeCount": 2351,
       "embed": {
         "type": "images",
         "images": [
