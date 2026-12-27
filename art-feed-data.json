@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T00:03:02.145461Z",
+  "lastUpdated": "2026-12-27T12:01:08.110792Z",
   "profiles": {
     "bluesky:naldodrinan.bsky.social": {
       "handle": "naldodrinan.bsky.social",
@@ -100,6 +100,35 @@
   },
   "posts": [
     {
+      "uri": "https://www.artstation.com/artwork/rzWDoJ",
+      "source": "artstation",
+      "author": {
+        "handle": "hiziripro",
+        "displayName": "Satoshi Matsuura",
+        "avatar": null
+      },
+      "record": {
+        "text": "Longneck Ivory Dragon\n\nYou can watch videos of this and several other illustrations if you support the site below.\n\nPosted a picture to the patreon. Full size JPG and PSD and video can be downloaded according to the amount of support. https://www.patreon.com/satoshi_matsuura",
+        "createdAt": "2026-12-26T22:42:59-06:00"
+      },
+      "indexedAt": "2026-12-26T22:42:59-06:00",
+      "replyCount": 0,
+      "repostCount": 0,
+      "likeCount": 0,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdna.artstation.com/p/assets/images/images/105/151/686/large/satoshi-matsuura-2026-12-26-longneck-ivory-dragon-s.jpg?1798346561",
+            "fullsize": "https://cdna.artstation.com/p/assets/images/images/105/151/686/large/satoshi-matsuura-2026-12-26-longneck-ivory-dragon-s.jpg?1798346561",
+            "alt": ""
+          }
+        ]
+      },
+      "repostBy": null,
+      "link": "https://www.artstation.com/artwork/rzWDoJ"
+    },
+    {
       "uri": "at://did:plc:jtd7af5iuwku3z752h4ywebm/app.bsky.feed.post/3n5ijhfosuc27",
       "source": "bluesky",
       "author": {
@@ -113,8 +142,8 @@
       },
       "indexedAt": "2026-12-25T11:45:05.442Z",
       "replyCount": 0,
-      "repostCount": 126,
-      "likeCount": 152,
+      "repostCount": 137,
+      "likeCount": 175,
       "embed": {
         "type": "external",
         "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king",
@@ -143,7 +172,7 @@
       "indexedAt": "2026-12-25T11:36:56.646Z",
       "replyCount": 1,
       "repostCount": 10,
-      "likeCount": 84,
+      "likeCount": 89,
       "embed": {
         "type": "images",
         "images": [
@@ -301,7 +330,7 @@
       "indexedAt": "2026-12-23T21:36:36.647Z",
       "replyCount": 0,
       "repostCount": 46,
-      "likeCount": 77,
+      "likeCount": 78,
       "embed": {
         "type": "external",
         "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king?ref=android_project_share",
@@ -1050,7 +1079,7 @@
       "indexedAt": "2026-12-19T00:48:59.852Z",
       "replyCount": 1,
       "repostCount": 6,
-      "likeCount": 28,
+      "likeCount": 29,
       "embed": {
         "type": "images",
         "images": [
@@ -3800,35 +3829,6 @@
         ]
       },
       "repostBy": null
-    },
-    {
-      "uri": "https://www.artstation.com/artwork/31qO9o",
-      "source": "artstation",
-      "author": {
-        "handle": "hiziripro",
-        "displayName": "Satoshi Matsuura",
-        "avatar": null
-      },
-      "record": {
-        "text": "Banyan Demon\n\nYou can watch videos of this and several other illustrations if you support the site below.\n\nPosted a picture to the patreon. Full size JPG and PSD and video can be downloaded according to the amount of support. https://www.patreon.com/satoshi_matsuura",
-        "createdAt": "2026-08-31T05:33:11-05:00"
-      },
-      "indexedAt": "2026-08-31T05:33:11-05:00",
-      "replyCount": 0,
-      "repostCount": 0,
-      "likeCount": 0,
-      "embed": {
-        "type": "images",
-        "images": [
-          {
-            "thumb": "https://cdnb.artstation.com/p/assets/images/images/102/029/869/large/satoshi-matsuura-2026-08-29-banyan-demon-s.webp?1788172368",
-            "fullsize": "https://cdnb.artstation.com/p/assets/images/images/102/029/869/large/satoshi-matsuura-2026-08-29-banyan-demon-s.webp?1788172368",
-            "alt": ""
-          }
-        ]
-      },
-      "repostBy": null,
-      "link": "https://www.artstation.com/artwork/31qO9o"
     },
     {
       "uri": "at://did:plc:bw3aundhc7d5dgqctbh3bsqi/app.bsky.feed.post/3mttv7eoe7f27",
