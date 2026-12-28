@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T12:01:08.110792Z",
+  "lastUpdated": "2026-12-28T00:03:14.190236Z",
   "profiles": {
     "bluesky:naldodrinan.bsky.social": {
       "handle": "naldodrinan.bsky.social",
@@ -100,6 +100,35 @@
   },
   "posts": [
     {
+      "uri": "at://did:plc:kwcr5fjvlrmhpzzkzfrtayaf/app.bsky.feed.post/3n5oryzcbt22d",
+      "source": "bluesky",
+      "author": {
+        "handle": "thebrandonwu.bsky.social",
+        "displayName": "Brandon Wu",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:kwcr5fjvlrmhpzzkzfrtayaf/bafkreielj6febzaa6fz3ygvgq6mtwxewsh7ex6vhtyc4rxrvyqizpe5jzm"
+      },
+      "record": {
+        "text": "I owe most of my learnings in running #TTRPG this year to reading, playing, and running *different* games.\n\nsessionzero.substack.com/p/become-a-b...",
+        "createdAt": "2026-12-27T23:34:01.653Z"
+      },
+      "indexedAt": "2026-12-27T23:34:02.945Z",
+      "replyCount": 0,
+      "repostCount": 1,
+      "likeCount": 3,
+      "embed": {
+        "type": "external",
+        "uri": "https://sessionzero.substack.com/p/become-a-better-gm-by-running-and?r=7y9nr&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true",
+        "title": "Become a Better GM by Running and Playing Different Games",
+        "description": "I owe most of my growth in running games this year to reading, playing, and running new games",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:kwcr5fjvlrmhpzzkzfrtayaf/bafkreieqftyxjrtq2etvhlhcknsx4utono7t47ri5wufb4mu2lgd76tmrq"
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
       "uri": "https://www.artstation.com/artwork/rzWDoJ",
       "source": "artstation",
       "author": {
@@ -142,8 +171,8 @@
       },
       "indexedAt": "2026-12-25T11:45:05.442Z",
       "replyCount": 0,
-      "repostCount": 137,
-      "likeCount": 175,
+      "repostCount": 143,
+      "likeCount": 185,
       "embed": {
         "type": "external",
         "uri": "https://www.kickstarter.com/projects/cairnpress/mace-of-the-monkey-king",
@@ -171,8 +200,8 @@
       },
       "indexedAt": "2026-12-25T11:36:56.646Z",
       "replyCount": 1,
-      "repostCount": 10,
-      "likeCount": 89,
+      "repostCount": 11,
+      "likeCount": 93,
       "embed": {
         "type": "images",
         "images": [
@@ -1097,35 +1126,6 @@
       }
     },
     {
-      "uri": "at://did:plc:7ocge7sjapppp6a4wnb3v5vj/app.bsky.feed.post/3n4xlkj75vc2a",
-      "source": "bluesky",
-      "author": {
-        "handle": "deval.gay",
-        "displayName": "Deval \u300eCEO of Girl Kissing\u300f\ud83d\udd1e",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7ocge7sjapppp6a4wnb3v5vj/bafkreie5axf3bj4l4rhn26u2akpq75svnf2udhrv55gfvd6735mzk7w4yu"
-      },
-      "record": {
-        "text": "NEW DEVAL VIDEO!\n\nThis time we're covering, reviewing, and giving the basics on Fabula Ultima! The TTJRPG from @need.games !\n\nI'm well aware of my audience, and know damn well this is right up your collective alley \ud83d\ude08\n\nwww.youtube.com/watch?v=4xre...\n\n#TTRPG #FabulaUltima",
-        "createdAt": "2026-12-18T18:07:18.577Z"
-      },
-      "indexedAt": "2026-12-18T18:07:20.252Z",
-      "replyCount": 7,
-      "repostCount": 27,
-      "likeCount": 50,
-      "embed": {
-        "type": "external",
-        "uri": "https://youtu.be/4xreiaGmyvI",
-        "title": "Fabula Ultima | A TTRPG Review",
-        "description": "YouTube video by Deval in the Details",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7ocge7sjapppp6a4wnb3v5vj/bafkreifohx2xyekvy66fi6jmghhjksqzwmeswmbazq64xq7kur7mg5san4"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
       "uri": "https://www.artstation.com/artwork/QxGzJE",
       "source": "artstation",
       "author": {
@@ -1216,7 +1216,7 @@
       "indexedAt": "2026-12-17T16:04:01.155Z",
       "replyCount": 5,
       "repostCount": 41,
-      "likeCount": 194,
+      "likeCount": 195,
       "embed": {
         "type": "images",
         "images": [
@@ -10495,7 +10495,7 @@
       "indexedAt": "2024-12-06T12:26:21.361Z",
       "replyCount": 6,
       "repostCount": 405,
-      "likeCount": 2351,
+      "likeCount": 2350,
       "embed": {
         "type": "images",
         "images": [
