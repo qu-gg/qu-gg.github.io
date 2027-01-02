@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T12:01:19.406701Z",
+  "lastUpdated": "2027-01-02T00:02:53.164143Z",
   "profiles": {
     "bluesky:naldodrinan.bsky.social": {
       "handle": "naldodrinan.bsky.social",
@@ -100,6 +100,70 @@
   },
   "posts": [
     {
+      "uri": "at://did:plc:tatxqm5rlflepbapngfagimv/app.bsky.feed.post/3n62r5zdl3c2b",
+      "source": "bluesky",
+      "author": {
+        "handle": "pillarshine.bsky.social",
+        "displayName": "Arno",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:tatxqm5rlflepbapngfagimv/bafkreiecm24u4kiaqc6p6te424uy5xsfqxni4airqt3lnz3on73mc2vbnm"
+      },
+      "record": {
+        "text": "WYVERN ERA is out on itchio! \ud83e\udd96\npillar-shine.itch.io/wyvern-era\n\nIt's a 110-page cooperative monster hunting tactics game made for tabletop where you go on expeditions with your friends to slay beasts with giant weapons!\n\nIt's a massive labor of love that took about 13 months of work. It's also FREE!",
+        "createdAt": "2027-01-01T17:50:52.555Z"
+      },
+      "indexedAt": "2027-01-01T17:49:22.641Z",
+      "replyCount": 1,
+      "repostCount": 44,
+      "likeCount": 125,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tatxqm5rlflepbapngfagimv/bafkreif6n5opjml74opaj3xf6wpzd7rhno6cdnhykwymg47ac4347ksvxi",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:tatxqm5rlflepbapngfagimv/bafkreif6n5opjml74opaj3xf6wpzd7rhno6cdnhykwymg47ac4347ksvxi",
+            "alt": "Wyvern Era, a monster hunting tactics game for tabletop. It has 3 hunters fighting a gigantic dinosaur. One of the hunters is a gleeful young samurai man with scars over his body. One of them is a cheerful green-haired woman adorned in bright orange feathers. She is holding an appetizing haunch of meat. In the background, a hunter with a giant kitchen cleaver charges at the dinosaur. He looks like a tiger-man in spiky red armor. The maw of the dinosaur appears to charging up with a heated glow. Behind the whole scene is a blazing sun."
+          }
+        ]
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
+      "uri": "at://did:plc:jr5vn2zn5mkxcyym4xyh57p4/app.bsky.feed.post/3n62n6mphck2x",
+      "source": "bluesky",
+      "author": {
+        "handle": "betterlegends.bsky.social",
+        "displayName": "Skullboy",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:jr5vn2zn5mkxcyym4xyh57p4/bafkreig26ysymiq6gfefhpuniipwfaluynwf2jcco2xk32lb3xe2wos54e"
+      },
+      "record": {
+        "text": "First batch of spot art is now available on itch, as well as on my patreon store better-legends.itch.io/spot-art-meg...",
+        "createdAt": "2027-01-01T16:39:37.927Z"
+      },
+      "indexedAt": "2027-01-01T16:39:38.941Z",
+      "replyCount": 1,
+      "repostCount": 25,
+      "likeCount": 141,
+      "embed": {
+        "type": "images",
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:jr5vn2zn5mkxcyym4xyh57p4/bafkreibz35j6iquhtlhwd5zdqeld5nwv4umkxlktvlaja75wfbjjnarpca",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:jr5vn2zn5mkxcyym4xyh57p4/bafkreibz35j6iquhtlhwd5zdqeld5nwv4umkxlktvlaja75wfbjjnarpca",
+            "alt": ""
+          }
+        ]
+      },
+      "repostBy": {
+        "handle": "naldodrinan.bsky.social",
+        "displayName": "Reynaldo",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
+      }
+    },
+    {
       "uri": "https://www.artstation.com/artwork/41yxZ8",
       "source": "artstation",
       "author": {
@@ -143,7 +207,7 @@
       "indexedAt": "2027-01-01T01:52:35.650Z",
       "replyCount": 0,
       "repostCount": 1,
-      "likeCount": 2,
+      "likeCount": 3,
       "embed": {
         "type": "external",
         "uri": "https://www.twitch.tv/mildrathemonk",
@@ -260,7 +324,7 @@
         "createdAt": "2026-12-31T16:33:06.755Z"
       },
       "indexedAt": "2026-12-31T16:33:08.550Z",
-      "replyCount": 0,
+      "replyCount": 1,
       "repostCount": 3,
       "likeCount": 4,
       "embed": {
@@ -323,7 +387,7 @@
       "indexedAt": "2026-12-31T13:06:44.951Z",
       "replyCount": 2,
       "repostCount": 21,
-      "likeCount": 60,
+      "likeCount": 62,
       "embed": {
         "type": "external",
         "uri": "https://www.youtube.com/watch?v=iNDuAmkqFE8",
@@ -352,7 +416,7 @@
       "indexedAt": "2026-12-31T13:05:12.850Z",
       "replyCount": 0,
       "repostCount": 8,
-      "likeCount": 36,
+      "likeCount": 38,
       "embed": {
         "type": "external",
         "uri": "https://www.patreon.com/betweentwocairns/posts/cairnies-2026-179262427?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_creator&utm_content=join_link",
@@ -381,7 +445,7 @@
       "indexedAt": "2026-12-31T12:59:06.645Z",
       "replyCount": 2,
       "repostCount": 8,
-      "likeCount": 40,
+      "likeCount": 42,
       "embed": {
         "type": "external",
         "uri": "https://riseupcomus.blogspot.com/2026/12/dragons-of-stone-isles-in-house-of-high.html",
@@ -596,8 +660,8 @@
       },
       "indexedAt": "2026-12-29T12:57:23.350Z",
       "replyCount": 15,
-      "repostCount": 570,
-      "likeCount": 3461,
+      "repostCount": 572,
+      "likeCount": 3472,
       "embed": {
         "type": "images",
         "images": [
@@ -735,7 +799,7 @@
       "author": {
         "handle": "behindthehelm.bsky.social",
         "displayName": "Fedmar",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dufimihuwrhacf3fezxc42jw/bafkreidk6dkgnfd3yck6o6holyyahfzxej5nyu7vcgrnozfvvltjlbjz5e"
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dufimihuwrhacf3fezxc42jw/bafkreici2xa4zxm5eplocvchwd7wve6vebzklanee5fn2x4uaoqpwhxgri"
       },
       "record": {
         "text": "I've published a dungeon! THE PRINCESS OF HEAVEN, 13 rooms across 20 pages. Made for @regularbird.bsky.social's Public Domain Illustration Pack Jam.\n\nIt's the biggest single RPG project i've ever put out, I think. And personally I'm quite proud of it. :3\n\nfedmar.itch.io/the-princess...\n\n#osr #rpg",
@@ -978,7 +1042,7 @@
       "indexedAt": "2026-12-25T11:36:56.646Z",
       "replyCount": 1,
       "repostCount": 11,
-      "likeCount": 96,
+      "likeCount": 97,
       "embed": {
         "type": "images",
         "images": [
@@ -998,64 +1062,6 @@
             "alt": ""
           }
         ]
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:27cuveizangbypmwn7fkc4dw/app.bsky.feed.post/3n5gvfyez5s2p",
-      "source": "bluesky",
-      "author": {
-        "handle": "elchupalabras.itch.io",
-        "displayName": "El Chupalabras \ud83d\udc80 Artistic Spectral Disaster",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:27cuveizangbypmwn7fkc4dw/bafkreia23wra2ea6cqgpwyoxu7yygyohhsum3benkmgrpdbpcgsdobqmfy"
-      },
-      "record": {
-        "text": "Get #KOKOT\u00d6NA as your super extra last minute holiday gift for all the #TTRPG lovers in your life!\n\n\u2022 No discounts, full price quality!\n\u2022 I don't even think you can gift itch or RPGtrader purchases!\n\u2022 Compatible with #M\u00d6RKBORG, the most Christmassy game of the season!\n\nJust click here!",
-        "createdAt": "2026-12-24T20:13:40.211Z"
-      },
-      "indexedAt": "2026-12-24T20:13:42.647Z",
-      "replyCount": 2,
-      "repostCount": 10,
-      "likeCount": 14,
-      "embed": {
-        "type": "external",
-        "uri": "https://elchupalabras.itch.io/kokotona-english",
-        "title": "KOKOT\u00d6NA - English Edition by El Chupalabras",
-        "description": "Sacrificial blood-soaked, Mesoamerican-inspired, M\u00d6RK BORG-compatible TTRPG. A smoking-mirror look into a doomed world",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:27cuveizangbypmwn7fkc4dw/bafkreih4h4fo5adjm7rkuqkqy5tyugpea6g57sb4kvzzzujfkwcaeit734"
-      },
-      "repostBy": {
-        "handle": "naldodrinan.bsky.social",
-        "displayName": "Reynaldo",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3nbrcmrud3qaxczckbswhrfc/bafkreibpnmwcr5eljcggt4uq6pmv4mqvcco5m24y75kwoe6dajj7zhlraa"
-      }
-    },
-    {
-      "uri": "at://did:plc:5q4pt2jj34njj3dafwtvdggi/app.bsky.feed.post/3n5grcpollc2o",
-      "source": "bluesky",
-      "author": {
-        "handle": "oakleafinsignia.games",
-        "displayName": "Sadie \u27a1\ufe0f Prepares for The End",
-        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:5q4pt2jj34njj3dafwtvdggi/bafkreibrb42lebonjtqpwy3cz76hlhjrkwmwmkjbfxuf3ysichjut2ncm4"
-      },
-      "record": {
-        "text": "For years when I was a kid, our tree topper was a cardboard star that my parents got from a Texaco holiday card they got while getting gas and then wrapped in aluminum foil along with the cardboard toilet paper tube we used to set it on top of the tree.",
-        "createdAt": "2026-12-24T19:00:15.465Z"
-      },
-      "indexedAt": "2026-12-24T19:00:16.556Z",
-      "replyCount": 1,
-      "repostCount": 1,
-      "likeCount": 3,
-      "embed": {
-        "type": "external",
-        "uri": "https://www.backerkit.com/c/projects/oakleaf-insignia/in-the-end-a-solo-journaling-duology?ref=bluesky",
-        "title": "In the End: A Solo Journaling Duology",
-        "description": "Get notified when In the End: A Solo Journaling Duology launches on BackerKit!",
-        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5q4pt2jj34njj3dafwtvdggi/bafkreigsgqouvtkvlrhtb34t5y7ywtpqhbsadyxsmlxh2gud4pmn6rm6nq"
       },
       "repostBy": {
         "handle": "naldodrinan.bsky.social",
@@ -5751,7 +5757,7 @@
       "indexedAt": "2026-04-14T13:48:42.858Z",
       "replyCount": 28,
       "repostCount": 1448,
-      "likeCount": 6353,
+      "likeCount": 6352,
       "embed": {
         "type": "images",
         "images": [
@@ -6196,7 +6202,7 @@
       "indexedAt": "2026-03-12T14:58:47.559Z",
       "replyCount": 19,
       "repostCount": 762,
-      "likeCount": 3905,
+      "likeCount": 3904,
       "embed": {
         "type": "images",
         "images": [
@@ -8058,7 +8064,7 @@
       "indexedAt": "2025-10-29T18:01:12.962Z",
       "replyCount": 7,
       "repostCount": 447,
-      "likeCount": 1894,
+      "likeCount": 1893,
       "embed": {
         "type": "images",
         "images": [
@@ -9173,7 +9179,7 @@
       "indexedAt": "2025-08-14T03:17:39.013Z",
       "replyCount": 54,
       "repostCount": 1940,
-      "likeCount": 8429,
+      "likeCount": 8427,
       "embed": {
         "type": "images",
         "images": [
@@ -10012,7 +10018,7 @@
       },
       "indexedAt": "2025-02-25T22:30:05.756Z",
       "replyCount": 64,
-      "repostCount": 2339,
+      "repostCount": 2338,
       "likeCount": 11813,
       "embed": {
         "type": "images",
@@ -10133,7 +10139,7 @@
       "indexedAt": "2025-02-13T22:10:43.449Z",
       "replyCount": 13,
       "repostCount": 720,
-      "likeCount": 3332,
+      "likeCount": 3331,
       "embed": {
         "type": "images",
         "images": [
@@ -10665,7 +10671,7 @@
       "indexedAt": "2024-11-25T04:48:26.864Z",
       "replyCount": 87,
       "repostCount": 2643,
-      "likeCount": 15610,
+      "likeCount": 15609,
       "embed": {
         "type": "images",
         "images": [
